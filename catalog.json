@@ -11,6 +11,38 @@
    "order": 10
   },
   {
+   "id": "animals",
+   "name": {
+    "ar": "حيوانات",
+    "en": "Animals"
+   },
+   "order": 20
+  },
+  {
+   "id": "cartoons",
+   "name": {
+    "ar": "كرتون",
+    "en": "Cartoons"
+   },
+   "order": 30
+  },
+  {
+   "id": "anime",
+   "name": {
+    "ar": "أنمي",
+    "en": "Anime"
+   },
+   "order": 40
+  },
+  {
+   "id": "rooms",
+   "name": {
+    "ar": "غرف وأجواء",
+    "en": "Cozy rooms"
+   },
+   "order": 70
+  },
+  {
    "id": "nature",
    "name": {
     "ar": "طبيعة",
@@ -19,15 +51,220 @@
    "order": 75
   },
   {
+   "id": "scenery",
+   "name": {
+    "ar": "مناظر ومدن",
+    "en": "Scenery"
+   },
+   "order": 80
+  },
+  {
    "id": "abstract",
    "name": {
     "ar": "تجريدي",
     "en": "Abstract"
    },
    "order": 90
+  },
+  {
+   "id": "minimal",
+   "name": {
+    "ar": "بسيطة",
+    "en": "Minimal"
+   },
+   "order": 100
   }
  ],
  "items": [
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1171692,
+   "sha256": "fd13919e67c1938b5e6565ff0bee4c25062f0d9ddaf96c4b95f57bc4d086d903",
+   "duration": 10.0,
+   "firstFrameBytes": 58602,
+   "id": "space/d5ui-astronaut-deep-blue",
+   "file": "D5Ui-Astronaut-Deep-Blue.mp4",
+   "path": "space/D5Ui-Astronaut-Deep-Blue.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Astronaut-Deep-Blue.mp4",
+   "category": "space",
+   "title": {
+    "ar": "غوص في الفضاء",
+    "en": "Astronaut deep blue"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3852709,
+   "sha256": "52813d0185f7cf7f256c088d1502dec581fc6f532171287694b72043e77e0a41",
+   "duration": 10.0,
+   "firstFrameBytes": 295335,
+   "id": "space/d5ui-astronaut-freefall",
+   "file": "D5Ui-Astronaut-Freefall.mp4",
+   "path": "space/D5Ui-Astronaut-Freefall.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Astronaut-Freefall.mp4",
+   "category": "space",
+   "title": {
+    "ar": "سقوط رائد الفضاء",
+    "en": "Astronaut freefall"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1826,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 778111,
+   "sha256": "956e55fee40f8c0d9aecf7ef40678631d42d0517295392454ce24f8a824797a6",
+   "duration": 10.03,
+   "firstFrameBytes": 85308,
+   "id": "space/d5ui-astronaut-jellyfish",
+   "file": "D5Ui-Astronaut-Jellyfish.mp4",
+   "path": "space/D5Ui-Astronaut-Jellyfish.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Astronaut-Jellyfish.mp4",
+   "category": "space",
+   "title": {
+    "ar": "رائد الفضاء وقنديل البحر",
+    "en": "Astronaut jellyfish"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1914,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2138679,
+   "sha256": "d8a65f47fb4b478f880507f91add8c439f2a1d5351bd31fb3b04e44f2a9cd5e6",
+   "duration": 10.0,
+   "firstFrameBytes": 42311,
+   "id": "space/d5ui-black-hole-accretion",
+   "file": "D5Ui-Black-Hole-Accretion.mp4",
+   "path": "space/D5Ui-Black-Hole-Accretion.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Black-Hole-Accretion.mp4",
+   "category": "space",
+   "title": {
+    "ar": "قرص الثقب الأسود",
+    "en": "Black hole accretion"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 804,
+   "codec": "h264",
+   "bytes": 3482610,
+   "sha256": "632ed4cdac8af63eec04d6a235e0295da2b63223e7b80284d8af025f2f192056",
+   "duration": 9.2,
+   "firstFrameBytes": 38759,
+   "id": "space/d5ui-black-hole-violet-ring",
+   "file": "D5Ui-Black-Hole-Violet-Ring.mp4",
+   "path": "space/D5Ui-Black-Hole-Violet-Ring.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Black-Hole-Violet-Ring.mp4",
+   "category": "space",
+   "title": {
+    "ar": "حلقة الثقب الأسود",
+    "en": "Black hole violet ring"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3361159,
+   "sha256": "15c9ad692a64a73b4ccbdd40de217e199b63910c74a7d5ff8747164c1d3cd941",
+   "duration": 10.0,
+   "firstFrameBytes": 88896,
+   "id": "space/d5ui-blue-eclipse-clouds",
+   "file": "D5Ui-Blue-Eclipse-Clouds.mp4",
+   "path": "space/D5Ui-Blue-Eclipse-Clouds.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Blue-Eclipse-Clouds.mp4",
+   "category": "space",
+   "title": {
+    "ar": "كسوف أزرق",
+    "en": "Blue eclipse clouds"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 804,
+   "codec": "h264",
+   "bytes": 2443860,
+   "sha256": "7417dd54cb50f37d4baffdf12f2a9aca0e1c4f01d447b6f1a45bb945c404c301",
+   "duration": 10.0,
+   "firstFrameBytes": 47357,
+   "id": "space/d5ui-blue-star-nebula",
+   "file": "D5Ui-Blue-Star-Nebula.mp4",
+   "path": "space/D5Ui-Blue-Star-Nebula.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Blue-Star-Nebula.mp4",
+   "category": "space",
+   "title": {
+    "ar": "نجم السديم الأزرق",
+    "en": "Blue star nebula"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 9778667,
+   "sha256": "5f684ef5d6533312a38849001a7f78567a622f793d50ab7b519ed882c5889356",
+   "duration": 10.0,
+   "firstFrameBytes": 116718,
+   "id": "space/d5ui-butterfly-nebula",
+   "file": "D5Ui-Butterfly-Nebula.mp4",
+   "path": "space/D5Ui-Butterfly-Nebula.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Butterfly-Nebula.mp4",
+   "category": "space",
+   "title": {
+    "ar": "سديم الفراشة",
+    "en": "Butterfly nebula"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3703956,
+   "sha256": "6e1dd7c2d570a6ccbd33801d74b36215121c5c44e4e464efe95610828b213a81",
+   "duration": 10.0,
+   "firstFrameBytes": 160975,
+   "id": "space/d5ui-crimson-nebula",
+   "file": "D5Ui-Crimson-Nebula.mp4",
+   "path": "space/D5Ui-Crimson-Nebula.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Crimson-Nebula.mp4",
+   "category": "space",
+   "title": {
+    "ar": "سديم قرمزي",
+    "en": "Crimson nebula"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
   {
    "type": "video",
    "width": 1920,
@@ -50,6 +287,279 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1658487,
+   "sha256": "ded3862f142183a0d55fb377b190bc57e1a9be8be11b003e6a6aab40b37e5d29",
+   "duration": 10.0,
+   "firstFrameBytes": 86102,
+   "id": "space/d5ui-earth-night-side",
+   "file": "D5Ui-Earth-Night-Side.mp4",
+   "path": "space/D5Ui-Earth-Night-Side.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Earth-Night-Side.mp4",
+   "category": "space",
+   "title": {
+    "ar": "الأرض ليلاً",
+    "en": "Earth night side"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 4703099,
+   "sha256": "5908d38c3cfb578ff544323915e4ee755139da93cdf4c0093a4e814db4cc945b",
+   "duration": 10.0,
+   "firstFrameBytes": 103979,
+   "id": "space/d5ui-emerald-galaxy",
+   "file": "D5Ui-Emerald-Galaxy.mp4",
+   "path": "space/D5Ui-Emerald-Galaxy.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Emerald-Galaxy.mp4",
+   "category": "space",
+   "title": {
+    "ar": "المجرة الزمردية",
+    "en": "Emerald galaxy"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1728,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2783435,
+   "sha256": "50385ebceaef8967846f3a07f1b02381a40c2ebd37a5c54ea85ccfe3a8242a2b",
+   "duration": 10.0,
+   "firstFrameBytes": 67942,
+   "id": "space/d5ui-event-horizon-walker",
+   "file": "D5Ui-Event-Horizon-Walker.mp4",
+   "path": "space/D5Ui-Event-Horizon-Walker.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Event-Horizon-Walker.mp4",
+   "category": "space",
+   "title": {
+    "ar": "أفق الحدث",
+    "en": "Event horizon walker"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 8055260,
+   "sha256": "62228fc59c25f954cebcce702ffa897679b13b0a53b19b01de18704196087368",
+   "duration": 10.0,
+   "firstFrameBytes": 119093,
+   "id": "space/d5ui-galaxy-bright-core",
+   "file": "D5Ui-Galaxy-Bright-Core.mp4",
+   "path": "space/D5Ui-Galaxy-Bright-Core.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Galaxy-Bright-Core.mp4",
+   "category": "space",
+   "title": {
+    "ar": "قلب المجرة",
+    "en": "Galaxy bright core"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 6774949,
+   "sha256": "2f70cfaa15c6b8d2575fa9194fa856b7a00d50d74e9e468f904f0bfb11a342b2",
+   "duration": 10.03,
+   "firstFrameBytes": 43684,
+   "id": "space/d5ui-galaxy-edge-dawn",
+   "file": "D5Ui-Galaxy-Edge-Dawn.mp4",
+   "path": "space/D5Ui-Galaxy-Edge-Dawn.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Galaxy-Edge-Dawn.mp4",
+   "category": "space",
+   "title": {
+    "ar": "حافة المجرة",
+    "en": "Galaxy edge dawn"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 5036587,
+   "sha256": "8ad648cfea1215aa2bb218a676ca3a414487ba2a2a7a630cff3c0f9bbe4b99ce",
+   "duration": 10.0,
+   "firstFrameBytes": 110684,
+   "id": "space/d5ui-magenta-nebula",
+   "file": "D5Ui-Magenta-Nebula.mp4",
+   "path": "space/D5Ui-Magenta-Nebula.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Magenta-Nebula.mp4",
+   "category": "space",
+   "title": {
+    "ar": "السديم الأرجواني",
+    "en": "Magenta nebula"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 7306121,
+   "sha256": "61fc8e7b0bfd50bd291746e6b3a3e404345e5993b929946751ab35e8045e55ec",
+   "duration": 10.0,
+   "firstFrameBytes": 240284,
+   "id": "space/d5ui-milky-way-starfield",
+   "file": "D5Ui-Milky-Way-Starfield.mp4",
+   "path": "space/D5Ui-Milky-Way-Starfield.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Milky-Way-Starfield.mp4",
+   "category": "space",
+   "title": {
+    "ar": "درب التبانة",
+    "en": "Milky way starfield"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1880,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1410224,
+   "sha256": "bef9da8fe4f7b0f9f70f0ae639769b89afa85b6a081797dc838ad2a9bb552afe",
+   "duration": 10.03,
+   "firstFrameBytes": 80522,
+   "id": "space/d5ui-orbit-window",
+   "file": "D5Ui-Orbit-Window.mp4",
+   "path": "space/D5Ui-Orbit-Window.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Orbit-Window.mp4",
+   "category": "space",
+   "title": {
+    "ar": "نافذة المدار",
+    "en": "Orbit window"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1906,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1414954,
+   "sha256": "2286fc757a312a9c7da5554916e0553f2787a3a51eb08a5231e86d1c5b25789d",
+   "duration": 10.0,
+   "firstFrameBytes": 97461,
+   "id": "space/d5ui-planet-horizon-teal",
+   "file": "D5Ui-Planet-Horizon-Teal.mp4",
+   "path": "space/D5Ui-Planet-Horizon-Teal.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Planet-Horizon-Teal.mp4",
+   "category": "space",
+   "title": {
+    "ar": "أفق الكوكب",
+    "en": "Planet horizon teal"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1788509,
+   "sha256": "e697e32fb2f11c602396ae074848305af973184406d64aa4b3678b1f7d608dc1",
+   "duration": 10.0,
+   "firstFrameBytes": 176165,
+   "id": "space/d5ui-space-portal-gate",
+   "file": "D5Ui-Space-Portal-Gate.mp4",
+   "path": "space/D5Ui-Space-Portal-Gate.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-Portal-Gate.mp4",
+   "category": "space",
+   "title": {
+    "ar": "بوابة الفضاء",
+    "en": "Space portal gate"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1871145,
+   "sha256": "19abee106631e41f21de62c35aa025c6d0ed7b403e17207523f05be75eca5d04",
+   "duration": 10.0,
+   "firstFrameBytes": 65165,
+   "id": "space/d5ui-spiral-galaxy-dark",
+   "file": "D5Ui-Spiral-Galaxy-Dark.mp4",
+   "path": "space/D5Ui-Spiral-Galaxy-Dark.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Spiral-Galaxy-Dark.mp4",
+   "category": "space",
+   "title": {
+    "ar": "مجرة حلزونية",
+    "en": "Spiral galaxy dark"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1780,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2294864,
+   "sha256": "904d6664fc25d1fbbd9888053107fd16348a6b8f2e4320100dcc2c8a480c8878",
+   "duration": 10.0,
+   "firstFrameBytes": 119550,
+   "id": "space/d5ui-spiral-galaxy-dust",
+   "file": "D5Ui-Spiral-Galaxy-Dust.mp4",
+   "path": "space/D5Ui-Spiral-Galaxy-Dust.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Spiral-Galaxy-Dust.mp4",
+   "category": "space",
+   "title": {
+    "ar": "غبار المجرة",
+    "en": "Spiral galaxy dust"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 804,
+   "codec": "h264",
+   "bytes": 2012910,
+   "sha256": "5dc21e535b9263b9f90d9dfb63e7ea55b61251bf174484f4197a824851a75d6b",
+   "duration": 10.03,
+   "firstFrameBytes": 180695,
+   "id": "space/d5ui-starship-debris",
+   "file": "D5Ui-Starship-Debris.mp4",
+   "path": "space/D5Ui-Starship-Debris.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Starship-Debris.mp4",
+   "category": "space",
+   "title": {
+    "ar": "المركبة بين الحطام",
+    "en": "Starship debris"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
    "type": "image",
    "width": 1920,
    "height": 1080,
@@ -64,6 +574,468 @@
    "title": {
     "ar": "سماء هادئة",
     "en": "Still stars"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2993633,
+   "sha256": "be6e747e7baed00c54016806286de8c32e46666cd06e41da12f642dc662b2aac",
+   "duration": 10.0,
+   "firstFrameBytes": 96300,
+   "id": "space/d5ui-teal-galaxy",
+   "file": "D5Ui-Teal-Galaxy.mp4",
+   "path": "space/D5Ui-Teal-Galaxy.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Teal-Galaxy.mp4",
+   "category": "space",
+   "title": {
+    "ar": "المجرة الفيروزية",
+    "en": "Teal galaxy"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3472411,
+   "sha256": "29d42ce8337b9927ccd5e21ec9b35710bfefe6e550395bb82b23e266552724a4",
+   "duration": 10.0,
+   "firstFrameBytes": 45071,
+   "id": "space/d5ui-tech-planet-trail",
+   "file": "D5Ui-Tech-Planet-Trail.mp4",
+   "path": "space/D5Ui-Tech-Planet-Trail.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Tech-Planet-Trail.mp4",
+   "category": "space",
+   "title": {
+    "ar": "الكوكب التقني",
+    "en": "Tech planet trail"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1010231,
+   "sha256": "1f39c595dfb6634f49921a1714d4643fcf4ca721c4b7690496364f5a7c4f92d2",
+   "duration": 10.0,
+   "firstFrameBytes": 299099,
+   "id": "animals/d5ui-cat-and-bubbles",
+   "file": "D5Ui-Cat-And-Bubbles.mp4",
+   "path": "animals/D5Ui-Cat-And-Bubbles.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Cat-And-Bubbles.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "القطة والفقاعات",
+    "en": "Cat and bubbles"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 4740901,
+   "sha256": "49f8c6c11746ad31a8cc31c5fb402ba0cca9d94e8b72c5cb85e010ab94a47119",
+   "duration": 10.0,
+   "firstFrameBytes": 114193,
+   "id": "animals/d5ui-cat-underwater",
+   "file": "D5Ui-Cat-Underwater.mp4",
+   "path": "animals/D5Ui-Cat-Underwater.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Cat-Underwater.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة تحت الماء",
+    "en": "Cat underwater"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2908109,
+   "sha256": "728157b2250bdb478f09b0c579c65c63b6391e33d3c468d1e0d12daa19d2af41",
+   "duration": 10.03,
+   "firstFrameBytes": 94324,
+   "id": "animals/d5ui-galaxy-cat-in-hand",
+   "file": "D5Ui-Galaxy-Cat-In-Hand.mp4",
+   "path": "animals/D5Ui-Galaxy-Cat-In-Hand.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Galaxy-Cat-In-Hand.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة المجرة",
+    "en": "Galaxy cat in hand"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1464857,
+   "sha256": "c5123e5446a814fe3c93acc841f5cb90b8a8a10088615cc1594280f28ca3b3da",
+   "duration": 10.03,
+   "firstFrameBytes": 85766,
+   "id": "animals/d5ui-ginger-cat-profile",
+   "file": "D5Ui-Ginger-Cat-Profile.mp4",
+   "path": "animals/D5Ui-Ginger-Cat-Profile.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Ginger-Cat-Profile.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "القط البرتقالي",
+    "en": "Ginger cat profile"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1060,
+   "codec": "h264",
+   "bytes": 2528989,
+   "sha256": "be575462ef8da066ceb646ff5feb24b7cd01797bcc37cac7d6e126e78c129cad",
+   "duration": 10.0,
+   "firstFrameBytes": 145655,
+   "id": "animals/d5ui-happy-fox-stream",
+   "file": "D5Ui-Happy-Fox-Stream.mp4",
+   "path": "animals/D5Ui-Happy-Fox-Stream.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Happy-Fox-Stream.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "الثعلب السعيد",
+    "en": "Happy fox stream"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1728,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2921158,
+   "sha256": "68f3bda9690e9322d3c29643844d7d1868e89a41a004a86c5e6fdc81f9f067b3",
+   "duration": 10.03,
+   "firstFrameBytes": 132103,
+   "id": "animals/d5ui-rainbow-cat",
+   "file": "D5Ui-Rainbow-Cat.mp4",
+   "path": "animals/D5Ui-Rainbow-Cat.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Rainbow-Cat.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "القط الملون",
+    "en": "Rainbow cat"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1071432,
+   "sha256": "86889ff73db6180688dab51e6694681b40cb8380518fc17179115cb1cd83bb76",
+   "duration": 10.0,
+   "firstFrameBytes": 56260,
+   "id": "animals/d5ui-white-cat-night",
+   "file": "D5Ui-White-Cat-Night.mp4",
+   "path": "animals/D5Ui-White-Cat-Night.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-White-Cat-Night.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة الليل البيضاء",
+    "en": "White cat night"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1995669,
+   "sha256": "bbda517de6af2f3ebd58cbb21ba68e571b06d951f5522ec0335c06ec28eb1a21",
+   "duration": 10.0,
+   "firstFrameBytes": 164673,
+   "id": "cartoons/d5ui-fishing-cats-sunset",
+   "file": "D5Ui-Fishing-Cats-Sunset.mp4",
+   "path": "cartoons/D5Ui-Fishing-Cats-Sunset.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Fishing-Cats-Sunset.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "القطط الصيادة",
+    "en": "Fishing cats sunset"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2592842,
+   "sha256": "7a90b0f252f860fb62c07466276d48123874b552a9af52dcaec75ceda981c4b4",
+   "duration": 10.0,
+   "firstFrameBytes": 117969,
+   "id": "cartoons/d5ui-panda-headphones-garden",
+   "file": "D5Ui-Panda-Headphones-Garden.mp4",
+   "path": "cartoons/D5Ui-Panda-Headphones-Garden.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Panda-Headphones-Garden.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "باندا في الحديقة",
+    "en": "Panda headphones garden"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3532014,
+   "sha256": "aa24ec3d7938d3f00dbe3ab835e02d1fd33de92f1e8c63cf81a90d5585e505e0",
+   "duration": 10.0,
+   "firstFrameBytes": 125067,
+   "id": "cartoons/d5ui-shiba-hot-spring",
+   "file": "D5Ui-Shiba-Hot-Spring.mp4",
+   "path": "cartoons/D5Ui-Shiba-Hot-Spring.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Shiba-Hot-Spring.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "حمام الشيبا الساخن",
+    "en": "Shiba hot spring"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1347580,
+   "sha256": "47b5fc31f468d63b284fe2acc1604a712e1497e7f8932d2d4ae896b8dc822ba8",
+   "duration": 10.0,
+   "firstFrameBytes": 108617,
+   "id": "anime/d5ui-girl-and-kittens-night",
+   "file": "D5Ui-Girl-And-Kittens-Night.mp4",
+   "path": "anime/D5Ui-Girl-And-Kittens-Night.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Girl-And-Kittens-Night.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "الفتاة والقطط",
+    "en": "Girl and kittens night"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 199546,
+   "sha256": "cd1c75696d8223294b148f914a0ebff135ace166925cb37edf7d9240c87bd07b",
+   "duration": 5.0,
+   "firstFrameBytes": 27021,
+   "id": "anime/d5ui-kiwi-popsicle-girl",
+   "file": "D5Ui-Kiwi-Popsicle-Girl.mp4",
+   "path": "anime/D5Ui-Kiwi-Popsicle-Girl.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Kiwi-Popsicle-Girl.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "مثلجات الكيوي",
+    "en": "Kiwi popsicle girl"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1820,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1037496,
+   "sha256": "bf34b7f799715414fdc1b930e6ee2f91008d9b9cd513f78ad5d8b7cc366d47d8",
+   "duration": 10.0,
+   "firstFrameBytes": 137588,
+   "id": "anime/d5ui-radio-dishes-milky-way",
+   "file": "D5Ui-Radio-Dishes-Milky-Way.mp4",
+   "path": "anime/D5Ui-Radio-Dishes-Milky-Way.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Radio-Dishes-Milky-Way.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "أطباق درب التبانة",
+    "en": "Radio dishes milky way"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1010,
+   "codec": "h264",
+   "bytes": 955834,
+   "sha256": "791b36657e13c48cc713e91aef90cb176137b4b5d38f9d901abe62ddf9037285",
+   "duration": 10.0,
+   "firstFrameBytes": 145779,
+   "id": "anime/d5ui-sunset-train-cat",
+   "file": "D5Ui-Sunset-Train-Cat.mp4",
+   "path": "anime/D5Ui-Sunset-Train-Cat.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Sunset-Train-Cat.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "قطار الغروب",
+    "en": "Sunset train cat"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2162466,
+   "sha256": "daf1edd21ce622556e89d73c1e4f867db59adbb084fc273dac339195f55b64e4",
+   "duration": 10.03,
+   "firstFrameBytes": 162927,
+   "id": "rooms/d5ui-blossom-tree-house",
+   "file": "D5Ui-Blossom-Tree-House.mp4",
+   "path": "rooms/D5Ui-Blossom-Tree-House.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Blossom-Tree-House.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "بيت الشجرة المزهر",
+    "en": "Blossom tree house"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 4320849,
+   "sha256": "a905de677d9d00021a4ff80f423a1184a00d56b08e1ce7d2b1a17fc0db69655b",
+   "duration": 10.0,
+   "firstFrameBytes": 170154,
+   "id": "rooms/d5ui-forest-cabin-fireplace",
+   "file": "D5Ui-Forest-Cabin-Fireplace.mp4",
+   "path": "rooms/D5Ui-Forest-Cabin-Fireplace.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Forest-Cabin-Fireplace.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "كوخ الغابة",
+    "en": "Forest cabin fireplace"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2120865,
+   "sha256": "ca9752a48a4e9855ed4db929799df71e829381e8a39cd5a8eed78ef8fb68b670",
+   "duration": 10.0,
+   "firstFrameBytes": 174567,
+   "id": "rooms/d5ui-hacker-studio",
+   "file": "D5Ui-Hacker-Studio.mp4",
+   "path": "rooms/D5Ui-Hacker-Studio.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Hacker-Studio.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "استوديو المبرمج",
+    "en": "Hacker studio"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1552653,
+   "sha256": "44d504990555bfea1fc7716172a56f1bc0f0bc959d35497bf329f6045a79f4da",
+   "duration": 10.0,
+   "firstFrameBytes": 114229,
+   "id": "rooms/d5ui-monster-gaming-den",
+   "file": "D5Ui-Monster-Gaming-Den.mp4",
+   "path": "rooms/D5Ui-Monster-Gaming-Den.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Monster-Gaming-Den.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "غرفة اللاعب",
+    "en": "Monster gaming den"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2158302,
+   "sha256": "176e068e2aec8449895e2a42bdf27748d8cff3b4078e14e04ea803e3f92c9400",
+   "duration": 10.0,
+   "firstFrameBytes": 310485,
+   "id": "rooms/d5ui-orbital-bedroom",
+   "file": "D5Ui-Orbital-Bedroom.mp4",
+   "path": "rooms/D5Ui-Orbital-Bedroom.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Orbital-Bedroom.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "غرفة المدار",
+    "en": "Orbital bedroom"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2194515,
+   "sha256": "6b4b5ea9886e4d287f28446b29a96723ee9d196edd8ff2aa4f014af1c24b6fa5",
+   "duration": 10.0,
+   "firstFrameBytes": 270734,
+   "id": "rooms/d5ui-sunny-bedroom-cat",
+   "file": "D5Ui-Sunny-Bedroom-Cat.mp4",
+   "path": "rooms/D5Ui-Sunny-Bedroom-Cat.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Sunny-Bedroom-Cat.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "غرفة مشمسة",
+    "en": "Sunny bedroom cat"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -89,6 +1061,132 @@
   },
   {
    "type": "video",
+   "width": 848,
+   "height": 476,
+   "codec": "h264",
+   "bytes": 810601,
+   "sha256": "92524e6d567f29f3db633ebc2deef721f571950ffc23e875332cc2af82aac395",
+   "duration": 8.0,
+   "firstFrameBytes": 51922,
+   "id": "scenery/d5ui-doha-skyline-timelapse",
+   "file": "D5Ui-Doha-Skyline-Timelapse.mp4",
+   "path": "scenery/D5Ui-Doha-Skyline-Timelapse.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Doha-Skyline-Timelapse.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "أبراج الدوحة",
+    "en": "Doha skyline timelapse"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3967346,
+   "sha256": "016e938277e2b72b77c395e988f2c26b35da00075717775c35b2c4102f1cb3fa",
+   "duration": 10.0,
+   "firstFrameBytes": 196857,
+   "id": "scenery/d5ui-japanese-autumn-garden",
+   "file": "D5Ui-Japanese-Autumn-Garden.mp4",
+   "path": "scenery/D5Ui-Japanese-Autumn-Garden.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Japanese-Autumn-Garden.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "حديقة يابانية خريفية",
+    "en": "Japanese autumn garden"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1768,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 710228,
+   "sha256": "aa6f76351961e6fe941578b61edb5f9f6dc02f72dc384288edde97f2d48f49f3",
+   "duration": 10.0,
+   "firstFrameBytes": 84233,
+   "id": "scenery/d5ui-moon-arch-shore",
+   "file": "D5Ui-Moon-Arch-Shore.mp4",
+   "path": "scenery/D5Ui-Moon-Arch-Shore.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Moon-Arch-Shore.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "قوس القمر",
+    "en": "Moon arch shore"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1060,
+   "codec": "h264",
+   "bytes": 1125255,
+   "sha256": "5e80ed2ab80f620b7579f758010681d7270dac2e8505900497cd4b8b4fa09a9b",
+   "duration": 10.0,
+   "firstFrameBytes": 33313,
+   "id": "scenery/d5ui-ocean-dusk-horizon",
+   "file": "D5Ui-Ocean-Dusk-Horizon.mp4",
+   "path": "scenery/D5Ui-Ocean-Dusk-Horizon.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Ocean-Dusk-Horizon.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "أفق البحر",
+    "en": "Ocean dusk horizon"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2163049,
+   "sha256": "76273d8e222cc47f322e53aef746d2768eb9c9a48058426fac0eddfeb0bbfc1a",
+   "duration": 9.9,
+   "firstFrameBytes": 325144,
+   "id": "scenery/d5ui-overgrown-tunnel",
+   "file": "D5Ui-Overgrown-Tunnel.mp4",
+   "path": "scenery/D5Ui-Overgrown-Tunnel.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Overgrown-Tunnel.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "نفق الخضرة",
+    "en": "Overgrown tunnel"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3155566,
+   "sha256": "93796856346660678f8551e8f21aef607cd723a2efdcc0ac2240c1144a3a6eb1",
+   "duration": 10.0,
+   "firstFrameBytes": 150175,
+   "id": "scenery/d5ui-sea-view-arches",
+   "file": "D5Ui-Sea-View-Arches.mp4",
+   "path": "scenery/D5Ui-Sea-View-Arches.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Sea-View-Arches.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "أقواس البحر",
+    "en": "Sea view arches"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
    "width": 1920,
    "height": 1080,
    "codec": "h264",
@@ -104,6 +1202,300 @@
    "title": {
     "ar": "انسياب الشفق",
     "en": "Aurora flow"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 8952042,
+   "sha256": "5524f9de01b81eb88ec1d32b5855d3f9e83667919de269e724a5d38e82059def",
+   "duration": 10.0,
+   "firstFrameBytes": 218958,
+   "id": "abstract/d5ui-blue-light-orbits",
+   "file": "D5Ui-Blue-Light-Orbits.mp4",
+   "path": "abstract/D5Ui-Blue-Light-Orbits.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Blue-Light-Orbits.mp4",
+   "category": "abstract",
+   "title": {
+    "ar": "مدارات ضوئية",
+    "en": "Blue light orbits"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 604714,
+   "sha256": "e3eff4983a49c81ad93f1a322a9abb00ac1b30115db29c02624ba8caf86bf604",
+   "duration": 10.0,
+   "firstFrameBytes": 20997,
+   "id": "abstract/d5ui-dark-silk-waves",
+   "file": "D5Ui-Dark-Silk-Waves.mp4",
+   "path": "abstract/D5Ui-Dark-Silk-Waves.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Dark-Silk-Waves.mp4",
+   "category": "abstract",
+   "title": {
+    "ar": "أمواج حريرية",
+    "en": "Dark silk waves"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 838845,
+   "sha256": "2441148fdafd1b09516ac9ebc1fab116dc906427ed34e4646bd6cfe66ec84932",
+   "duration": 10.0,
+   "firstFrameBytes": 44232,
+   "id": "abstract/d5ui-galaxy-jelly",
+   "file": "D5Ui-Galaxy-Jelly.mp4",
+   "path": "abstract/D5Ui-Galaxy-Jelly.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Galaxy-Jelly.mp4",
+   "category": "abstract",
+   "title": {
+    "ar": "حلوى المجرة",
+    "en": "Galaxy jelly"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3090799,
+   "sha256": "c939b1727178610e85287635216345fa06d8e34d1c869fbd4213f8c384b08ac1",
+   "duration": 10.0,
+   "firstFrameBytes": 106164,
+   "id": "abstract/d5ui-moon-swirl-art",
+   "file": "D5Ui-Moon-Swirl-Art.mp4",
+   "path": "abstract/D5Ui-Moon-Swirl-Art.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Moon-Swirl-Art.mp4",
+   "category": "abstract",
+   "title": {
+    "ar": "دوامة القمر",
+    "en": "Moon swirl art"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 6667560,
+   "sha256": "5bfbdebd298b3d21431a5ed289bf72fc8174cd1fd17b942fe29865715b6b115d",
+   "duration": 8.6,
+   "firstFrameBytes": 93436,
+   "id": "abstract/d5ui-tech-iris-hud",
+   "file": "D5Ui-Tech-Iris-HUD.mp4",
+   "path": "abstract/D5Ui-Tech-Iris-HUD.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Tech-Iris-HUD.mp4",
+   "category": "abstract",
+   "title": {
+    "ar": "عدسة رقمية",
+    "en": "Tech iris hud"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 43767,
+   "sha256": "dcc05078da89cda73c2138c4382aebaf750a1ed81fd616fe1c1a7e21717ab8fa",
+   "duration": 4.83,
+   "firstFrameBytes": 5835,
+   "id": "minimal/d5ui-black-cat-coral",
+   "file": "D5Ui-Black-Cat-Coral.mp4",
+   "path": "minimal/D5Ui-Black-Cat-Coral.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Black-Cat-Coral.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "القط الأسود",
+    "en": "Black cat coral"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1858,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 457956,
+   "sha256": "0afd52efd3dee99574a96106e1d396e5d2dcc9b6dfa596800a5eb13f8a72ab4f",
+   "duration": 10.0,
+   "firstFrameBytes": 23183,
+   "id": "minimal/d5ui-bottled-sea-creatures",
+   "file": "D5Ui-Bottled-Sea-Creatures.mp4",
+   "path": "minimal/D5Ui-Bottled-Sea-Creatures.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Bottled-Sea-Creatures.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "قوارير البحر",
+    "en": "Bottled sea creatures"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 864847,
+   "sha256": "9e81cb1f5fd10da0630892783f6c4ebc77b2838a7619610a33b6557770b21b75",
+   "duration": 6.0,
+   "firstFrameBytes": 43927,
+   "id": "minimal/d5ui-gear-heart",
+   "file": "D5Ui-Gear-Heart.mp4",
+   "path": "minimal/D5Ui-Gear-Heart.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Gear-Heart.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "قلب التروس",
+    "en": "Gear heart"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 275897,
+   "sha256": "9b5a7059c3f23030742abf23f380acff222a9e9347b3025b6290dcfd54c2597a",
+   "duration": 8.93,
+   "firstFrameBytes": 15118,
+   "id": "minimal/d5ui-happy-cow-green",
+   "file": "D5Ui-Happy-Cow-Green.mp4",
+   "path": "minimal/D5Ui-Happy-Cow-Green.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Happy-Cow-Green.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "البقرة السعيدة",
+    "en": "Happy cow green"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 36503,
+   "sha256": "01f51255f1e1acb0a7c74051fcbc97e6a470dd0ccc21218bc420651492a0651b",
+   "duration": 1.93,
+   "firstFrameBytes": 28923,
+   "id": "minimal/d5ui-haunted-house-pink",
+   "file": "D5Ui-Haunted-House-Pink.mp4",
+   "path": "minimal/D5Ui-Haunted-House-Pink.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Haunted-House-Pink.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "البيت المسكون",
+    "en": "Haunted house pink"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1906,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 187508,
+   "sha256": "ae5a743fd6b67091d25da73197ec99593e6506e8ae83a8c4f794eda3dae4f829",
+   "duration": 10.0,
+   "firstFrameBytes": 10224,
+   "id": "minimal/d5ui-mini-solar-system",
+   "file": "D5Ui-Mini-Solar-System.mp4",
+   "path": "minimal/D5Ui-Mini-Solar-System.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Mini-Solar-System.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "مجموعة شمسية مبسطة",
+    "en": "Mini solar system"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1860,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 299956,
+   "sha256": "80bc7ea97de36499f9caecc21c2f4f8b05e5bfc473339d3eb1b9aba91f9f0eb3",
+   "duration": 10.0,
+   "firstFrameBytes": 24423,
+   "id": "minimal/d5ui-shiba-ramen",
+   "file": "D5Ui-Shiba-Ramen.mp4",
+   "path": "minimal/D5Ui-Shiba-Ramen.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Shiba-Ramen.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "شيبا والرامن",
+    "en": "Shiba ramen"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1858,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 169717,
+   "sha256": "e0d951b962b5b4a0269b1214a318525379ca6b4a953dce0ae995484a07bbc882",
+   "duration": 10.0,
+   "firstFrameBytes": 8359,
+   "id": "minimal/d5ui-two-piglets-sky",
+   "file": "D5Ui-Two-Piglets-Sky.mp4",
+   "path": "minimal/D5Ui-Two-Piglets-Sky.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Two-Piglets-Sky.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "خنزيران صغيران",
+    "en": "Two piglets sky"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 153060,
+   "sha256": "adcec6069327f31582a07cd8fc6915d55b1f00797da0f8f76e2151105f509ed1",
+   "duration": 7.0,
+   "firstFrameBytes": 23781,
+   "id": "minimal/d5ui-watermelon-summer",
+   "file": "D5Ui-Watermelon-Summer.mp4",
+   "path": "minimal/D5Ui-Watermelon-Summer.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Watermelon-Summer.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "صيف البطيخ",
+    "en": "Watermelon summer"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
