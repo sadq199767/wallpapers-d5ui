@@ -35,6 +35,22 @@
    "order": 40
   },
   {
+   "id": "heroes",
+   "name": {
+    "ar": "أبطال خارقون",
+    "en": "Heroes"
+   },
+   "order": 50
+  },
+  {
+   "id": "games",
+   "name": {
+    "ar": "ألعاب",
+    "en": "Games"
+   },
+   "order": 60
+  },
+  {
    "id": "rooms",
    "name": {
     "ar": "غرف وأجواء",
@@ -76,6 +92,27 @@
   }
  ],
  "items": [
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3674457,
+   "sha256": "db8daa189b03f9a1e1444ff1d4f05b265804fd13418c401c709b6b4169d57144",
+   "duration": 10.0,
+   "firstFrameBytes": 139627,
+   "id": "space/d5ui-astronaut-black-hole",
+   "file": "D5Ui-Astronaut-Black-Hole.mp4",
+   "path": "space/D5Ui-Astronaut-Black-Hole.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Astronaut-Black-Hole.mp4",
+   "category": "space",
+   "title": {
+    "ar": "أمام الثقب الأسود",
+    "en": "Astronaut Black Hole"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
   {
    "type": "video",
    "width": 1920,
@@ -396,6 +433,27 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 2970268,
+   "sha256": "ba89e47a70070e3480a24dd3c0ccf1095bab1c403280fbca2b1311ab01fc50b1",
+   "duration": 8.4,
+   "firstFrameBytes": 145912,
+   "id": "space/d5ui-golden-vortex-planet",
+   "file": "D5Ui-Golden-Vortex-Planet.mp4",
+   "path": "space/D5Ui-Golden-Vortex-Planet.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Golden-Vortex-Planet.mp4",
+   "category": "space",
+   "title": {
+    "ar": "الدوامة الذهبية",
+    "en": "Golden Vortex Planet"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 5036587,
    "sha256": "8ad648cfea1215aa2bb218a676ca3a414487ba2a2a7a630cff3c0f9bbe4b99ce",
    "duration": 10.0,
@@ -450,6 +508,27 @@
    "title": {
     "ar": "نافذة المدار",
     "en": "Orbit window"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3151232,
+   "sha256": "a4cfe355ebbfc0a7847128f69802ce45c6b094d731f4b67eb5d9765cfedd8068",
+   "duration": 10.0,
+   "firstFrameBytes": 144431,
+   "id": "space/d5ui-pink-planet-glitter",
+   "file": "D5Ui-Pink-Planet-Glitter.mp4",
+   "path": "space/D5Ui-Pink-Planet-Glitter.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Pink-Planet-Glitter.mp4",
+   "category": "space",
+   "title": {
+    "ar": "الكوكب الوردي",
+    "en": "Pink Planet Glitter"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -625,6 +704,27 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 1854979,
+   "sha256": "42291e5ebfec6adf34e4065af8ce0b358e9bb0c7fe65b852fa1d1bcf97c0623a",
+   "duration": 10.0,
+   "firstFrameBytes": 153507,
+   "id": "animals/d5ui-black-kitten-heart",
+   "file": "D5Ui-Black-Kitten-Heart.mp4",
+   "path": "animals/D5Ui-Black-Kitten-Heart.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Black-Kitten-Heart.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة القلب",
+    "en": "Black Kitten Heart"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 1010231,
    "sha256": "1f39c595dfb6634f49921a1714d4643fcf4ca721c4b7690496364f5a7c4f92d2",
    "duration": 10.0,
@@ -646,6 +746,48 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 2761338,
+   "sha256": "da96a2394d5f8dbce71b5be8ed9acd57ab39fb0d97b7d069f214a7bc090dd1ad",
+   "duration": 10.0,
+   "firstFrameBytes": 131842,
+   "id": "animals/d5ui-cat-blossom-window",
+   "file": "D5Ui-Cat-Blossom-Window.mp4",
+   "path": "animals/D5Ui-Cat-Blossom-Window.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Cat-Blossom-Window.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة النافذة المزهرة",
+    "en": "Cat Blossom Window"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1913846,
+   "sha256": "f03b0e3d44989b9592d180b84938a95e408acf5573b1066729f06e50581e8eca",
+   "duration": 10.0,
+   "firstFrameBytes": 110604,
+   "id": "animals/d5ui-cat-rain-window",
+   "file": "D5Ui-Cat-Rain-Window.mp4",
+   "path": "animals/D5Ui-Cat-Rain-Window.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Cat-Rain-Window.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة المطر",
+    "en": "Cat Rain Window"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 4740901,
    "sha256": "49f8c6c11746ad31a8cc31c5fb402ba0cca9d94e8b72c5cb85e010ab94a47119",
    "duration": 10.0,
@@ -658,6 +800,48 @@
    "title": {
     "ar": "قطة تحت الماء",
     "en": "Cat underwater"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3109473,
+   "sha256": "665eddb1280e086a1bc55f8bad06459504e01cef68a1e87c1de893993c93c9fc",
+   "duration": 10.0,
+   "firstFrameBytes": 87395,
+   "id": "animals/d5ui-duckling-lily-pond",
+   "file": "D5Ui-Duckling-Lily-Pond.mp4",
+   "path": "animals/D5Ui-Duckling-Lily-Pond.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Duckling-Lily-Pond.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "البطة الصغيرة",
+    "en": "Duckling Lily Pond"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1536,
+   "height": 864,
+   "codec": "h264",
+   "bytes": 479571,
+   "sha256": "e958fc7f27010ff6cea9a6d48771f8eed2723b6dc8a77b85aa86892def4c87c7",
+   "duration": 10.0,
+   "firstFrameBytes": 99941,
+   "id": "animals/d5ui-fluffy-kitten-sunset",
+   "file": "D5Ui-Fluffy-Kitten-Sunset.mp4",
+   "path": "animals/D5Ui-Fluffy-Kitten-Sunset.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Fluffy-Kitten-Sunset.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة وقت الغروب",
+    "en": "Fluffy Kitten Sunset"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -727,6 +911,69 @@
   },
   {
    "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1337509,
+   "sha256": "e4acc3393a915bdcffec5e1fa1b8d21130d058ed0560980d045f80fad7bc00dc",
+   "duration": 10.0,
+   "firstFrameBytes": 117577,
+   "id": "animals/d5ui-kitten-headphones",
+   "file": "D5Ui-Kitten-Headphones.mp4",
+   "path": "animals/D5Ui-Kitten-Headphones.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Kitten-Headphones.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة بسماعات",
+    "en": "Kitten Headphones"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1083166,
+   "sha256": "aed35f20dc53a0e43ea6e9357d3d3cfceb7fb41123039c78687c5a4e351d2436",
+   "duration": 10.0,
+   "firstFrameBytes": 108491,
+   "id": "animals/d5ui-kitten-yawn-sunlight",
+   "file": "D5Ui-Kitten-Yawn-Sunlight.mp4",
+   "path": "animals/D5Ui-Kitten-Yawn-Sunlight.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Kitten-Yawn-Sunlight.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "تثاؤب القطة",
+    "en": "Kitten Yawn Sunlight"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1406006,
+   "sha256": "14d1fc6f61f411cc4b33a7e0760d4c886aa012c285ee21a41d550eb0789ce76c",
+   "duration": 10.0,
+   "firstFrameBytes": 140315,
+   "id": "animals/d5ui-panda-cloud-nap",
+   "file": "D5Ui-Panda-Cloud-Nap.mp4",
+   "path": "animals/D5Ui-Panda-Cloud-Nap.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Panda-Cloud-Nap.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قيلولة الباندا",
+    "en": "Panda Cloud Nap"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
    "width": 1728,
    "height": 1080,
    "codec": "h264",
@@ -742,6 +989,27 @@
    "title": {
     "ar": "القط الملون",
     "en": "Rainbow cat"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1491662,
+   "sha256": "78223431df5a85a00a9919ba09651968c99178805dbc074dbf4ec8efe4369734",
+   "duration": 10.0,
+   "firstFrameBytes": 115199,
+   "id": "animals/d5ui-tiger-cub-stars",
+   "file": "D5Ui-Tiger-Cub-Stars.mp4",
+   "path": "animals/D5Ui-Tiger-Cub-Stars.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Tiger-Cub-Stars.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شبل النجوم",
+    "en": "Tiger Cub Stars"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -769,6 +1037,69 @@
   },
   {
    "type": "video",
+   "width": 1536,
+   "height": 864,
+   "codec": "h264",
+   "bytes": 535162,
+   "sha256": "abb0611fff07d791a57ef80afc95cbff0e206546b0577a42047074b38aba7b09",
+   "duration": 10.0,
+   "firstFrameBytes": 96697,
+   "id": "animals/d5ui-white-kitten-rooftop",
+   "file": "D5Ui-White-Kitten-Rooftop.mp4",
+   "path": "animals/D5Ui-White-Kitten-Rooftop.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-White-Kitten-Rooftop.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "قطة بيضاء فوق السطح",
+    "en": "White Kitten Rooftop"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1826,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1808833,
+   "sha256": "e5f5751e0d7a78d368f214c0e78d5b09db3049c7293ef33cebb375dfdeaaec37",
+   "duration": 10.0,
+   "firstFrameBytes": 211189,
+   "id": "cartoons/d5ui-chibi-heroes-battle",
+   "file": "D5Ui-Chibi-Heroes-Battle.mp4",
+   "path": "cartoons/D5Ui-Chibi-Heroes-Battle.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Chibi-Heroes-Battle.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "أبطال صغار",
+    "en": "Chibi Heroes Battle"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1358080,
+   "sha256": "15cdfa937e6903c873ee81af134badd5e1672ad5ebd57bf21d2f5adae4823e64",
+   "duration": 10.0,
+   "firstFrameBytes": 106339,
+   "id": "cartoons/d5ui-electric-mouse-meadow",
+   "file": "D5Ui-Electric-Mouse-Meadow.mp4",
+   "path": "cartoons/D5Ui-Electric-Mouse-Meadow.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Electric-Mouse-Meadow.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "صديق المرج",
+    "en": "Electric Mouse Meadow"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
    "width": 1920,
    "height": 1080,
    "codec": "h264",
@@ -784,6 +1115,48 @@
    "title": {
     "ar": "القطط الصيادة",
     "en": "Fishing cats sunset"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1280,
+   "height": 720,
+   "codec": "h264",
+   "bytes": 1367754,
+   "sha256": "263e2f3716ff643daf4c1ce60448e331689ba9fb92cc3ca354b99a818710d548",
+   "duration": 9.98,
+   "firstFrameBytes": 23920,
+   "id": "cartoons/d5ui-hatchlings-snow-peek",
+   "file": "D5Ui-Hatchlings-Snow-Peek.mp4",
+   "path": "cartoons/D5Ui-Hatchlings-Snow-Peek.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Hatchlings-Snow-Peek.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "فراخ الثلج",
+    "en": "Hatchlings Snow Peek"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1280,
+   "height": 720,
+   "codec": "h264",
+   "bytes": 5464608,
+   "sha256": "4dbcd9278249d42cf8b33fa624310e45bb24783ecc66d6ce4372284c72f4af29",
+   "duration": 46.42,
+   "firstFrameBytes": 40844,
+   "id": "cartoons/d5ui-hatchlings-snow-play",
+   "file": "D5Ui-Hatchlings-Snow-Play.mp4",
+   "path": "cartoons/D5Ui-Hatchlings-Snow-Play.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cartoons/D5Ui-Hatchlings-Snow-Play.mp4",
+   "category": "cartoons",
+   "title": {
+    "ar": "لعب الفراخ",
+    "en": "Hatchlings Snow Play"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -826,6 +1199,69 @@
    "title": {
     "ar": "حمام الشيبا الساخن",
     "en": "Shiba hot spring"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1020,
+   "codec": "h264",
+   "bytes": 890080,
+   "sha256": "72e8dc5dd2c8619a3d0d87223fbc1ae97793741d6842d59b0bd0e01ae87e729e",
+   "duration": 10.0,
+   "firstFrameBytes": 73197,
+   "id": "anime/d5ui-cyberpunk-crew",
+   "file": "D5Ui-Cyberpunk-Crew.mp4",
+   "path": "anime/D5Ui-Cyberpunk-Crew.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Cyberpunk-Crew.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "طاقم السايبربنك",
+    "en": "Cyberpunk Crew"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1008,
+   "codec": "h264",
+   "bytes": 731039,
+   "sha256": "50309975c0085e9786101e2ef0f3d6e7494f78d324201c1614001b03b3a37021",
+   "duration": 10.0,
+   "firstFrameBytes": 33359,
+   "id": "anime/d5ui-forest-spirit-mustard",
+   "file": "D5Ui-Forest-Spirit-Mustard.mp4",
+   "path": "anime/D5Ui-Forest-Spirit-Mustard.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Forest-Spirit-Mustard.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "روح الغابة",
+    "en": "Forest Spirit Mustard"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2853462,
+   "sha256": "e20e3fd156a2cd348aba63cdee52e90d26ded006670457977732f2630a1b1c5a",
+   "duration": 10.0,
+   "firstFrameBytes": 110453,
+   "id": "anime/d5ui-forest-spirit-umbrella",
+   "file": "D5Ui-Forest-Spirit-Umbrella.mp4",
+   "path": "anime/D5Ui-Forest-Spirit-Umbrella.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/anime/D5Ui-Forest-Spirit-Umbrella.mp4",
+   "category": "anime",
+   "title": {
+    "ar": "روح الغابة بالمظلة",
+    "en": "Forest Spirit Umbrella"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -919,6 +1355,657 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 3022709,
+   "sha256": "27a4ea8b1d6168824b4e537f26eb3f5b11d656f0253e55303b0a89335ff9583f",
+   "duration": 9.1,
+   "firstFrameBytes": 172238,
+   "id": "heroes/d5ui-avengers-assemble",
+   "file": "D5Ui-Avengers-Assemble.mp4",
+   "path": "heroes/D5Ui-Avengers-Assemble.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Avengers-Assemble.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "المنتقمون",
+    "en": "Avengers Assemble"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1319216,
+   "sha256": "06e287e24ae441fe0891e3288e1534aad31c056b142242d0f0e4bb963197e1ce",
+   "duration": 10.0,
+   "firstFrameBytes": 97365,
+   "id": "heroes/d5ui-harley-bat",
+   "file": "D5Ui-Harley-Bat.mp4",
+   "path": "heroes/D5Ui-Harley-Bat.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Harley-Bat.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "هارلي",
+    "en": "Harley Bat"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2494700,
+   "sha256": "628283413f9a4e2c9373a237a3f28076cc391509788fd6d139e3acdfd67720d9",
+   "duration": 10.0,
+   "firstFrameBytes": 17487,
+   "id": "heroes/d5ui-hero-hud-interface",
+   "file": "D5Ui-Hero-HUD-Interface.mp4",
+   "path": "heroes/D5Ui-Hero-HUD-Interface.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Hero-HUD-Interface.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "واجهة البطل",
+    "en": "Hero HUD Interface"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1826,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2896973,
+   "sha256": "76759eb381faba590d604c14c70cda4e1347b86d5bdac787db6d267663222244",
+   "duration": 10.0,
+   "firstFrameBytes": 238141,
+   "id": "heroes/d5ui-heroes-cosmic-poster",
+   "file": "D5Ui-Heroes-Cosmic-Poster.mp4",
+   "path": "heroes/D5Ui-Heroes-Cosmic-Poster.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Heroes-Cosmic-Poster.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "ملصق الأبطال الكوني",
+    "en": "Heroes Cosmic Poster"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1826,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3386422,
+   "sha256": "bd2074df8eb1b5d944763af94c084f45031e5788fb0f61d79f122e2e2ca2ea6a",
+   "duration": 10.03,
+   "firstFrameBytes": 183836,
+   "id": "heroes/d5ui-heroes-red-panels",
+   "file": "D5Ui-Heroes-Red-Panels.mp4",
+   "path": "heroes/D5Ui-Heroes-Red-Panels.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Heroes-Red-Panels.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "لوحات الأبطال",
+    "en": "Heroes Red Panels"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1826,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1802179,
+   "sha256": "6f5c08bb5e90c4600eb5ad2f39497d1a1da1b86baf5b2f0fc8b2849ab220318c",
+   "duration": 10.03,
+   "firstFrameBytes": 224836,
+   "id": "heroes/d5ui-iron-flight",
+   "file": "D5Ui-Iron-Flight.mp4",
+   "path": "heroes/D5Ui-Iron-Flight.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Iron-Flight.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "طيران الحديد",
+    "en": "Iron Flight"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1776,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3771827,
+   "sha256": "ec315a7503e7fe1c494bacd9be0ecacf1d94e2b75a15b564220c4dfee5f66e87",
+   "duration": 10.03,
+   "firstFrameBytes": 78242,
+   "id": "heroes/d5ui-iron-profile",
+   "file": "D5Ui-Iron-Profile.mp4",
+   "path": "heroes/D5Ui-Iron-Profile.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Iron-Profile.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "ملامح الحديد",
+    "en": "Iron Profile"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1060,
+   "codec": "h264",
+   "bytes": 2750568,
+   "sha256": "c0126f4761e4cecd53bf7d0c78882195464deeb361f7c4fc6da5765417a2c7e3",
+   "duration": 7.83,
+   "firstFrameBytes": 180145,
+   "id": "heroes/d5ui-iron-storm",
+   "file": "D5Ui-Iron-Storm.mp4",
+   "path": "heroes/D5Ui-Iron-Storm.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Iron-Storm.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "عاصفة الحديد",
+    "en": "Iron Storm"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1060,
+   "codec": "h264",
+   "bytes": 3625254,
+   "sha256": "3698a9f3eda95f3603625e9e423617d5415d30ab12c7554013f93aaee709d6ae",
+   "duration": 10.0,
+   "firstFrameBytes": 168244,
+   "id": "heroes/d5ui-joker-burning-street",
+   "file": "D5Ui-Joker-Burning-Street.mp4",
+   "path": "heroes/D5Ui-Joker-Burning-Street.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Joker-Burning-Street.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "الجوكر",
+    "en": "Joker Burning Street"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1850,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1443489,
+   "sha256": "e841d6468771ed3bbd10fe6a38be758f8be5cc2115bfe8495b404c208513b95e",
+   "duration": 10.0,
+   "firstFrameBytes": 75496,
+   "id": "heroes/d5ui-justice-golden",
+   "file": "D5Ui-Justice-Golden.mp4",
+   "path": "heroes/D5Ui-Justice-Golden.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Justice-Golden.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "الأبطال الذهبيون",
+    "en": "Justice Golden"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2071312,
+   "sha256": "e8ea92a985bd4d0b8e48c1d13f5b6b2fb73b023ee7c4eb91826dc8d4ffbdd8e6",
+   "duration": 10.0,
+   "firstFrameBytes": 183656,
+   "id": "heroes/d5ui-spider-alley-rest",
+   "file": "D5Ui-Spider-Alley-Rest.mp4",
+   "path": "heroes/D5Ui-Spider-Alley-Rest.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Alley-Rest.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "استراحة في الزقاق",
+    "en": "Spider Alley Rest"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1150533,
+   "sha256": "bd2229995c4532be91ece69a7145f7eb533605dd75bb125f3f48f7e887d73511",
+   "duration": 10.0,
+   "firstFrameBytes": 62766,
+   "id": "heroes/d5ui-spider-color-burst",
+   "file": "D5Ui-Spider-Color-Burst.mp4",
+   "path": "heroes/D5Ui-Spider-Color-Burst.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Color-Burst.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "انطلاقة ملونة",
+    "en": "Spider Color Burst"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 715733,
+   "sha256": "c4d17387ae87c21530c34b7d61bff19f2cf5ea5fe54bd2e68987662e316993e0",
+   "duration": 10.0,
+   "firstFrameBytes": 49029,
+   "id": "heroes/d5ui-spider-crouch-black",
+   "file": "D5Ui-Spider-Crouch-Black.mp4",
+   "path": "heroes/D5Ui-Spider-Crouch-Black.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Crouch-Black.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "وضعية الاستعداد",
+    "en": "Spider Crouch Black"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 924,
+   "codec": "h264",
+   "bytes": 597698,
+   "sha256": "df2f7f671055197de523f519aee046d14c4296665298a6c08fe67d5862f57352",
+   "duration": 8.0,
+   "firstFrameBytes": 29734,
+   "id": "heroes/d5ui-spider-hanging-red",
+   "file": "D5Ui-Spider-Hanging-Red.mp4",
+   "path": "heroes/D5Ui-Spider-Hanging-Red.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Hanging-Red.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "التعلق بالخيط",
+    "en": "Spider Hanging Red"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3288777,
+   "sha256": "62b751ada461fe75a777334405f87c633e1f7bdadbb3b876b1de942c1a019028",
+   "duration": 10.0,
+   "firstFrameBytes": 209961,
+   "id": "heroes/d5ui-spider-lightning",
+   "file": "D5Ui-Spider-Lightning.mp4",
+   "path": "heroes/D5Ui-Spider-Lightning.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Lightning.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "برق",
+    "en": "Spider Lightning"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 4864087,
+   "sha256": "d49fda5bf050ca5413e6e9be5f082de93133ed1da8470ac7f560dabc95151fa8",
+   "duration": 10.0,
+   "firstFrameBytes": 69026,
+   "id": "heroes/d5ui-spider-moon-leap",
+   "file": "D5Ui-Spider-Moon-Leap.mp4",
+   "path": "heroes/D5Ui-Spider-Moon-Leap.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Moon-Leap.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "قفزة أمام القمر",
+    "en": "Spider Moon Leap"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3536700,
+   "sha256": "e3f172f57e9b7bb6407185388460b5630258613806af9f5d2ae3107f78e190ba",
+   "duration": 10.0,
+   "firstFrameBytes": 178781,
+   "id": "heroes/d5ui-spider-neon-rain",
+   "file": "D5Ui-Spider-Neon-Rain.mp4",
+   "path": "heroes/D5Ui-Spider-Neon-Rain.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Neon-Rain.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "مطر النيون",
+    "en": "Spider Neon Rain"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1050,
+   "codec": "h264",
+   "bytes": 1478005,
+   "sha256": "217511d7e91e56328008fe9054903d9cd2ccf622e9268245ed2342850cc03dbc",
+   "duration": 10.0,
+   "firstFrameBytes": 123099,
+   "id": "heroes/d5ui-spider-purple-city",
+   "file": "D5Ui-Spider-Purple-City.mp4",
+   "path": "heroes/D5Ui-Spider-Purple-City.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Purple-City.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "سبايدرمان في المدينة البنفسجية",
+    "en": "Spider Purple City"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2864598,
+   "sha256": "72e0872ae960a952f15dff2a293198e10a92d581a5ad656d3ee6dfc6921c3175",
+   "duration": 10.0,
+   "firstFrameBytes": 104544,
+   "id": "heroes/d5ui-spider-rain",
+   "file": "D5Ui-Spider-Rain.mp4",
+   "path": "heroes/D5Ui-Spider-Rain.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Rain.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "تحت المطر",
+    "en": "Spider Rain"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2999956,
+   "sha256": "eb30b8962d42922164a180a7fcea27d5886048acb7526de3ab70fc90eb511b51",
+   "duration": 10.0,
+   "firstFrameBytes": 151755,
+   "id": "heroes/d5ui-spider-samurai-blossom",
+   "file": "D5Ui-Spider-Samurai-Blossom.mp4",
+   "path": "heroes/D5Ui-Spider-Samurai-Blossom.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Samurai-Blossom.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "الساموراي والأزهار",
+    "en": "Spider Samurai Blossom"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1751492,
+   "sha256": "433f5e75c92cb9e9d79806646e07d88da6fbcc44b875113b0f945bd41faf393e",
+   "duration": 10.0,
+   "firstFrameBytes": 93581,
+   "id": "heroes/d5ui-spider-swing-dark",
+   "file": "D5Ui-Spider-Swing-Dark.mp4",
+   "path": "heroes/D5Ui-Spider-Swing-Dark.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Swing-Dark.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "أرجوحة في الظلام",
+    "en": "Spider Swing Dark"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3264040,
+   "sha256": "c8fc3a51c881a1008de5a88557276d44eb6649285cc22d6793b67fb1f15d4211",
+   "duration": 10.0,
+   "firstFrameBytes": 69468,
+   "id": "heroes/d5ui-spider-upside-down-city",
+   "file": "D5Ui-Spider-Upside-Down-City.mp4",
+   "path": "heroes/D5Ui-Spider-Upside-Down-City.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Upside-Down-City.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "المدينة المقلوبة",
+    "en": "Spider Upside Down City"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2993574,
+   "sha256": "c64aad80f838135081de854797997ed13ac8c67e020b205159f0a4b4e53fe2e6",
+   "duration": 10.0,
+   "firstFrameBytes": 88216,
+   "id": "heroes/d5ui-spider-winter-street",
+   "file": "D5Ui-Spider-Winter-Street.mp4",
+   "path": "heroes/D5Ui-Spider-Winter-Street.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Spider-Winter-Street.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "سبايدرمان في شارع ثلجي",
+    "en": "Spider Winter Street"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1832,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2299621,
+   "sha256": "899f1795d4b4661d7679f625447ab2dd7cc5b61dbafee9b756e76843b23d0980",
+   "duration": 10.0,
+   "firstFrameBytes": 124575,
+   "id": "heroes/d5ui-war-armor",
+   "file": "D5Ui-War-Armor.mp4",
+   "path": "heroes/D5Ui-War-Armor.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-War-Armor.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "الدرع الحربي",
+    "en": "War Armor"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1862,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1863440,
+   "sha256": "873bcbf52e2b9fe5d0aa126ea4cbd12afa721f9092a091d0a2e3993da03d0aa1",
+   "duration": 10.03,
+   "firstFrameBytes": 127604,
+   "id": "heroes/d5ui-wonder-warrior",
+   "file": "D5Ui-Wonder-Warrior.mp4",
+   "path": "heroes/D5Ui-Wonder-Warrior.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/heroes/D5Ui-Wonder-Warrior.mp4",
+   "category": "heroes",
+   "title": {
+    "ar": "المحاربة",
+    "en": "Wonder Warrior"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1276939,
+   "sha256": "8b1211371a9d2d5f16a2ea5f9e7005ec8d753ae590574c3626afa0af2f521faf",
+   "duration": 7.03,
+   "firstFrameBytes": 35996,
+   "id": "games/d5ui-chibi-red-flower-girl",
+   "file": "D5Ui-Chibi-Red-Flower-Girl.mp4",
+   "path": "games/D5Ui-Chibi-Red-Flower-Girl.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Chibi-Red-Flower-Girl.mp4",
+   "category": "games",
+   "title": {
+    "ar": "فتاة الزهرة الحمراء",
+    "en": "Chibi Red Flower Girl"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2904497,
+   "sha256": "7446ea002385a3939a16fea2739d97288a853341f9bc559ccbf3068d8d4c433d",
+   "duration": 10.0,
+   "firstFrameBytes": 63819,
+   "id": "games/d5ui-red-suit-trio",
+   "file": "D5Ui-Red-Suit-Trio.mp4",
+   "path": "games/D5Ui-Red-Suit-Trio.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Red-Suit-Trio.mp4",
+   "category": "games",
+   "title": {
+    "ar": "الثلاثي الأحمر",
+    "en": "Red Suit Trio"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1050,
+   "codec": "h264",
+   "bytes": 2302761,
+   "sha256": "f507fe956934e8b0b2f6cd4fc0f6437fea593dfc8bde0feebdefcc6ed99595e1",
+   "duration": 10.0,
+   "firstFrameBytes": 301546,
+   "id": "games/d5ui-retro-arcade-room",
+   "file": "D5Ui-Retro-Arcade-Room.mp4",
+   "path": "games/D5Ui-Retro-Arcade-Room.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Retro-Arcade-Room.mp4",
+   "category": "games",
+   "title": {
+    "ar": "صالة الألعاب القديمة",
+    "en": "Retro Arcade Room"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 513077,
+   "sha256": "8322dd7d686811d099db2787bbe8f4a4e6facc8e4960385c8a5383d4651c313e",
+   "duration": 10.0,
+   "firstFrameBytes": 21143,
+   "id": "games/d5ui-retro-handheld",
+   "file": "D5Ui-Retro-Handheld.mp4",
+   "path": "games/D5Ui-Retro-Handheld.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Retro-Handheld.mp4",
+   "category": "games",
+   "title": {
+    "ar": "الجهاز القديم",
+    "en": "Retro Handheld"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2086673,
+   "sha256": "9f5996ee4e9663c495544c5238781f66cd460be26de973010cf7ea5e20c7089f",
+   "duration": 10.0,
+   "firstFrameBytes": 151923,
+   "id": "games/d5ui-ringworld-mountain",
+   "file": "D5Ui-Ringworld-Mountain.mp4",
+   "path": "games/D5Ui-Ringworld-Mountain.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Ringworld-Mountain.mp4",
+   "category": "games",
+   "title": {
+    "ar": "العالم الحلقي",
+    "en": "Ringworld Mountain"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1516867,
+   "sha256": "54d657f6841066d44334d803fb4896571e8dc6ba5248b48bdee6aa4b28798d00",
+   "duration": 10.0,
+   "firstFrameBytes": 127228,
+   "id": "games/d5ui-spirit-blossom-heroes",
+   "file": "D5Ui-Spirit-Blossom-Heroes.mp4",
+   "path": "games/D5Ui-Spirit-Blossom-Heroes.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Spirit-Blossom-Heroes.mp4",
+   "category": "games",
+   "title": {
+    "ar": "أبطال الأزهار",
+    "en": "Spirit Blossom Heroes"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 2162466,
    "sha256": "daf1edd21ce622556e89d73c1e4f867db59adbb084fc273dac339195f55b64e4",
    "duration": 10.03,
@@ -931,6 +2018,27 @@
    "title": {
     "ar": "بيت الشجرة المزهر",
     "en": "Blossom tree house"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 5073068,
+   "sha256": "9736e269d337d0e0df33c395e36d521b94eebcc27e2ee220bb583882cdd5abe4",
+   "duration": 10.0,
+   "firstFrameBytes": 144014,
+   "id": "rooms/d5ui-christmas-snow-window",
+   "file": "D5Ui-Christmas-Snow-Window.mp4",
+   "path": "rooms/D5Ui-Christmas-Snow-Window.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Christmas-Snow-Window.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "ليلة عيد الميلاد",
+    "en": "Christmas Snow Window"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -1003,6 +2111,90 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 1761334,
+   "sha256": "d01a00431a48957cfc97817f80af0ff5cde31f412f94a4529bee419b20f19721",
+   "duration": 10.0,
+   "firstFrameBytes": 192804,
+   "id": "rooms/d5ui-neon-city-loft",
+   "file": "D5Ui-Neon-City-Loft.mp4",
+   "path": "rooms/D5Ui-Neon-City-Loft.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Neon-City-Loft.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "شقة النيون",
+    "en": "Neon City Loft"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1144726,
+   "sha256": "af1bd6a8f25a433deca01978e66e651082970fa62fd166667055e36841b30843",
+   "duration": 10.0,
+   "firstFrameBytes": 98883,
+   "id": "rooms/d5ui-neon-den",
+   "file": "D5Ui-Neon-Den.mp4",
+   "path": "rooms/D5Ui-Neon-Den.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Neon-Den.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "وكر النيون",
+    "en": "Neon Den"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1222805,
+   "sha256": "2eb73e3ab400eb41031372d71e4229e956ca3eec18fff7db149387b814bccbb8",
+   "duration": 10.0,
+   "firstFrameBytes": 110318,
+   "id": "rooms/d5ui-night-market-apartment",
+   "file": "D5Ui-Night-Market-Apartment.mp4",
+   "path": "rooms/D5Ui-Night-Market-Apartment.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Night-Market-Apartment.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "شقة ليلية",
+    "en": "Night Market Apartment"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2336735,
+   "sha256": "f7062dfbed9b59598dc5f7a069fa9ee2eab0f955bf5e60a322b37f3e0c8dedbf",
+   "duration": 10.0,
+   "firstFrameBytes": 110573,
+   "id": "rooms/d5ui-night-skyline-suite",
+   "file": "D5Ui-Night-Skyline-Suite.mp4",
+   "path": "rooms/D5Ui-Night-Skyline-Suite.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Night-Skyline-Suite.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "جناح ليلي",
+    "en": "Night Skyline Suite"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 2158302,
    "sha256": "176e068e2aec8449895e2a42bdf27748d8cff3b4078e14e04ea803e3f92c9400",
    "duration": 10.0,
@@ -1015,6 +2207,69 @@
    "title": {
     "ar": "غرفة المدار",
     "en": "Orbital bedroom"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1398667,
+   "sha256": "c64b8ef25418796fa74218d577f622b1d1621550a7edbc79e1a0a447698af7e2",
+   "duration": 10.0,
+   "firstFrameBytes": 195107,
+   "id": "rooms/d5ui-purple-neon-room",
+   "file": "D5Ui-Purple-Neon-Room.mp4",
+   "path": "rooms/D5Ui-Purple-Neon-Room.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Purple-Neon-Room.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "الغرفة البنفسجية",
+    "en": "Purple Neon Room"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3437995,
+   "sha256": "7c17d529c04276ba54904e5c2d5203eaf303760d3d765fa30eb28dd92039f148",
+   "duration": 10.0,
+   "firstFrameBytes": 114089,
+   "id": "rooms/d5ui-rainy-train-compartment",
+   "file": "D5Ui-Rainy-Train-Compartment.mp4",
+   "path": "rooms/D5Ui-Rainy-Train-Compartment.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Rainy-Train-Compartment.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "مقصورة قطار ممطرة",
+    "en": "Rainy Train Compartment"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1364455,
+   "sha256": "77688f1c41eb1f7e865fadb58d52c665b9279733808d976ffc6eb62e7279181a",
+   "duration": 10.0,
+   "firstFrameBytes": 147761,
+   "id": "rooms/d5ui-starship-cockpit",
+   "file": "D5Ui-Starship-Cockpit.mp4",
+   "path": "rooms/D5Ui-Starship-Cockpit.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Starship-Cockpit.mp4",
+   "category": "rooms",
+   "title": {
+    "ar": "قمرة المركبة",
+    "en": "Starship Cockpit"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -1097,6 +2352,27 @@
    "title": {
     "ar": "حديقة يابانية خريفية",
     "en": "Japanese autumn garden"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1929043,
+   "sha256": "d9e4e8dab325dffa73dca55090d01f1e6ceca09d975743e20bd25ace8021b142",
+   "duration": 10.0,
+   "firstFrameBytes": 192192,
+   "id": "scenery/d5ui-lakeside-swing",
+   "file": "D5Ui-Lakeside-Swing.mp4",
+   "path": "scenery/D5Ui-Lakeside-Swing.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Lakeside-Swing.mp4",
+   "category": "scenery",
+   "title": {
+    "ar": "أرجوحة البحيرة",
+    "en": "Lakeside Swing"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
@@ -1433,6 +2709,48 @@
    "title": {
     "ar": "مجموعة شمسية مبسطة",
     "en": "Mini solar system"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1054,
+   "codec": "h264",
+   "bytes": 210221,
+   "sha256": "dc041b2c0a5e5cf8e827072ff14260ea765e9ffaaa966e9d0c53fe235145907a",
+   "duration": 10.03,
+   "firstFrameBytes": 14242,
+   "id": "minimal/d5ui-pac-ghost-line",
+   "file": "D5Ui-Pac-Ghost-Line.mp4",
+   "path": "minimal/D5Ui-Pac-Ghost-Line.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Pac-Ghost-Line.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "مطاردة خطية",
+    "en": "Pac Ghost Line"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1060,
+   "codec": "h264",
+   "bytes": 664457,
+   "sha256": "a1f17f0e99bcab5248ded435c2ae46737921fb88c62ffbd980de6a7a3fb75f80",
+   "duration": 10.0,
+   "firstFrameBytes": 13374,
+   "id": "minimal/d5ui-pink-puff-float",
+   "file": "D5Ui-Pink-Puff-Float.mp4",
+   "path": "minimal/D5Ui-Pink-Puff-Float.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Pink-Puff-Float.mp4",
+   "category": "minimal",
+   "title": {
+    "ar": "الكرة الوردية العائمة",
+    "en": "Pink Puff Float"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
