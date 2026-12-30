@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "base": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/",
+ "categories": [
+  {
+   "id": "space",
+   "name": {
+    "ar": "فضاء",
+    "en": "Space"
+   },
+   "order": 10
+  },
+  {
+   "id": "abstract",
+   "name": {
+    "ar": "تجريدي",
+    "en": "Abstract"
+   },
+   "order": 90
+  }
+ ],
+ "items": [
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2798693,
+   "sha256": "c3a6efd68d55b9443bc183b3c7a0db0ccea753193066f3e5b3b08e6011ea9930",
+   "duration": 8.0,
+   "firstFrameBytes": 23061,
+   "id": "space/d5ui-drifting-stars",
+   "file": "D5Ui-Drifting-Stars.mp4",
+   "path": "space/D5Ui-Drifting-Stars.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Drifting-Stars.mp4",
+   "category": "space",
+   "title": {
+    "ar": "نجوم سابحة",
+    "en": "Drifting stars"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 74524,
+   "sha256": "11e43c12f52ea02ff15a401ecc992b2c67fbfbc4f1bbf6b53bf2616a43159d29",
+   "id": "space/d5ui-still-stars",
+   "file": "D5Ui-Still-Stars.jpg",
+   "path": "space/D5Ui-Still-Stars.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Still-Stars.jpg",
+   "category": "space",
+   "title": {
+    "ar": "سماء هادئة",
+    "en": "Still stars"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 508038,
+   "sha256": "f368353bf36f5ee98d3f3bce5fc8700cc6c2dc4eb985d37f3a1657b050bb53ac",
+   "duration": 8.0,
+   "firstFrameBytes": 21724,
+   "id": "abstract/d5ui-aurora-flow",
+   "file": "D5Ui-Aurora-Flow.mp4",
+   "path": "abstract/D5Ui-Aurora-Flow.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Aurora-Flow.mp4",
+   "category": "abstract",
+   "title": {
+    "ar": "انسياب الشفق",
+    "en": "Aurora flow"
+   },
+   "added": "2026-12-30",
+   "updated": "2026-12-30"
+  }
+ ]
+}
