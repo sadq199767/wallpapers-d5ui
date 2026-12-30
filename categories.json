@@ -1,0 +1,15 @@
+{
+  "space":    { "ar": "فضاء",          "en": "Space",        "order": 10 },
+  "animals":  { "ar": "حيوانات",       "en": "Animals",      "order": 20 },
+  "cartoons": { "ar": "كرتون",         "en": "Cartoons",     "order": 30 },
+  "anime":    { "ar": "أنمي",          "en": "Anime",        "order": 40 },
+  "heroes":   { "ar": "أبطال خارقون",  "en": "Heroes",       "order": 50 },
+  "games":    { "ar": "ألعاب",         "en": "Games",        "order": 60 },
+  "rooms":    { "ar": "غرف وأجواء",    "en": "Cozy rooms",   "order": 70 },
+  "scenery":  { "ar": "مناظر ومدن",    "en": "Scenery",      "order": 80 },
+  "abstract": { "ar": "تجريدي",        "en": "Abstract",     "order": 90 },
+  "minimal":  { "ar": "بسيطة",         "en": "Minimal",      "order": 100 },
+  "cars":     { "ar": "سيارات",        "en": "Cars",         "order": 15 },
+  "nature":   { "ar": "طبيعة",         "en": "Nature",       "order": 75 },
+  "cinematic": { "ar": "سينمائي",      "en": "Cinematic",    "order": 95 }
+}

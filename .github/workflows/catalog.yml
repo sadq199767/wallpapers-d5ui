@@ -1,0 +1,47 @@
+# Rebuilds catalog.json after any push. It writes the index only: no thumbnails, no previews, no release assets.
+name: catalog
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: [catalog.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Install ffprobe
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+      - name: Build the index
+        id: build
+        run: |
+          set +e
+          python3 scripts/build_catalog.py .
+          code=$?
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          [ "$code" = 0 ] || [ "$code" = 3 ]
+      - name: Publish the index
+        run: |
+          git add catalog.json
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -qm 'Update catalog'
+          # Another upload may have landed meanwhile; the run it queued rebuilds the index again.
+          git push -q || { git pull --rebase -q && git push -q; }
+      - name: Report files that were left out
+        if: steps.build.outputs.code == '3'
+        run: |
+          echo "The catalog was published without the files listed in the errors above." >&2
+          exit 1
