@@ -3295,5 +3295,46 @@
    "added": "2026-12-30",
    "updated": "2026-12-30"
   }
+ ],
+ "pairs": [
+  {
+   "id": "light-dark/d5ui-ripples",
+   "title": {
+    "ar": "Ripples",
+    "en": "Ripples"
+   },
+   "light": {
+    "type": "image",
+    "width": 1672,
+    "height": 941,
+    "codec": "png",
+    "bytes": 1958299,
+    "sha256": "a649c6d493a045fc771707112b055b52fefc9dbfe3b5623e67dc3a6260a5d74c",
+    "file": "D5Ui-Ripples-light.png",
+    "path": "Light&Dark/D5Ui-Ripples-light.png",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Ripples-light.png",
+    "title": {
+     "ar": "Ripples",
+     "en": "Ripples"
+    }
+   },
+   "dark": {
+    "type": "image",
+    "width": 2848,
+    "height": 1600,
+    "codec": "mjpeg",
+    "bytes": 211677,
+    "sha256": "dd514cddbd709e4a908f75fa1a34a76afa4c8d8250ad965987a09c18fe4abd09",
+    "file": "D5Ui-Ripples-dark.png",
+    "path": "Light&Dark/D5Ui-Ripples-dark.png",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Ripples-dark.png",
+    "title": {
+     "ar": "Ripples",
+     "en": "Ripples"
+    }
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  }
  ]
 }
