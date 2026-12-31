@@ -3298,6 +3298,45 @@
  ],
  "pairs": [
   {
+   "id": "light-dark/d5ui-paper-boat",
+   "title": {
+    "ar": "Paper Boat",
+    "en": "Paper Boat"
+   },
+   "light": {
+    "type": "image",
+    "width": 3840,
+    "height": 2160,
+    "codec": "mjpeg",
+    "bytes": 2575080,
+    "sha256": "90a44f526faaa11f9e3cfa4bdc8181878d0a4919cdf92316b33797a18ed17567",
+    "file": "D5Ui-Paper-Boat-light.jpg",
+    "path": "Light&Dark/D5Ui-Paper-Boat-light.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Paper-Boat-light.jpg",
+    "title": {
+     "ar": "Paper Boat",
+     "en": "Paper Boat"
+    }
+   },
+   "dark": {
+    "type": "image",
+    "width": 3840,
+    "height": 2160,
+    "codec": "mjpeg",
+    "bytes": 2005734,
+    "sha256": "d4e9a3fe2b8f92b7c1bdced24838856052ce0533b5b5005895ed2baf151242f8",
+    "file": "D5Ui-Paper-Boat-dark.jpg",
+    "path": "Light&Dark/D5Ui-Paper-Boat-dark.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Paper-Boat-dark.jpg",
+    "title": {
+     "ar": "Paper Boat",
+     "en": "Paper Boat"
+    }
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
    "id": "light-dark/d5ui-ripples",
    "title": {
     "ar": "Ripples",
