@@ -59,14 +59,6 @@
    "order": 70
   },
   {
-   "id": "nature",
-   "name": {
-    "ar": "طبيعة",
-    "en": "Nature"
-   },
-   "order": 75
-  },
-  {
    "id": "scenery",
    "name": {
     "ar": "مناظر ومدن",
@@ -2291,25 +2283,6 @@
    "title": {
     "ar": "غرفة مشمسة",
     "en": "Sunny bedroom cat"
-   },
-   "added": "2026-12-30",
-   "updated": "2026-12-30"
-  },
-  {
-   "type": "image",
-   "width": 1920,
-   "height": 1080,
-   "codec": "mjpeg",
-   "bytes": 64508,
-   "sha256": "010443a2d99ba284e7ea17439f86ba2a3c2f8d3ab995b5abf50fbcc939fa1bcb",
-   "id": "nature/d5ui-dusk-dunes",
-   "file": "D5Ui-Dusk-Dunes.jpg",
-   "path": "nature/D5Ui-Dusk-Dunes.jpg",
-   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Dusk-Dunes.jpg",
-   "category": "nature",
-   "title": {
-    "ar": "تلال الغروب",
-    "en": "Dusk dunes"
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
