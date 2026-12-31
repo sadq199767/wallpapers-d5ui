@@ -9,6 +9,9 @@ the app cannot use (other container or codec, too large) is re-encoded; one it c
 
 A folder at the top of the repository is a category when its name is lower case letters, digits and dashes and it
 holds at least one valid file. A file that fails a check is left out and reported; the rest are still published.
+Light&Dark is not a category: it holds one picture twice, as D5Ui-NAME-light and D5Ui-NAME-dark. The two are listed
+together under "pairs", which older versions of the app do not read.
+
 Exit codes: 0 all good, 3 the catalog was written but some files were left out, 2 nothing was written."""
 import argparse
 import collections
@@ -32,6 +35,9 @@ MAX_ITEMS = 2000
 MEDIA = re.compile(r'\.(%s|jpg|jpeg|png|webp)$' % '|'.join(VIDEOS), re.IGNORECASE)
 PREFIX = re.compile(r'^d5ui[-_. ]*', re.IGNORECASE)
 OTHER = 'other'
+PAIRS = 'Light&Dark'
+HALF = re.compile(r'^d5ui[-_. ]+(.+?)[-_. ]+(light|dark)\.(jpg|jpeg|png|webp)$', re.IGNORECASE)
+MAX_PAIRS = 500
 
 
 class Rejected(Exception):
@@ -150,7 +156,7 @@ def convert(repo):
     changed, done = False, []
     for path, top, name in list(media_files(repo)):
         stem, ext = path.rsplit('.', 1)
-        if not top or ext not in VIDEOS or not PREFIX.match(name):
+        if not top or top == PAIRS or ext not in VIDEOS or not PREFIX.match(name):
             continue
         full = os.path.join(repo, path)
         try:
@@ -202,7 +208,7 @@ def tidy(repo):
         published = set()
     changed, moved = False, []
     for path, top, name in found:
-        if path in published or not PREFIX.match(name):
+        if top == PAIRS or path in published or not PREFIX.match(name):
             continue
         category = top if CATEGORY.match(top) else plain(top.lower(), 31)
         if not CATEGORY.match(category) or category in SKIP:
@@ -240,6 +246,98 @@ def tidy(repo):
     return moved
 
 
+def tidy_pairs(repo):
+    """Renames pair pictures whose names the app cannot read. Both halves get the same new name, and the name they
+    had stays as the pair's title."""
+    root = os.path.join(repo, PAIRS)
+    if not os.path.isdir(root):
+        return []
+    groups, taken = collections.defaultdict(list), set()
+    for name in sorted(os.listdir(root)):
+        match = HALF.match(name)
+        if match and os.path.isfile(os.path.join(root, name)):
+            stem = match.group(1)
+            if plain(stem, 60) == stem:
+                taken.add(stem.lower())
+            groups[stem].append((name, match.group(2).lower(), match.group(3).lower()))
+    titles = read_json(os.path.join(repo, 'titles.json'), {})
+    changed, moved = False, []
+    for stem, files in sorted(groups.items()):
+        if plain(stem, 60) == stem:
+            continue
+        base = plain(stem, 60) or hashlib.sha256(stem.encode('utf-8')).hexdigest()[:8]
+        fresh, number = base, 1
+        while fresh.lower() in taken:
+            number += 1
+            fresh = '%s-%d' % (base, number)
+        taken.add(fresh.lower())
+        for name, mode, ext in files:
+            target = 'D5Ui-%s-%s.%s' % (fresh, mode, ext)
+            if os.path.exists(os.path.join(root, target)):
+                continue  # never write over another file
+            os.replace(os.path.join(root, name), os.path.join(root, target))
+            moved.append(('%s/%s' % (PAIRS, name), '%s/%s' % (PAIRS, target)))
+        key = '%s/D5Ui-%s' % (PAIRS, fresh)
+        if key not in titles:
+            titles[key] = titles.pop('%s/D5Ui-%s' % (PAIRS, stem), {'ar': stem, 'en': stem})
+            changed = True
+    if changed:
+        write_titles(repo, titles)
+    return moved
+
+
+def build_pairs(repo, base, today, previous, titles, rejected, warned):
+    """The pictures of Light&Dark, two by two. One without its partner waits, and is reported."""
+    root = os.path.join(repo, PAIRS)
+    if not os.path.isdir(root):
+        return []
+    groups = collections.defaultdict(dict)
+    for name in sorted(os.listdir(root)):
+        path = '%s/%s' % (PAIRS, name)
+        full = os.path.join(root, name)
+        if name.startswith('.') or name == 'README.md':
+            continue
+        try:
+            if os.path.islink(full) or not os.path.isfile(full):
+                raise Rejected('only plain files are read (no sub-folders or links)')
+            match = HALF.match(name)
+            if not match or not NAME.match(name):
+                raise Rejected('name the two pictures D5Ui-NAME-light and D5Ui-NAME-dark (.jpg .jpeg .png .webp)')
+            stem, mode = match.group(1), match.group(2).lower()
+            if mode in groups[stem.lower()]:
+                raise Rejected('there is already a %s picture with this name' % mode)
+            warnings = []
+            entry = describe(full, warnings)
+            entry.update(file=name, path=path, url=base + path)
+            groups[stem.lower()][mode] = (stem, entry)
+            warned += [(path, w) for w in warnings]
+        except (Rejected, KeyError, IndexError, ValueError) as why:
+            rejected.append((path, str(why) or 'unreadable'))
+    pairs = []
+    for key, found in sorted(groups.items()):
+        if len(found) < 2:
+            for mode, (_, entry) in found.items():
+                rejected.append((entry['path'], 'waiting for its -%s picture' % ('dark' if mode == 'light' else 'light')))
+            continue
+        if len(pairs) >= MAX_PAIRS:
+            rejected.append((found['light'][1]['path'], 'the catalog holds at most %d pairs' % MAX_PAIRS))
+            continue
+        stem, light, dark = found['light'][0], found['light'][1], found['dark'][1]
+        if light['sha256'] == dark['sha256']:
+            warned.append((dark['path'], 'the light and the dark picture are the same file'))
+        if (light['width'], light['height']) != (dark['width'], dark['height']):
+            warned.append((dark['path'], 'not the same size as its light picture'))
+        ident = ident_of('light-dark/D5Ui-' + stem)
+        said = titles.get('%s/D5Ui-%s' % (PAIRS, stem), {})
+        title = {'ar': said.get('ar') or title_of(stem + '.x'), 'en': said.get('en') or title_of(stem + '.x')}
+        light['title'] = dark['title'] = title
+        old = previous.get(ident)
+        same = old and old['light']['sha256'] == light['sha256'] and old['dark']['sha256'] == dark['sha256']
+        pairs.append({'id': ident, 'title': title, 'light': light, 'dark': dark,
+                      'added': old['added'] if old else today, 'updated': old['updated'] if same else today})
+    return pairs
+
+
 def title_of(name):
     stem = name.rsplit('.', 1)[0]
     stem = PREFIX.sub('', stem)
@@ -257,7 +355,7 @@ def build(repo, base, today):
     items, categories, rejected, warned, seen = [], {}, [], [], set()
     for folder in sorted(os.listdir(repo)):
         root = os.path.join(repo, folder)
-        if folder.startswith(('.', '_')) or folder in SKIP or not os.path.isdir(root):
+        if folder.startswith(('.', '_')) or folder in SKIP or folder == PAIRS or not os.path.isdir(root):
             continue
         if not CATEGORY.match(folder):
             rejected.append((folder + '/', 'folder names use small letters, digits and dashes only'))
@@ -303,6 +401,10 @@ def build(repo, base, today):
     place = {c['id']: n for n, c in enumerate(ordered)}
     items.sort(key=lambda i: (place[i['category']], i['file']))
     catalog = {'version': 1, 'base': base, 'categories': ordered, 'items': items}
+    held = {pair['id']: pair for pair in previous.get('pairs', [])}
+    pairs = build_pairs(repo, base, today, held, titles, rejected, warned)
+    if pairs:
+        catalog['pairs'] = pairs
     return catalog, rejected, warned
 
 
@@ -318,6 +420,8 @@ def main():
     try:
         for old_path, new_path in tidy(args.repo):
             print('renamed: %s -> %s' % (old_path, new_path))
+        for old_path, new_path in tidy_pairs(args.repo):
+            print('renamed: %s -> %s' % (old_path, new_path))
         for old_path, new_path in convert(args.repo):
             print('converted: %s -> %s' % (old_path, new_path))
         catalog, rejected, warned = build(args.repo, args.base, datetime.date.today().isoformat())
@@ -329,7 +433,8 @@ def main():
         json.dump(catalog, f, ensure_ascii=False, indent=1)
         f.write('\n')
     os.replace(target + '.tmp', target)
-    print('%d wallpapers in %d categories' % (len(catalog['items']), len(catalog['categories'])))
+    print('%d wallpapers in %d categories, %d light and dark pairs'
+          % (len(catalog['items']), len(catalog['categories']), len(catalog.get('pairs', []))))
     for path, why in warned:
         print('::warning file=%s::%s' % (path, why))
     for path, why in rejected:
