@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Writes catalog.json from the media in the category folders. Makes no thumbnails and changes no media content.
+"""Writes catalog.json from the media in the category folders. Makes no thumbnails.
 
 Every file whose name starts with D5Ui is published. The app reads only plain names, so one with spaces, brackets or
-Arabic letters is renamed first, and one outside a category folder is moved into one (OTHER when none fits).
+Arabic letters is renamed first, and one outside a category folder is moved into one (OTHER when none fits). A video
+the app cannot use (other container or codec, too large) is re-encoded; one it can use is never touched.
 
   build_catalog.py [REPO_DIR] [--base URL]
 
@@ -23,9 +24,12 @@ import sys
 SKIP = {'scripts', 'docs'}
 CATEGORY = re.compile(r'^[a-z][a-z0-9-]{0,30}$')
 NAME = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.(mp4|jpg|jpeg|png|webp)$')
+PLAIN = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.[a-z0-9]+$')
+VIDEOS = ('mp4', 'mov', 'm4v', 'mkv', 'webm', 'avi')
+MAX_SECONDS = 120
 MAX_VIDEO, MAX_IMAGE = 50 * 1000 * 1000, 15 * 1000 * 1000
 MAX_ITEMS = 2000
-MEDIA = re.compile(r'\.(mp4|jpg|jpeg|png|webp)$', re.IGNORECASE)
+MEDIA = re.compile(r'\.(%s|jpg|jpeg|png|webp)$' % '|'.join(VIDEOS), re.IGNORECASE)
 PREFIX = re.compile(r'^d5ui[-_. ]*', re.IGNORECASE)
 OTHER = 'other'
 
@@ -94,13 +98,13 @@ def describe(path, warnings):
         if codec not in ('mjpeg', 'png', 'webp'):
             raise Rejected('the content is %s, not a JPEG, PNG or WebP picture' % codec)
         return entry
+    entry['duration'] = round(float(info['format'].get('duration', 0)), 2)
+    if not 0 < entry['duration'] <= MAX_SECONDS:
+        raise Rejected('length %.0f s; 1 to %d s is allowed' % (entry['duration'], MAX_SECONDS))
     if codec != 'h264' or stream.get('pix_fmt') not in ('yuv420p', 'yuvj420p'):
         raise Rejected('videos must be H.264 4:2:0 (this one is %s %s)' % (codec, stream.get('pix_fmt')))
     if max(width, height) > 1920 or min(width, height) > 1088:
         raise Rejected('%dx%d is larger than 1920x1080' % (width, height))
-    entry['duration'] = round(float(info['format'].get('duration', 0)), 2)
-    if not 0 < entry['duration'] <= 120:
-        raise Rejected('length %.0f s; 1 to 120 s is allowed' % entry['duration'])
     first = ffprobe(path, '-select_streams', 'v:0', '-show_packets', '-read_intervals', '%+#1')['packets'][0]
     # Where the first picture ends: the app fetches up to here to draw the preview in the gallery.
     entry['firstFrameBytes'] = int(first['pos']) + int(first['size'])
@@ -132,20 +136,78 @@ def media_files(repo):
                 yield os.path.relpath(full, repo).replace(os.sep, '/'), top, name
 
 
+def write_titles(repo, titles):
+    rows = ('  %s: %s' % (json.dumps(k, ensure_ascii=False), json.dumps(v, ensure_ascii=False))
+            for k, v in titles.items())
+    with open(os.path.join(repo, 'titles.json'), 'w', encoding='utf-8') as f:
+        f.write('{\n%s\n}\n' % ',\n'.join(rows))
+
+
+def convert(repo):
+    """Re-encodes each D5Ui video the app cannot use into an MP4 it can. One longer than MAX_SECONDS, or unreadable,
+    is left for build() to report: cutting it would change the wallpaper."""
+    titles = read_json(os.path.join(repo, 'titles.json'), {})
+    changed, done = False, []
+    for path, top, name in list(media_files(repo)):
+        stem, ext = path.rsplit('.', 1)
+        if not top or ext not in VIDEOS or not PREFIX.match(name):
+            continue
+        full = os.path.join(repo, path)
+        try:
+            info = ffprobe(full, '-show_streams', '-show_format')
+            stream = next(s for s in info['streams'] if s.get('codec_type') == 'video')
+            seconds = float(info['format']['duration'])
+            fits = (ext == 'mp4' and stream['codec_name'] == 'h264' and stream.get('pix_fmt') in ('yuv420p', 'yuvj420p')
+                    and max(stream['width'], stream['height']) <= 1920 and min(stream['width'], stream['height']) <= 1088
+                    and os.path.getsize(full) <= MAX_VIDEO)
+        except (Rejected, StopIteration, KeyError, ValueError, subprocess.TimeoutExpired):
+            continue
+        if fits or not 0 < seconds <= MAX_SECONDS:
+            continue
+        target = stem + '.mp4'
+        if target != path and os.path.exists(os.path.join(repo, target)):
+            continue  # never write over another file
+        rate = min(8_000_000, int(MAX_VIDEO * 8 * 0.9 / seconds))  # also keeps a long video under the size limit
+        work = os.path.join(repo, top, '.converting.mp4')  # names starting with a dot are never listed
+        code = subprocess.run([
+            'ffmpeg', '-y', '-v', 'error', '-i', full, '-map', '0:v:0', '-an', '-map_metadata', '-1', '-vf',
+            "scale=w='min(iw,if(gt(iw,ih),1920,1080))':h='min(ih,if(gt(iw,ih),1080,1920))'"
+            ':force_original_aspect_ratio=decrease:force_divisible_by=2,format=yuv420p', '-fpsmax', '30',
+            '-c:v', 'libx264', '-profile:v', 'main', '-crf', '21', '-maxrate', str(rate), '-bufsize', str(2 * rate),
+            '-movflags', '+faststart', work]).returncode
+        if code:
+            if os.path.exists(work):
+                os.remove(work)
+            continue
+        os.remove(full)
+        os.replace(work, os.path.join(repo, target))
+        done.append((path, target))
+        if path in titles and path != target:
+            titles[target] = titles.pop(path)
+            changed = True
+    if changed:
+        write_titles(repo, titles)
+    return done
+
+
 def tidy(repo):
     """Gives every D5Ui file a place and name the app accepts. The name it had stays as its title."""
     titles_file = os.path.join(repo, 'titles.json')
     titles = read_json(titles_file, {})
     found = list(media_files(repo))
     taken = collections.Counter(ident_of(path) for path, _, _ in found)
+    try:
+        published = {item['path'] for item in read_json(os.path.join(repo, 'catalog.json'), {}).get('items', [])}
+    except ValueError:
+        published = set()
     changed, moved = False, []
     for path, top, name in found:
-        if not PREFIX.match(name):
+        if path in published or not PREFIX.match(name):
             continue
         category = top if CATEGORY.match(top) else plain(top.lower(), 31)
         if not CATEGORY.match(category) or category in SKIP:
             category = OTHER
-        if NAME.match(name) and path == '%s/%s' % (category, name):
+        if PLAIN.match(name) and path == '%s/%s' % (category, name) and taken[ident_of(path)] == 1:
             continue
         stem, ext = name.rsplit('.', 1)
         rest = PREFIX.sub('', stem).strip(' -_.')
@@ -169,10 +231,7 @@ def tidy(repo):
             titles[target] = title
             changed = True
     if changed:
-        rows = ('  %s: %s' % (json.dumps(k, ensure_ascii=False), json.dumps(v, ensure_ascii=False))
-                for k, v in titles.items())
-        with open(titles_file, 'w', encoding='utf-8') as f:
-            f.write('{\n%s\n}\n' % ',\n'.join(rows))
+        write_titles(repo, titles)
     for path, _ in moved:  # folders the move left empty
         folder = os.path.dirname(path)
         while folder and os.path.isdir(os.path.join(repo, folder)) and not os.listdir(os.path.join(repo, folder)):
@@ -213,6 +272,8 @@ def build(repo, base, today):
                     raise Rejected('only plain files are read (no sub-folders or links)')
                 if not PREFIX.match(name):
                     raise Rejected('the name must start with D5Ui')
+                if name.rsplit('.', 1)[-1].lower() in VIDEOS and not name.endswith('.mp4'):
+                    raise Rejected('could not be converted: unreadable, or longer than %d s' % MAX_SECONDS)
                 if not NAME.match(name):
                     raise Rejected('end the name with .mp4 .jpg .jpeg .png or .webp')
                 warnings = []
@@ -257,6 +318,8 @@ def main():
     try:
         for old_path, new_path in tidy(args.repo):
             print('renamed: %s -> %s' % (old_path, new_path))
+        for old_path, new_path in convert(args.repo):
+            print('converted: %s -> %s' % (old_path, new_path))
         catalog, rejected, warned = build(args.repo, args.base, datetime.date.today().isoformat())
     except Exception as why:  # any failure keeps the last good catalog
         print('catalog not rebuilt, the last one is kept: %s: %s' % (type(why).__name__, why), file=sys.stderr)
