@@ -11,5 +11,6 @@
   "minimal":  { "ar": "بسيطة",         "en": "Minimal",      "order": 100 },
   "cars":     { "ar": "سيارات",        "en": "Cars",         "order": 15 },
   "nature":   { "ar": "طبيعة",         "en": "Nature",       "order": 75 },
-  "cinematic": { "ar": "سينمائي",      "en": "Cinematic",    "order": 95 }
+  "cinematic": { "ar": "سينمائي",      "en": "Cinematic",    "order": 95 },
+  "other": { "ar": "منوعات", "en": "More", "order": 100 }
 }

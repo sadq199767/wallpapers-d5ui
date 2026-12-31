@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Writes catalog.json from the media in the category folders. Makes no thumbnails and changes no media.
+"""Writes catalog.json from the media in the category folders. Makes no thumbnails and changes no media content.
+
+Every file whose name starts with D5Ui is published. The app reads only plain names, so one with spaces, brackets or
+Arabic letters is renamed first, and one outside a category folder is moved into one (OTHER when none fits).
 
   build_catalog.py [REPO_DIR] [--base URL]
 
@@ -7,6 +10,7 @@ A folder at the top of the repository is a category when its name is lower case 
 holds at least one valid file. A file that fails a check is left out and reported; the rest are still published.
 Exit codes: 0 all good, 3 the catalog was written but some files were left out, 2 nothing was written."""
 import argparse
+import collections
 import datetime
 import hashlib
 import json
@@ -21,6 +25,9 @@ CATEGORY = re.compile(r'^[a-z][a-z0-9-]{0,30}$')
 NAME = re.compile(r'^[A-Za-z0-9][A-Za-z0-9._-]{0,80}\.(mp4|jpg|jpeg|png|webp)$')
 MAX_VIDEO, MAX_IMAGE = 50 * 1000 * 1000, 15 * 1000 * 1000
 MAX_ITEMS = 2000
+MEDIA = re.compile(r'\.(mp4|jpg|jpeg|png|webp)$', re.IGNORECASE)
+PREFIX = re.compile(r'^d5ui[-_. ]*', re.IGNORECASE)
+OTHER = 'other'
 
 
 class Rejected(Exception):
@@ -104,9 +111,79 @@ def describe(path, warnings):
     return entry
 
 
+def plain(text, limit):
+    """English letters, digits, . _ - only: what the app accepts in a path."""
+    return re.sub(r'-{2,}', '-', re.sub(r'[^A-Za-z0-9._-]+', '-', text))[:limit].strip('-._')
+
+
+def ident_of(path):
+    return re.sub(r'[^a-z0-9/]+', '-', path.rsplit('.', 1)[0].lower()).strip('-')
+
+
+def media_files(repo):
+    """(path, top folder or '', name) of every media file, at any depth."""
+    for where, folders, files in os.walk(repo):
+        inside = os.path.relpath(where, repo)
+        top = '' if inside == '.' else inside.split(os.sep)[0]
+        folders[:] = sorted(f for f in folders if not f.startswith(('.', '_')) and not (where == repo and f in SKIP))
+        for name in sorted(files):
+            full = os.path.join(where, name)
+            if MEDIA.search(name) and not name.startswith('.') and not os.path.islink(full):
+                yield os.path.relpath(full, repo).replace(os.sep, '/'), top, name
+
+
+def tidy(repo):
+    """Gives every D5Ui file a place and name the app accepts. The name it had stays as its title."""
+    titles_file = os.path.join(repo, 'titles.json')
+    titles = read_json(titles_file, {})
+    found = list(media_files(repo))
+    taken = collections.Counter(ident_of(path) for path, _, _ in found)
+    changed, moved = False, []
+    for path, top, name in found:
+        if not PREFIX.match(name):
+            continue
+        category = top if CATEGORY.match(top) else plain(top.lower(), 31)
+        if not CATEGORY.match(category) or category in SKIP:
+            category = OTHER
+        if NAME.match(name) and path == '%s/%s' % (category, name):
+            continue
+        stem, ext = name.rsplit('.', 1)
+        rest = PREFIX.sub('', stem).strip(' -_.')
+        base = plain(rest, 70)
+        if not base:
+            with open(os.path.join(repo, path), 'rb') as f:
+                base = hashlib.sha256(f.read()).hexdigest()[:8]
+        taken[ident_of(path)] -= 1  # its own name does not block it; every other file's does
+        target, number = '%s/D5Ui-%s.%s' % (category, base, ext.lower()), 1
+        while taken[ident_of(target)] > 0:
+            number += 1
+            target = '%s/D5Ui-%s-%d.%s' % (category, base, number, ext.lower())
+        taken[ident_of(target)] += 1
+        os.makedirs(os.path.join(repo, category), exist_ok=True)
+        os.replace(os.path.join(repo, path), os.path.join(repo, target))
+        moved.append((path, target))
+        title = titles.pop(path, None)
+        if title is None and rest and rest != title_of(target.split('/')[1]):
+            title = {'ar': rest, 'en': rest}
+        if title is not None:
+            titles[target] = title
+            changed = True
+    if changed:
+        rows = ('  %s: %s' % (json.dumps(k, ensure_ascii=False), json.dumps(v, ensure_ascii=False))
+                for k, v in titles.items())
+        with open(titles_file, 'w', encoding='utf-8') as f:
+            f.write('{\n%s\n}\n' % ',\n'.join(rows))
+    for path, _ in moved:  # folders the move left empty
+        folder = os.path.dirname(path)
+        while folder and os.path.isdir(os.path.join(repo, folder)) and not os.listdir(os.path.join(repo, folder)):
+            os.rmdir(os.path.join(repo, folder))
+            folder = os.path.dirname(folder)
+    return moved
+
+
 def title_of(name):
     stem = name.rsplit('.', 1)[0]
-    stem = re.sub(r'^D5Ui-', '', stem)
+    stem = PREFIX.sub('', stem)
     return re.sub(r'[-_.]+', ' ', stem).strip() or name
 
 
@@ -134,11 +211,13 @@ def build(repo, base, today):
             try:
                 if os.path.islink(full) or not os.path.isfile(full):
                     raise Rejected('only plain files are read (no sub-folders or links)')
+                if not PREFIX.match(name):
+                    raise Rejected('the name must start with D5Ui')
                 if not NAME.match(name):
-                    raise Rejected('use English letters, digits, . _ - and end with .mp4 .jpg .jpeg .png or .webp')
+                    raise Rejected('end the name with .mp4 .jpg .jpeg .png or .webp')
                 warnings = []
                 entry = describe(full, warnings)
-                ident = re.sub(r'[^a-z0-9/]+', '-', path.rsplit('.', 1)[0].lower()).strip('-')
+                ident = ident_of(path)
                 if ident in seen:
                     raise Rejected('another file here has the same name with a different ending')
                 if len(items) >= MAX_ITEMS:
@@ -176,6 +255,8 @@ def main():
         print('ffprobe is missing; the last catalog is kept', file=sys.stderr)
         return 2
     try:
+        for old_path, new_path in tidy(args.repo):
+            print('renamed: %s -> %s' % (old_path, new_path))
         catalog, rejected, warned = build(args.repo, args.base, datetime.date.today().isoformat())
     except Exception as why:  # any failure keeps the last good catalog
         print('catalog not rebuilt, the last one is kept: %s: %s' % (type(why).__name__, why), file=sys.stderr)

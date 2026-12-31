@@ -1,4 +1,4 @@
-# Rebuilds catalog.json after any push. It writes the index only: no thumbnails, no previews, no release assets.
+# Rebuilds catalog.json after any push, first renaming D5Ui files the app could not read. No thumbnails or previews.
 name: catalog
 
 on:
@@ -33,7 +33,7 @@ jobs:
           [ "$code" = 0 ] || [ "$code" = 3 ]
       - name: Publish the index
         run: |
-          git add catalog.json
+          git add -A
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

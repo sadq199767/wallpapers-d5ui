@@ -696,6 +696,27 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 2248326,
+   "sha256": "bfd8dd49494b4c7b3e616f330040f6d603aa1226004461c5ad885f6697ff5467",
+   "duration": 5.17,
+   "firstFrameBytes": 224618,
+   "id": "animals/d5ui-animals-1",
+   "file": "D5Ui-Animals-1.mp4",
+   "path": "animals/D5Ui-Animals-1.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Animals-1.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "أصدقاء الفوانيس",
+    "en": "Lantern friends"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 1854979,
    "sha256": "42291e5ebfec6adf34e4065af8ce0b358e9bb0c7fe65b852fa1d1bcf97c0623a",
    "duration": 10.0,
@@ -711,6 +732,69 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 5227752,
+   "sha256": "b037a5b42e6f93026b334fea07caaeeac4dd670a593d696aece39e29365b5297",
+   "duration": 13.0,
+   "firstFrameBytes": 170827,
+   "id": "animals/d5ui-carousel-friends-night",
+   "file": "D5Ui-Carousel-Friends-Night.mp4",
+   "path": "animals/D5Ui-Carousel-Friends-Night.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Carousel-Friends-Night.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "ليلة الملاهي",
+    "en": "Funfair night"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 4156011,
+   "sha256": "8e9901934b092c95916cbc4feed17ff7fdcb160febee67809061f3ba34a7fa8f",
+   "duration": 13.0,
+   "firstFrameBytes": 134850,
+   "id": "animals/d5ui-carousel-friends-spin",
+   "file": "D5Ui-Carousel-Friends-Spin.mp4",
+   "path": "animals/D5Ui-Carousel-Friends-Spin.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Carousel-Friends-Spin.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "دوران الأرجوحة",
+    "en": "Carousel spin"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1635496,
+   "sha256": "1ba152c445db34ebc010977d7050b9acc304d3fdda2bbc9a05033ce890ce96fb",
+   "duration": 5.0,
+   "firstFrameBytes": 225377,
+   "id": "animals/d5ui-carousel-friends-wave",
+   "file": "D5Ui-Carousel-Friends-Wave.mp4",
+   "path": "animals/D5Ui-Carousel-Friends-Wave.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Carousel-Friends-Wave.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "تحية من الأرجوحة",
+    "en": "Carousel wave"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "type": "video",
@@ -795,6 +879,69 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 8481984,
+   "sha256": "44b9c6f2ab33d8767e9a1c6cd5b078bb9921b6dea22a53135a9f9eb5bf79381a",
+   "duration": 11.0,
+   "firstFrameBytes": 164809,
+   "id": "animals/d5ui-coaster-friends-drop",
+   "file": "D5Ui-Coaster-Friends-Drop.mp4",
+   "path": "animals/D5Ui-Coaster-Friends-Drop.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Coaster-Friends-Drop.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "نزلة الأفعوانية",
+    "en": "Coaster drop"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 6811479,
+   "sha256": "f0ca2ba2d55c40a2e067d138e64da23ba4027e536d7010b8bb56b62589530c1e",
+   "duration": 11.0,
+   "firstFrameBytes": 133262,
+   "id": "animals/d5ui-coaster-friends-fun",
+   "file": "D5Ui-Coaster-Friends-Fun.mp4",
+   "path": "animals/D5Ui-Coaster-Friends-Fun.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Coaster-Friends-Fun.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "مرح الأفعوانية",
+    "en": "Coaster fun"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2412581,
+   "sha256": "31a47ffea429ec406e97a62dbde89405c5627545b40e4de1d99534f2d78fd4e9",
+   "duration": 5.0,
+   "firstFrameBytes": 267218,
+   "id": "animals/d5ui-coaster-friends-ride",
+   "file": "D5Ui-Coaster-Friends-Ride.mp4",
+   "path": "animals/D5Ui-Coaster-Friends-Ride.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Coaster-Friends-Ride.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "رحلة الأفعوانية",
+    "en": "Coaster ride"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "type": "video",
@@ -948,6 +1095,174 @@
    "width": 1920,
    "height": 1080,
    "codec": "h264",
+   "bytes": 2045726,
+   "sha256": "0d5c8e634b5c73a2bdba65a697f6837bf4a68a886978e6da429e2889d03b376b",
+   "duration": 5.0,
+   "firstFrameBytes": 180518,
+   "id": "animals/d5ui-lantern-friends-energy",
+   "file": "D5Ui-Lantern-Friends-Energy.mp4",
+   "path": "animals/D5Ui-Lantern-Friends-Energy.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Lantern-Friends-Energy.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "فانوس النشاط",
+    "en": "Lantern of energy"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3915082,
+   "sha256": "4bb3731e38485aed90810b3aeea5b32e08000e35355d33298c04b030afaa1112",
+   "duration": 7.0,
+   "firstFrameBytes": 73158,
+   "id": "animals/d5ui-lantern-friends-lights",
+   "file": "D5Ui-Lantern-Friends-Lights.mp4",
+   "path": "animals/D5Ui-Lantern-Friends-Lights.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Lantern-Friends-Lights.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "أضواء سهرة الفوانيس",
+    "en": "Lanterns light up"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1984167,
+   "sha256": "622ec1f496bf200980717a24e0afb553f21fb8e9df22fcf069b5034cbc26b6d1",
+   "duration": 5.0,
+   "firstFrameBytes": 184755,
+   "id": "animals/d5ui-lantern-friends-luck",
+   "file": "D5Ui-Lantern-Friends-Luck.mp4",
+   "path": "animals/D5Ui-Lantern-Friends-Luck.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Lantern-Friends-Luck.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "فانوس الحظ",
+    "en": "Lantern of luck"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2064643,
+   "sha256": "512dd75b33e273771d564c959f3930eff4b5a50a3b9130bf1558cdf4c81a4a88",
+   "duration": 5.0,
+   "firstFrameBytes": 181000,
+   "id": "animals/d5ui-lantern-friends-peace",
+   "file": "D5Ui-Lantern-Friends-Peace.mp4",
+   "path": "animals/D5Ui-Lantern-Friends-Peace.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Lantern-Friends-Peace.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "فانوس السلام",
+    "en": "Lantern of peace"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2045180,
+   "sha256": "29c8452c048b34d2e207a12438e1c64a0d1d6e040d300d544d5a13995cb7602f",
+   "duration": 5.0,
+   "firstFrameBytes": 180600,
+   "id": "animals/d5ui-lantern-friends-success",
+   "file": "D5Ui-Lantern-Friends-Success.mp4",
+   "path": "animals/D5Ui-Lantern-Friends-Success.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Lantern-Friends-Success.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "فانوس النجاح",
+    "en": "Lantern of success"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1698153,
+   "sha256": "b2971ee6468cf1e9518ed684253f32958b85b41e3d384f9b3c99dc7344d6f78a",
+   "duration": 5.0,
+   "firstFrameBytes": 219969,
+   "id": "animals/d5ui-moon-field-friends",
+   "file": "D5Ui-Moon-Field-Friends.mp4",
+   "path": "animals/D5Ui-Moon-Field-Friends.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Moon-Field-Friends.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "أصدقاء تحت القمر",
+    "en": "Friends under the moon"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3580967,
+   "sha256": "d0e00d00044770ad5179ab66757c1acce40f78fd1bb2d77617697eb89f6db756",
+   "duration": 8.0,
+   "firstFrameBytes": 204860,
+   "id": "animals/d5ui-moon-field-surprise",
+   "file": "D5Ui-Moon-Field-Surprise.mp4",
+   "path": "animals/D5Ui-Moon-Field-Surprise.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Moon-Field-Surprise.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "مفاجأة تحت القمر",
+    "en": "Surprise under the moon"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 2713215,
+   "sha256": "7f3ff2de4515fd46311383f4ecb12957d40a229e2ed806ab09ce6c7d63df4cae",
+   "duration": 5.0,
+   "firstFrameBytes": 137846,
+   "id": "animals/d5ui-moon-field-walk",
+   "file": "D5Ui-Moon-Field-Walk.mp4",
+   "path": "animals/D5Ui-Moon-Field-Walk.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Moon-Field-Walk.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "نزهة تحت القمر",
+    "en": "Moonlight walk"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
    "bytes": 1406006,
    "sha256": "14d1fc6f61f411cc4b33a7e0760d4c886aa012c285ee21a41d550eb0789ce76c",
    "duration": 10.0,
@@ -963,6 +1278,69 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 4142068,
+   "sha256": "d87ef7184301f3d28ce425969fffe89e1e0845bc133d04777bf89b38aeed6ec7",
+   "duration": 12.0,
+   "firstFrameBytes": 136973,
+   "id": "animals/d5ui-pool-friends-chill",
+   "file": "D5Ui-Pool-Friends-Chill.mp4",
+   "path": "animals/D5Ui-Pool-Friends-Chill.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Pool-Friends-Chill.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "استرخاء في المسبح",
+    "en": "Pool chill"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 6798347,
+   "sha256": "d848074100b7c97506a47239977d454492649411ce2e65e83cb72ebe43ed7dec",
+   "duration": 12.0,
+   "firstFrameBytes": 204120,
+   "id": "animals/d5ui-pool-friends-floating",
+   "file": "D5Ui-Pool-Friends-Floating.mp4",
+   "path": "animals/D5Ui-Pool-Friends-Floating.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Pool-Friends-Floating.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "عوامات المسبح",
+    "en": "Pool floats"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 5653319,
+   "sha256": "37e1ea3b0b6112eca265934f719bdd8e5c33d248dad2da126bd9fa889cf5f2ea",
+   "duration": 5.0,
+   "firstFrameBytes": 251291,
+   "id": "animals/d5ui-pool-friends-splash",
+   "file": "D5Ui-Pool-Friends-Splash.mp4",
+   "path": "animals/D5Ui-Pool-Friends-Splash.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Pool-Friends-Splash.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "رذاذ المسبح",
+    "en": "Pool splash"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "type": "video",
@@ -984,6 +1362,132 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1426003,
+   "sha256": "6ca7dcd3c139be29e9e32c654931ef466d22b92af82987b3931fad51f75704a3",
+   "duration": 4.92,
+   "firstFrameBytes": 71082,
+   "id": "animals/d5ui-shiba-happy-sit",
+   "file": "D5Ui-Shiba-Happy-Sit.mp4",
+   "path": "animals/D5Ui-Shiba-Happy-Sit.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Shiba-Happy-Sit.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شيبا مبتسم",
+    "en": "Happy Shiba"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1553075,
+   "sha256": "617c079a33c4a9f7996e8c3f986af1e417e5d9c4be1b6716340c0c213b52a878",
+   "duration": 7.04,
+   "firstFrameBytes": 36514,
+   "id": "animals/d5ui-shiba-laptop-work",
+   "file": "D5Ui-Shiba-Laptop-Work.mp4",
+   "path": "animals/D5Ui-Shiba-Laptop-Work.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Shiba-Laptop-Work.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شيبا على اللابتوب",
+    "en": "Shiba at work"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3523557,
+   "sha256": "0a67eca92d510cd5eb9442fa650df88998304f1233910d141009684a3a4c026d",
+   "duration": 10.38,
+   "firstFrameBytes": 51851,
+   "id": "animals/d5ui-shiba-rocking-horse",
+   "file": "D5Ui-Shiba-Rocking-Horse.mp4",
+   "path": "animals/D5Ui-Shiba-Rocking-Horse.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Shiba-Rocking-Horse.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شيبا والحصان الهزاز",
+    "en": "Shiba on a rocking horse"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1907028,
+   "sha256": "6c19f0f8cff4debe68436231a2a1cdeea4139ba6b8bf24e850fac3e7eff9d6b0",
+   "duration": 10.0,
+   "firstFrameBytes": 41385,
+   "id": "animals/d5ui-shiba-sleeping",
+   "file": "D5Ui-Shiba-Sleeping.mp4",
+   "path": "animals/D5Ui-Shiba-Sleeping.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Shiba-Sleeping.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شيبا نائم",
+    "en": "Shiba sleeping"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 1304915,
+   "sha256": "88adc4010da38399ccdf2685809b0c3cacd091ad762029b0cf8483957c6c96cc",
+   "duration": 5.5,
+   "firstFrameBytes": 36921,
+   "id": "animals/d5ui-shiba-snack-time",
+   "file": "D5Ui-Shiba-Snack-Time.mp4",
+   "path": "animals/D5Ui-Shiba-Snack-Time.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Shiba-Snack-Time.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شيبا يأكل",
+    "en": "Shiba snack time"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "type": "video",
+   "width": 1920,
+   "height": 1080,
+   "codec": "h264",
+   "bytes": 3552269,
+   "sha256": "0d860f46f2b92cd4941976ca716da38debfc30af8727f2ae7b7b5401bceccd26",
+   "duration": 10.04,
+   "firstFrameBytes": 49922,
+   "id": "animals/d5ui-shiba-white-rose",
+   "file": "D5Ui-Shiba-White-Rose.mp4",
+   "path": "animals/D5Ui-Shiba-White-Rose.mp4",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Shiba-White-Rose.mp4",
+   "category": "animals",
+   "title": {
+    "ar": "شيبا والوردة",
+    "en": "Shiba with a rose"
+   },
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "type": "video",
