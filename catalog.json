@@ -11,6 +11,14 @@
    "order": 10
   },
   {
+   "id": "cars",
+   "name": {
+    "ar": "سيارات",
+    "en": "Cars"
+   },
+   "order": 15
+  },
+  {
    "id": "animals",
    "name": {
     "ar": "حيوانات",
@@ -59,6 +67,14 @@
    "order": 70
   },
   {
+   "id": "nature",
+   "name": {
+    "ar": "طبيعة",
+    "en": "Nature"
+   },
+   "order": 75
+  },
+  {
    "id": "scenery",
    "name": {
     "ar": "مناظر ومدن",
@@ -73,6 +89,14 @@
     "en": "Abstract"
    },
    "order": 90
+  },
+  {
+   "id": "cinematic",
+   "name": {
+    "ar": "سينمائي",
+    "en": "Cinematic"
+   },
+   "order": 95
   },
   {
    "id": "minimal",
@@ -547,6 +571,158 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 37754,
+   "sha256": "3e338ab7c85f6660d5097f8cfaa62d12cce0feb138e65ea3b056cfd7401fcfaf",
+   "id": "space/d5ui-space-001",
+   "file": "D5Ui-Space-001.jpg",
+   "path": "space/D5Ui-Space-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-001.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 1",
+    "en": "Space 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1120,
+   "codec": "mjpeg",
+   "bytes": 82424,
+   "sha256": "6a018f979e3bbae4fb9af9e363a4755591471846b5a4c6fba875a24aea235a69",
+   "id": "space/d5ui-space-002",
+   "file": "D5Ui-Space-002.jpg",
+   "path": "space/D5Ui-Space-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-002.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 2",
+    "en": "Space 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 162418,
+   "sha256": "4afeda39c8a414aa45c372873a67c2e2b6a2396cc6dff0d6483c0d39836e66bd",
+   "id": "space/d5ui-space-003",
+   "file": "D5Ui-Space-003.jpg",
+   "path": "space/D5Ui-Space-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-003.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 3",
+    "en": "Space 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 238077,
+   "sha256": "05b6af8db3754325da8703fd24c22ccbe7e1aa84bc9bdaf5b91f607fcfa93150",
+   "id": "space/d5ui-space-004",
+   "file": "D5Ui-Space-004.jpg",
+   "path": "space/D5Ui-Space-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-004.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 4",
+    "en": "Space 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 346865,
+   "sha256": "2eb9339de93cf7350d158c9ef9fc2dad9f00d84f948e8b9eaf20155d5489e37b",
+   "id": "space/d5ui-space-005",
+   "file": "D5Ui-Space-005.jpg",
+   "path": "space/D5Ui-Space-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-005.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 5",
+    "en": "Space 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 304906,
+   "sha256": "5abea7de5b3cf6a6aa7a053d77fdb0585809c8db5c4127d514f83c48f1ea024a",
+   "id": "space/d5ui-space-006",
+   "file": "D5Ui-Space-006.jpg",
+   "path": "space/D5Ui-Space-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-006.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 6",
+    "en": "Space 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1308,
+   "codec": "mjpeg",
+   "bytes": 230628,
+   "sha256": "3aa9e0df52366345e67dac10b809aad91dabd1678028534393b533357f46a076",
+   "id": "space/d5ui-space-007",
+   "file": "D5Ui-Space-007.jpg",
+   "path": "space/D5Ui-Space-007.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-007.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 7",
+    "en": "Space 7"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1240,
+   "codec": "mjpeg",
+   "bytes": 289131,
+   "sha256": "e73bd89767de8e99915faaaf00112a4396ca2bdef0610e56245616cb7ab7063d",
+   "id": "space/d5ui-space-008",
+   "file": "D5Ui-Space-008.jpg",
+   "path": "space/D5Ui-Space-008.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/space/D5Ui-Space-008.jpg",
+   "category": "space",
+   "title": {
+    "ar": "فضاء 8",
+    "en": "Space 8"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "type": "video",
    "width": 1920,
    "height": 1080,
@@ -690,6 +866,196 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 130911,
+   "sha256": "e9d309c04d72fe0ac9fd33d369df66c5843299516c0de70863c576974b2732ae",
+   "id": "cars/d5ui-cars-001",
+   "file": "D5Ui-Cars-001.jpg",
+   "path": "cars/D5Ui-Cars-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cars/D5Ui-Cars-001.jpg",
+   "category": "cars",
+   "title": {
+    "ar": "سيارات 1",
+    "en": "Cars 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 81513,
+   "sha256": "ca72d06b2384ac9b92ffd5d56a73969d7ee88694180714f9e75287aa12472445",
+   "id": "cars/d5ui-cars-002",
+   "file": "D5Ui-Cars-002.jpg",
+   "path": "cars/D5Ui-Cars-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cars/D5Ui-Cars-002.jpg",
+   "category": "cars",
+   "title": {
+    "ar": "سيارات 2",
+    "en": "Cars 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 329075,
+   "sha256": "9140d753281831a0289e8ccd693381e9e5f4009a94fdbad3409b81ffbf74326d",
+   "id": "cars/d5ui-cars-003",
+   "file": "D5Ui-Cars-003.jpg",
+   "path": "cars/D5Ui-Cars-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cars/D5Ui-Cars-003.jpg",
+   "category": "cars",
+   "title": {
+    "ar": "سيارات 3",
+    "en": "Cars 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 494336,
+   "sha256": "856d6aa32a3adcaa8459849d84f0bd4bdb4b275ad41be086b1354098ef58f37e",
+   "id": "cars/d5ui-cars-004",
+   "file": "D5Ui-Cars-004.jpg",
+   "path": "cars/D5Ui-Cars-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cars/D5Ui-Cars-004.jpg",
+   "category": "cars",
+   "title": {
+    "ar": "سيارات 4",
+    "en": "Cars 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 503091,
+   "sha256": "9a63f65f9fa7a871f067789375cf12929763fa57a26298992c758045739447c3",
+   "id": "cars/d5ui-cars-005",
+   "file": "D5Ui-Cars-005.jpg",
+   "path": "cars/D5Ui-Cars-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cars/D5Ui-Cars-005.jpg",
+   "category": "cars",
+   "title": {
+    "ar": "سيارات 5",
+    "en": "Cars 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 80028,
+   "sha256": "3aa2156a22e342ad860a081ee46d3c4b2a63ed9342afa2befb7fa3bee9044259",
+   "id": "cars/d5ui-cars-006",
+   "file": "D5Ui-Cars-006.jpg",
+   "path": "cars/D5Ui-Cars-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cars/D5Ui-Cars-006.jpg",
+   "category": "cars",
+   "title": {
+    "ar": "سيارات 6",
+    "en": "Cars 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 202062,
+   "sha256": "711bb0acd324bba12a31222bf27b0ed55f6c697b9852313f64ed4c4682b35a40",
+   "id": "animals/d5ui-animals-001",
+   "file": "D5Ui-Animals-001.jpg",
+   "path": "animals/D5Ui-Animals-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Animals-001.jpg",
+   "category": "animals",
+   "title": {
+    "ar": "حيوانات 1",
+    "en": "Animals 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1208,
+   "codec": "mjpeg",
+   "bytes": 203861,
+   "sha256": "593a66e1b613196372ca4cd368cb560d3328e0f3884caf1572c1501c75f5058e",
+   "id": "animals/d5ui-animals-002",
+   "file": "D5Ui-Animals-002.jpg",
+   "path": "animals/D5Ui-Animals-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Animals-002.jpg",
+   "category": "animals",
+   "title": {
+    "ar": "حيوانات 2",
+    "en": "Animals 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 88251,
+   "sha256": "93ace8c5cc8a1d1824e9cf137950d2058e0ca14b1644ac5794eb8040e4913457",
+   "id": "animals/d5ui-animals-003",
+   "file": "D5Ui-Animals-003.jpg",
+   "path": "animals/D5Ui-Animals-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Animals-003.jpg",
+   "category": "animals",
+   "title": {
+    "ar": "حيوانات 3",
+    "en": "Animals 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 198930,
+   "sha256": "d8c1d56e4a8fa9742801cad43718ac1dfee304e8d11fc01a78fd71867bce7dec",
+   "id": "animals/d5ui-animals-004",
+   "file": "D5Ui-Animals-004.jpg",
+   "path": "animals/D5Ui-Animals-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/animals/D5Ui-Animals-004.jpg",
+   "category": "animals",
+   "title": {
+    "ar": "حيوانات 4",
+    "en": "Animals 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "type": "video",
@@ -2393,6 +2759,44 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 103406,
+   "sha256": "60aba1fd068d37a88f8c4d84804d472d7f0cd6566063c62a2e5fae6a93cf1acb",
+   "id": "games/d5ui-games-001",
+   "file": "D5Ui-Games-001.jpg",
+   "path": "games/D5Ui-Games-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Games-001.jpg",
+   "category": "games",
+   "title": {
+    "ar": "ألعاب 1",
+    "en": "Games 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 88656,
+   "sha256": "05129fe59e2c3b3fa577df6173fd34b1578944f7b8d0a5fc483035095d5de08e",
+   "id": "games/d5ui-games-002",
+   "file": "D5Ui-Games-002.jpg",
+   "path": "games/D5Ui-Games-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/games/D5Ui-Games-002.jpg",
+   "category": "games",
+   "title": {
+    "ar": "ألعاب 2",
+    "en": "Games 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "type": "video",
    "width": 1920,
    "height": 1080,
@@ -2750,6 +3154,82 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 127939,
+   "sha256": "f9394d96da448f4990027b78be3ee549b2de0dd18fc51f0deae25adc64659c82",
+   "id": "rooms/d5ui-rooms-001",
+   "file": "D5Ui-Rooms-001.jpg",
+   "path": "rooms/D5Ui-Rooms-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Rooms-001.jpg",
+   "category": "rooms",
+   "title": {
+    "ar": "أجواء 1",
+    "en": "Rooms 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 171201,
+   "sha256": "dfe048be58b4df04b631f0b3f6bfb285c30f4ba349893ffaa5f833212d48f50e",
+   "id": "rooms/d5ui-rooms-002",
+   "file": "D5Ui-Rooms-002.jpg",
+   "path": "rooms/D5Ui-Rooms-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Rooms-002.jpg",
+   "category": "rooms",
+   "title": {
+    "ar": "أجواء 2",
+    "en": "Rooms 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 188527,
+   "sha256": "e64dc42ac16ae7951fd33c29c70553b70b5673da110a6ac9211d8ceae721dd26",
+   "id": "rooms/d5ui-rooms-003",
+   "file": "D5Ui-Rooms-003.jpg",
+   "path": "rooms/D5Ui-Rooms-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Rooms-003.jpg",
+   "category": "rooms",
+   "title": {
+    "ar": "أجواء 3",
+    "en": "Rooms 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 277890,
+   "sha256": "82e081d7033e21bf6181170f684070a31a335dc9f8914308bd5cbced9f7476e0",
+   "id": "rooms/d5ui-rooms-004",
+   "file": "D5Ui-Rooms-004.jpg",
+   "path": "rooms/D5Ui-Rooms-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/rooms/D5Ui-Rooms-004.jpg",
+   "category": "rooms",
+   "title": {
+    "ar": "أجواء 4",
+    "en": "Rooms 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "type": "video",
    "width": 1920,
    "height": 1080,
@@ -2790,6 +3270,2666 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 376032,
+   "sha256": "3bf8c0fc7e035ca0cfbbfa895e5d541e365c041c983831c3ef92659af438fbe8",
+   "id": "nature/d5ui-nature-001",
+   "file": "D5Ui-Nature-001.jpg",
+   "path": "nature/D5Ui-Nature-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-001.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 1",
+    "en": "Nature 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1924,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 158637,
+   "sha256": "ae44048139d98b6a2c80ae22e71cbcfb35e51a0bc940d1d49967fa1f2a8f9a91",
+   "id": "nature/d5ui-nature-002",
+   "file": "D5Ui-Nature-002.jpg",
+   "path": "nature/D5Ui-Nature-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-002.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 2",
+    "en": "Nature 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 219309,
+   "sha256": "1e15dfa4866f39ba5009be6c8dc2a037306da405ddeac379666d4177feefa436",
+   "id": "nature/d5ui-nature-003",
+   "file": "D5Ui-Nature-003.jpg",
+   "path": "nature/D5Ui-Nature-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-003.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 3",
+    "en": "Nature 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1214,
+   "codec": "mjpeg",
+   "bytes": 46094,
+   "sha256": "726063b68715468e7d85a506952b16613d7597c9486ea64d98bc8eeb096f03aa",
+   "id": "nature/d5ui-nature-004",
+   "file": "D5Ui-Nature-004.jpg",
+   "path": "nature/D5Ui-Nature-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-004.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 4",
+    "en": "Nature 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 64126,
+   "sha256": "8bcf8a41007b50902b3c8a051545503d780b419dc9da36a500516ca82b82076d",
+   "id": "nature/d5ui-nature-005",
+   "file": "D5Ui-Nature-005.jpg",
+   "path": "nature/D5Ui-Nature-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-005.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 5",
+    "en": "Nature 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 146949,
+   "sha256": "5ff6d9eb8e8775ad49cdf27e096b59560f80069caca53e358a4e871cedff6f94",
+   "id": "nature/d5ui-nature-006",
+   "file": "D5Ui-Nature-006.jpg",
+   "path": "nature/D5Ui-Nature-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-006.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 6",
+    "en": "Nature 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 196222,
+   "sha256": "ef0a07dcacd3e6033e5929d9ffc6fab95b491fdd4033e0540635eed73a7b510c",
+   "id": "nature/d5ui-nature-007",
+   "file": "D5Ui-Nature-007.jpg",
+   "path": "nature/D5Ui-Nature-007.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-007.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 7",
+    "en": "Nature 7"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 125088,
+   "sha256": "19634b3f0eff5968c1baaaafe1c5496678df6b35039966eaad5b611022135c06",
+   "id": "nature/d5ui-nature-008",
+   "file": "D5Ui-Nature-008.jpg",
+   "path": "nature/D5Ui-Nature-008.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-008.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 8",
+    "en": "Nature 8"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 743507,
+   "sha256": "405f8f731347433f812f5dbc43a3831323495e31710a5b97df4044f28d7fea7b",
+   "id": "nature/d5ui-nature-009",
+   "file": "D5Ui-Nature-009.jpg",
+   "path": "nature/D5Ui-Nature-009.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-009.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 9",
+    "en": "Nature 9"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 705992,
+   "sha256": "2c7b8eb6787bdad6a9543374d0a2c5f194fdd59e6376180895b5855ce5a4004a",
+   "id": "nature/d5ui-nature-010",
+   "file": "D5Ui-Nature-010.jpg",
+   "path": "nature/D5Ui-Nature-010.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-010.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 10",
+    "en": "Nature 10"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 157250,
+   "sha256": "b0b14342cb016484eb907bfd7dce9a7ec70d97e18735b75c2096d9efc7c76fe9",
+   "id": "nature/d5ui-nature-011",
+   "file": "D5Ui-Nature-011.jpg",
+   "path": "nature/D5Ui-Nature-011.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-011.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 11",
+    "en": "Nature 11"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1286,
+   "codec": "mjpeg",
+   "bytes": 54337,
+   "sha256": "8b4e8280440691b099596d079cab7372f25555ee1a142ad3d8b5dbad012687f7",
+   "id": "nature/d5ui-nature-012",
+   "file": "D5Ui-Nature-012.jpg",
+   "path": "nature/D5Ui-Nature-012.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-012.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 12",
+    "en": "Nature 12"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 512661,
+   "sha256": "3fed36ab064b7209026bab7c2155fc9714f44841131605f8d8c52837d64b8fe0",
+   "id": "nature/d5ui-nature-013",
+   "file": "D5Ui-Nature-013.jpg",
+   "path": "nature/D5Ui-Nature-013.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-013.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 13",
+    "en": "Nature 13"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 354917,
+   "sha256": "e469bbb41536c57f42e3c51e29974d43795e9464fbb7a61bd0a608e11b0dd23b",
+   "id": "nature/d5ui-nature-014",
+   "file": "D5Ui-Nature-014.jpg",
+   "path": "nature/D5Ui-Nature-014.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-014.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 14",
+    "en": "Nature 14"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 130738,
+   "sha256": "6e54d108a8bca2a0f8d27d5f8e1840dba552b152b2d8dc1d7bfda6c77e2e6135",
+   "id": "nature/d5ui-nature-015",
+   "file": "D5Ui-Nature-015.jpg",
+   "path": "nature/D5Ui-Nature-015.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-015.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 15",
+    "en": "Nature 15"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 157888,
+   "sha256": "f30014febaa240b69bcab25d00983d0a126e7fbd02ba5b1863264e02b0928def",
+   "id": "nature/d5ui-nature-016",
+   "file": "D5Ui-Nature-016.jpg",
+   "path": "nature/D5Ui-Nature-016.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-016.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 16",
+    "en": "Nature 16"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1288,
+   "codec": "mjpeg",
+   "bytes": 97644,
+   "sha256": "c36d960f5da15fa2f3a4b7db98aeaaba8003498fbaecfbdcda004b3b85d0cf5a",
+   "id": "nature/d5ui-nature-017",
+   "file": "D5Ui-Nature-017.jpg",
+   "path": "nature/D5Ui-Nature-017.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-017.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 17",
+    "en": "Nature 17"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 182827,
+   "sha256": "c21cd705cd685a427fd1c7f0e03ef9a41773e80ffdc14de8f88359cfc3928400",
+   "id": "nature/d5ui-nature-018",
+   "file": "D5Ui-Nature-018.jpg",
+   "path": "nature/D5Ui-Nature-018.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-018.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 18",
+    "en": "Nature 18"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 121795,
+   "sha256": "36c9ff2ac7d220cf50b3acd50c099063cd71d909b1ab8e8d530d19ccc2b8c0b5",
+   "id": "nature/d5ui-nature-019",
+   "file": "D5Ui-Nature-019.jpg",
+   "path": "nature/D5Ui-Nature-019.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-019.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 19",
+    "en": "Nature 19"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 2062,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 151027,
+   "sha256": "c29769f98b72942603209c951a31c77e0feaac0130ac2e19f6a5318cf93234b7",
+   "id": "nature/d5ui-nature-020",
+   "file": "D5Ui-Nature-020.jpg",
+   "path": "nature/D5Ui-Nature-020.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-020.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 20",
+    "en": "Nature 20"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 238118,
+   "sha256": "53519530f03473a13115b479222d6821319c94ae835fe2707666d3e6aa5c513e",
+   "id": "nature/d5ui-nature-021",
+   "file": "D5Ui-Nature-021.jpg",
+   "path": "nature/D5Ui-Nature-021.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-021.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 21",
+    "en": "Nature 21"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 404098,
+   "sha256": "3a4acfc933820526b5a139834d2c8f97f03f068607be4d2c0a28081d18eefa5f",
+   "id": "nature/d5ui-nature-022",
+   "file": "D5Ui-Nature-022.jpg",
+   "path": "nature/D5Ui-Nature-022.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-022.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 22",
+    "en": "Nature 22"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 192498,
+   "sha256": "4c6c02842302955d5e07d87df8a033f93ae6f45fb841227c8a63a45ceafc4b38",
+   "id": "nature/d5ui-nature-023",
+   "file": "D5Ui-Nature-023.jpg",
+   "path": "nature/D5Ui-Nature-023.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-023.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 23",
+    "en": "Nature 23"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 251936,
+   "sha256": "2f0c72e885d2521c3080a3bcde7f6ff7a8ab4c5977bba524d4085f4ae46a70cf",
+   "id": "nature/d5ui-nature-024",
+   "file": "D5Ui-Nature-024.jpg",
+   "path": "nature/D5Ui-Nature-024.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-024.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 24",
+    "en": "Nature 24"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1084,
+   "codec": "mjpeg",
+   "bytes": 101298,
+   "sha256": "89a6e98143b4d28e0102845f839e407d15070569c308d6f0e85d67a1865511e2",
+   "id": "nature/d5ui-nature-025",
+   "file": "D5Ui-Nature-025.jpg",
+   "path": "nature/D5Ui-Nature-025.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-025.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 25",
+    "en": "Nature 25"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1312,
+   "codec": "mjpeg",
+   "bytes": 204076,
+   "sha256": "bcfa1a43d01dcb80ab7ea90a9d7dc01cf8793072eaabb65394982e5447d0200b",
+   "id": "nature/d5ui-nature-026",
+   "file": "D5Ui-Nature-026.jpg",
+   "path": "nature/D5Ui-Nature-026.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-026.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 26",
+    "en": "Nature 26"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1270,
+   "codec": "mjpeg",
+   "bytes": 301003,
+   "sha256": "381bab33bf5b69588ef55e92698143ed6dd4f6bc3c69282cf6a7aec0f701ded8",
+   "id": "nature/d5ui-nature-027",
+   "file": "D5Ui-Nature-027.jpg",
+   "path": "nature/D5Ui-Nature-027.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-027.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 27",
+    "en": "Nature 27"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 99879,
+   "sha256": "29200d8d9e911d1330e23d822510b0dbe99de7a8ee22af819216830941aa6902",
+   "id": "nature/d5ui-nature-028",
+   "file": "D5Ui-Nature-028.jpg",
+   "path": "nature/D5Ui-Nature-028.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-028.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 28",
+    "en": "Nature 28"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1272,
+   "codec": "mjpeg",
+   "bytes": 140612,
+   "sha256": "1629f4a5660bb9ee238535ca1442bab72a0fa7bda546f2f93e6b6b13fb69751f",
+   "id": "nature/d5ui-nature-029",
+   "file": "D5Ui-Nature-029.jpg",
+   "path": "nature/D5Ui-Nature-029.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-029.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 29",
+    "en": "Nature 29"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 211248,
+   "sha256": "9b4da74d25140235e11b9b0e5ed76b587cdf73d066366dc86fa271df87f9738a",
+   "id": "nature/d5ui-nature-030",
+   "file": "D5Ui-Nature-030.jpg",
+   "path": "nature/D5Ui-Nature-030.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-030.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 30",
+    "en": "Nature 30"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 444277,
+   "sha256": "d24c08c544787d2b4f02f3b276538a9bd58aa026bb588f15026c3d6f5eabe4d9",
+   "id": "nature/d5ui-nature-031",
+   "file": "D5Ui-Nature-031.jpg",
+   "path": "nature/D5Ui-Nature-031.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-031.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 31",
+    "en": "Nature 31"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 263243,
+   "sha256": "789e59f327513b938fab9532b0b7a86fe7b9fe4ec94ffaac75dc9c49b5fa7ada",
+   "id": "nature/d5ui-nature-032",
+   "file": "D5Ui-Nature-032.jpg",
+   "path": "nature/D5Ui-Nature-032.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-032.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 32",
+    "en": "Nature 32"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1272,
+   "codec": "mjpeg",
+   "bytes": 35030,
+   "sha256": "3bb834dfc8e848464580c66d8aea17676abcd3543ec8b2fb6d5112d2321f046f",
+   "id": "nature/d5ui-nature-033",
+   "file": "D5Ui-Nature-033.jpg",
+   "path": "nature/D5Ui-Nature-033.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-033.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 33",
+    "en": "Nature 33"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 203204,
+   "sha256": "40dc42b0229601fdb58d1d4d703d4ac4ef7eb7437818caf96cf4dde6beb9fa10",
+   "id": "nature/d5ui-nature-034",
+   "file": "D5Ui-Nature-034.jpg",
+   "path": "nature/D5Ui-Nature-034.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-034.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 34",
+    "en": "Nature 34"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1212,
+   "codec": "mjpeg",
+   "bytes": 380524,
+   "sha256": "f9c45381683ca0220fe4f12d67394906627253147933ecbf8dbc8480569b8e9a",
+   "id": "nature/d5ui-nature-035",
+   "file": "D5Ui-Nature-035.jpg",
+   "path": "nature/D5Ui-Nature-035.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-035.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 35",
+    "en": "Nature 35"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 219247,
+   "sha256": "cba74d74b85cb011f0fa352ca861031282feb2f88dae5174aafac220b312e848",
+   "id": "nature/d5ui-nature-036",
+   "file": "D5Ui-Nature-036.jpg",
+   "path": "nature/D5Ui-Nature-036.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-036.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 36",
+    "en": "Nature 36"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 149336,
+   "sha256": "d4e2fe0632f00d02856d72e2d126904207b04d3a29228fc925c65ed35876a621",
+   "id": "nature/d5ui-nature-037",
+   "file": "D5Ui-Nature-037.jpg",
+   "path": "nature/D5Ui-Nature-037.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-037.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 37",
+    "en": "Nature 37"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 78748,
+   "sha256": "fe6cd682af02e2ea638dc1b975633c5c40241eb67a395b894b46239437522ef2",
+   "id": "nature/d5ui-nature-038",
+   "file": "D5Ui-Nature-038.jpg",
+   "path": "nature/D5Ui-Nature-038.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-038.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 38",
+    "en": "Nature 38"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 41024,
+   "sha256": "4a5884a101cc71d7b8245d3f84e47a68481a7b6ea794839895a55f7308efbb31",
+   "id": "nature/d5ui-nature-039",
+   "file": "D5Ui-Nature-039.jpg",
+   "path": "nature/D5Ui-Nature-039.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-039.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 39",
+    "en": "Nature 39"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 248901,
+   "sha256": "2da30222ccab869bb5369e4187cd1ca313350b72a25ed6503ccd1c454596ee6c",
+   "id": "nature/d5ui-nature-040",
+   "file": "D5Ui-Nature-040.jpg",
+   "path": "nature/D5Ui-Nature-040.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-040.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 40",
+    "en": "Nature 40"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1210,
+   "codec": "mjpeg",
+   "bytes": 255853,
+   "sha256": "1c8e203634b5321f0c4857a0435c34823d84e334b1759f80483a5e35e2c0ca44",
+   "id": "nature/d5ui-nature-041",
+   "file": "D5Ui-Nature-041.jpg",
+   "path": "nature/D5Ui-Nature-041.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-041.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 41",
+    "en": "Nature 41"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 76252,
+   "sha256": "e9f3d3fe30a9a0d7a2b573dcf77112fe8b98cd5dc4f1aaa7b628fba3ad079892",
+   "id": "nature/d5ui-nature-042",
+   "file": "D5Ui-Nature-042.jpg",
+   "path": "nature/D5Ui-Nature-042.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-042.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 42",
+    "en": "Nature 42"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 213008,
+   "sha256": "0ba1ef24c40f221edd79ea773f72f451c97d5621447c95e2564a378165a96ed0",
+   "id": "nature/d5ui-nature-043",
+   "file": "D5Ui-Nature-043.jpg",
+   "path": "nature/D5Ui-Nature-043.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-043.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 43",
+    "en": "Nature 43"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 203537,
+   "sha256": "97c12b46d3618df1692dc391bd01207f3993e9aa3a17dc41667a588fabbd0a71",
+   "id": "nature/d5ui-nature-044",
+   "file": "D5Ui-Nature-044.jpg",
+   "path": "nature/D5Ui-Nature-044.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-044.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 44",
+    "en": "Nature 44"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1272,
+   "codec": "mjpeg",
+   "bytes": 172635,
+   "sha256": "3d6d537e2912ee1fe346c6cb466fa5e785d732a1c4386c9e9c1736cb9c68b755",
+   "id": "nature/d5ui-nature-045",
+   "file": "D5Ui-Nature-045.jpg",
+   "path": "nature/D5Ui-Nature-045.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-045.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 45",
+    "en": "Nature 45"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1234,
+   "codec": "mjpeg",
+   "bytes": 132725,
+   "sha256": "b84c639d9c2dd20ee1790f684df7a12111d5c6dff169a600a98806d3196c843c",
+   "id": "nature/d5ui-nature-046",
+   "file": "D5Ui-Nature-046.jpg",
+   "path": "nature/D5Ui-Nature-046.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-046.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 46",
+    "en": "Nature 46"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 67013,
+   "sha256": "5871c7870ea41e200b29b62f9afb81992f857d3a557a8baf9942e495609aace5",
+   "id": "nature/d5ui-nature-047",
+   "file": "D5Ui-Nature-047.jpg",
+   "path": "nature/D5Ui-Nature-047.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-047.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 47",
+    "en": "Nature 47"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 505048,
+   "sha256": "bda07c83d50044289c763964415c149aec7dd1bbfc4286a76462ac0535d927f6",
+   "id": "nature/d5ui-nature-048",
+   "file": "D5Ui-Nature-048.jpg",
+   "path": "nature/D5Ui-Nature-048.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-048.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 48",
+    "en": "Nature 48"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 158184,
+   "sha256": "a8ecafe7e4697fc1379a5024b59d4aed5c74c92644103cac05e2d15d60eadd0a",
+   "id": "nature/d5ui-nature-049",
+   "file": "D5Ui-Nature-049.jpg",
+   "path": "nature/D5Ui-Nature-049.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-049.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 49",
+    "en": "Nature 49"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 137821,
+   "sha256": "c4878d411915d7da34eacf1df54035fdefb7c6bd2c85746227d9ddff4050085a",
+   "id": "nature/d5ui-nature-050",
+   "file": "D5Ui-Nature-050.jpg",
+   "path": "nature/D5Ui-Nature-050.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-050.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 50",
+    "en": "Nature 50"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 63694,
+   "sha256": "1a6c035d9772882ab949cd3f58e0206b946eb7912018dcdb1e1561068d98f533",
+   "id": "nature/d5ui-nature-051",
+   "file": "D5Ui-Nature-051.jpg",
+   "path": "nature/D5Ui-Nature-051.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-051.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 51",
+    "en": "Nature 51"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 110443,
+   "sha256": "951c871f7daae932b4eb54fb1aa721e94646a14985339cab011d3a1d329d4fc3",
+   "id": "nature/d5ui-nature-052",
+   "file": "D5Ui-Nature-052.jpg",
+   "path": "nature/D5Ui-Nature-052.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-052.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 52",
+    "en": "Nature 52"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 117050,
+   "sha256": "263f82bcde5ddd05bf8f04a8cfe3cefebfcdef10e690b4a51665f8afe4f2b541",
+   "id": "nature/d5ui-nature-053",
+   "file": "D5Ui-Nature-053.jpg",
+   "path": "nature/D5Ui-Nature-053.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-053.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 53",
+    "en": "Nature 53"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1924,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 135565,
+   "sha256": "c43a6186521560fe3347187e421a4cb52f3cfb42a44fd69f384ca75a33f6e9d9",
+   "id": "nature/d5ui-nature-054",
+   "file": "D5Ui-Nature-054.jpg",
+   "path": "nature/D5Ui-Nature-054.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-054.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 54",
+    "en": "Nature 54"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1924,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 450505,
+   "sha256": "d503f354acc00c10039fc009f6963f33ae5d2605bde639cbd7767656028680ad",
+   "id": "nature/d5ui-nature-055",
+   "file": "D5Ui-Nature-055.jpg",
+   "path": "nature/D5Ui-Nature-055.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-055.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 55",
+    "en": "Nature 55"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 96733,
+   "sha256": "acf5b87a4b491a7f97021906f38e5682b8e834b2b25e3eec35beca3753a0acd8",
+   "id": "nature/d5ui-nature-056",
+   "file": "D5Ui-Nature-056.jpg",
+   "path": "nature/D5Ui-Nature-056.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-056.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 56",
+    "en": "Nature 56"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 155116,
+   "sha256": "ae00638ce223018c9db6079cb947d7967683e16856cfda264de9ef814f5f2236",
+   "id": "nature/d5ui-nature-057",
+   "file": "D5Ui-Nature-057.jpg",
+   "path": "nature/D5Ui-Nature-057.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-057.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 57",
+    "en": "Nature 57"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 154402,
+   "sha256": "1d79fe2fb55435926517cabfacaaf102256a8a780e02393063257cf86e450f08",
+   "id": "nature/d5ui-nature-058",
+   "file": "D5Ui-Nature-058.jpg",
+   "path": "nature/D5Ui-Nature-058.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-058.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 58",
+    "en": "Nature 58"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 401450,
+   "sha256": "36d0d0b787cc8415f73b1f6c070e2798f8cba9c9939f58a0a50627a2202ef326",
+   "id": "nature/d5ui-nature-059",
+   "file": "D5Ui-Nature-059.jpg",
+   "path": "nature/D5Ui-Nature-059.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-059.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 59",
+    "en": "Nature 59"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 176228,
+   "sha256": "d64ed5b9c394a8097ae357e2bb88ae20a14076177614ae7c0d00687e3dfe7d75",
+   "id": "nature/d5ui-nature-060",
+   "file": "D5Ui-Nature-060.jpg",
+   "path": "nature/D5Ui-Nature-060.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-060.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 60",
+    "en": "Nature 60"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1198,
+   "codec": "mjpeg",
+   "bytes": 229625,
+   "sha256": "1fa759ab4a4dd0d867e01c7ca55f6b029a9a95fb60e2a31e98bfabe17b18612a",
+   "id": "nature/d5ui-nature-061",
+   "file": "D5Ui-Nature-061.jpg",
+   "path": "nature/D5Ui-Nature-061.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-061.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 61",
+    "en": "Nature 61"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 231536,
+   "sha256": "e173faf6dc84dfda1d54b21b9681f3a629cbf47c718484c7066748528e779278",
+   "id": "nature/d5ui-nature-062",
+   "file": "D5Ui-Nature-062.jpg",
+   "path": "nature/D5Ui-Nature-062.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-062.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 62",
+    "en": "Nature 62"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 407879,
+   "sha256": "043f01814d6df71f702a5368a79a81738def15c47441a0a1ea1630352b723fd6",
+   "id": "nature/d5ui-nature-063",
+   "file": "D5Ui-Nature-063.jpg",
+   "path": "nature/D5Ui-Nature-063.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-063.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 63",
+    "en": "Nature 63"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 222957,
+   "sha256": "abedc87db97f1c9c81d2be912c092fd93802f5dc7ba2c0c01276e6aaf1bba271",
+   "id": "nature/d5ui-nature-064",
+   "file": "D5Ui-Nature-064.jpg",
+   "path": "nature/D5Ui-Nature-064.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-064.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 64",
+    "en": "Nature 64"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 231083,
+   "sha256": "085cd266362eb3e985b80b9952c0c08d9e121994f6b74a0e92cecc83a0b71159",
+   "id": "nature/d5ui-nature-065",
+   "file": "D5Ui-Nature-065.jpg",
+   "path": "nature/D5Ui-Nature-065.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-065.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 65",
+    "en": "Nature 65"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 209059,
+   "sha256": "1d48e021e165aa7ca9f89da05ee4eacb7d690e15ec4dcd01bf59ad0509c66a85",
+   "id": "nature/d5ui-nature-066",
+   "file": "D5Ui-Nature-066.jpg",
+   "path": "nature/D5Ui-Nature-066.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-066.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 66",
+    "en": "Nature 66"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1274,
+   "codec": "mjpeg",
+   "bytes": 377693,
+   "sha256": "4a0794a7d257b311d18157d72a801f48d95ed0ad7a5b088ef470e9552d197001",
+   "id": "nature/d5ui-nature-067",
+   "file": "D5Ui-Nature-067.jpg",
+   "path": "nature/D5Ui-Nature-067.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-067.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 67",
+    "en": "Nature 67"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 146459,
+   "sha256": "d2e1bba9b32e1128d6e1ad3370bb44b003c3e5cc1ab7cf29ede634b94925098b",
+   "id": "nature/d5ui-nature-068",
+   "file": "D5Ui-Nature-068.jpg",
+   "path": "nature/D5Ui-Nature-068.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-068.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 68",
+    "en": "Nature 68"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 146803,
+   "sha256": "9d860673f38e09b1ab27d50a5dac466f03c9e133a88ed20a89b6e996ab4f8460",
+   "id": "nature/d5ui-nature-069",
+   "file": "D5Ui-Nature-069.jpg",
+   "path": "nature/D5Ui-Nature-069.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-069.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 69",
+    "en": "Nature 69"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 789825,
+   "sha256": "b485733229a5234c93772a0033bb34c22a16cf506e74515169c2fa9bc082af88",
+   "id": "nature/d5ui-nature-070",
+   "file": "D5Ui-Nature-070.jpg",
+   "path": "nature/D5Ui-Nature-070.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-070.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 70",
+    "en": "Nature 70"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 176619,
+   "sha256": "69ccfc48e803f433807e8cd03a11ac1e54b40a6a4725c8d49bf7912bc61da4bb",
+   "id": "nature/d5ui-nature-071",
+   "file": "D5Ui-Nature-071.jpg",
+   "path": "nature/D5Ui-Nature-071.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-071.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 71",
+    "en": "Nature 71"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 646985,
+   "sha256": "642d9bdc1d1ae01bb470d8700c03f0d9b27ebbc362fdbb6332b53f81af3de5ed",
+   "id": "nature/d5ui-nature-072",
+   "file": "D5Ui-Nature-072.jpg",
+   "path": "nature/D5Ui-Nature-072.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-072.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 72",
+    "en": "Nature 72"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 490228,
+   "sha256": "a227b35773e79de73affa23cc8211fd5593a0b30520213e7b6c335a53c9e5def",
+   "id": "nature/d5ui-nature-073",
+   "file": "D5Ui-Nature-073.jpg",
+   "path": "nature/D5Ui-Nature-073.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-073.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 73",
+    "en": "Nature 73"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 421198,
+   "sha256": "99e81e9641a3e8a2ee9eec8242e120fac55f33c8ec2132b056b8497d60e34936",
+   "id": "nature/d5ui-nature-074",
+   "file": "D5Ui-Nature-074.jpg",
+   "path": "nature/D5Ui-Nature-074.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-074.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 74",
+    "en": "Nature 74"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 357744,
+   "sha256": "8358734d145b20d8c7f5239c725077985b86f28981001ae9c7633db707491737",
+   "id": "nature/d5ui-nature-075",
+   "file": "D5Ui-Nature-075.jpg",
+   "path": "nature/D5Ui-Nature-075.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-075.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 75",
+    "en": "Nature 75"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 264376,
+   "sha256": "c866d8bc47abc1c312d0f85015c311cc9b5c41c68efae4c102618902afe8c57b",
+   "id": "nature/d5ui-nature-076",
+   "file": "D5Ui-Nature-076.jpg",
+   "path": "nature/D5Ui-Nature-076.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-076.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 76",
+    "en": "Nature 76"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 80333,
+   "sha256": "e4654d71d3eb62ab698904087b3e4d087465ede6a11057f0588bd0825c9b2ac2",
+   "id": "nature/d5ui-nature-077",
+   "file": "D5Ui-Nature-077.jpg",
+   "path": "nature/D5Ui-Nature-077.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-077.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 77",
+    "en": "Nature 77"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1286,
+   "codec": "mjpeg",
+   "bytes": 319536,
+   "sha256": "28afff73f6fb65f9737543306ac9d14bee2c325c6b559f4331b27dd26aebdd9f",
+   "id": "nature/d5ui-nature-078",
+   "file": "D5Ui-Nature-078.jpg",
+   "path": "nature/D5Ui-Nature-078.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-078.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 78",
+    "en": "Nature 78"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 261829,
+   "sha256": "8becd1e1032da03cd65ef3a8ab6db463a59d3b1c477ae4019a0a429cccee5da4",
+   "id": "nature/d5ui-nature-079",
+   "file": "D5Ui-Nature-079.jpg",
+   "path": "nature/D5Ui-Nature-079.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-079.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 79",
+    "en": "Nature 79"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 116958,
+   "sha256": "cd58890c7d4209747c16f5c6a3e1d5b494c6e4afe6d56bb4c96d1ac93beae673",
+   "id": "nature/d5ui-nature-080",
+   "file": "D5Ui-Nature-080.jpg",
+   "path": "nature/D5Ui-Nature-080.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-080.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 80",
+    "en": "Nature 80"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 278012,
+   "sha256": "938548716104e2de912c9c9f3f9e5e4fce07faf889833d68bc795bc6ea6992ae",
+   "id": "nature/d5ui-nature-081",
+   "file": "D5Ui-Nature-081.jpg",
+   "path": "nature/D5Ui-Nature-081.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-081.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 81",
+    "en": "Nature 81"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 137243,
+   "sha256": "4faebb7c1e7e2b5e908026f36a07ca9099be84f4974ce2aeda0571364e933e6e",
+   "id": "nature/d5ui-nature-082",
+   "file": "D5Ui-Nature-082.jpg",
+   "path": "nature/D5Ui-Nature-082.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-082.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 82",
+    "en": "Nature 82"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 82456,
+   "sha256": "1416a90c7dddb801d612eb0df351bb0b0a4e6f94aeef198d1889a528bb756f9c",
+   "id": "nature/d5ui-nature-083",
+   "file": "D5Ui-Nature-083.jpg",
+   "path": "nature/D5Ui-Nature-083.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-083.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 83",
+    "en": "Nature 83"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 390804,
+   "sha256": "0e9670ee244488adb882895575c761c40c7572f0a4fdd1c4db9fe1636ebf5917",
+   "id": "nature/d5ui-nature-084",
+   "file": "D5Ui-Nature-084.jpg",
+   "path": "nature/D5Ui-Nature-084.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-084.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 84",
+    "en": "Nature 84"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 197752,
+   "sha256": "ec4a60595b3f07e26f185d74753b8ff5732d1b9d009d710b3cf1db2f496747c1",
+   "id": "nature/d5ui-nature-085",
+   "file": "D5Ui-Nature-085.jpg",
+   "path": "nature/D5Ui-Nature-085.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-085.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 85",
+    "en": "Nature 85"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 691499,
+   "sha256": "af4d153b1377e27fa6d9dcab30169783a1ba4ab81577a0378ae0698febe557dc",
+   "id": "nature/d5ui-nature-086",
+   "file": "D5Ui-Nature-086.jpg",
+   "path": "nature/D5Ui-Nature-086.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-086.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 86",
+    "en": "Nature 86"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 261827,
+   "sha256": "93c2760feb16f148fd404ebb3e3dfd5ffbe2312f9272dbbe6522b90584d78fa0",
+   "id": "nature/d5ui-nature-087",
+   "file": "D5Ui-Nature-087.jpg",
+   "path": "nature/D5Ui-Nature-087.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-087.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 87",
+    "en": "Nature 87"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 248273,
+   "sha256": "3a3af03868c54013131b46726fac6ea8d7e869294a66f0d44d7f9e44813e4ce9",
+   "id": "nature/d5ui-nature-088",
+   "file": "D5Ui-Nature-088.jpg",
+   "path": "nature/D5Ui-Nature-088.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-088.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 88",
+    "en": "Nature 88"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 356256,
+   "sha256": "2c1a80e743d12458d951ed39909ef7d8d32fe37fe0d6646596ea8d6bf18f5633",
+   "id": "nature/d5ui-nature-089",
+   "file": "D5Ui-Nature-089.jpg",
+   "path": "nature/D5Ui-Nature-089.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-089.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 89",
+    "en": "Nature 89"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 334125,
+   "sha256": "db3e19f14eeb9e5a471a9dd5f986067a0db2dabe5aa38e2afc6dbcbf6fdf9c2d",
+   "id": "nature/d5ui-nature-090",
+   "file": "D5Ui-Nature-090.jpg",
+   "path": "nature/D5Ui-Nature-090.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-090.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 90",
+    "en": "Nature 90"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1214,
+   "codec": "mjpeg",
+   "bytes": 151039,
+   "sha256": "676ebdae2210b882eb709e7bf197dd55df9ecdcdcb879278a34bdc2bee41c34b",
+   "id": "nature/d5ui-nature-091",
+   "file": "D5Ui-Nature-091.jpg",
+   "path": "nature/D5Ui-Nature-091.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-091.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 91",
+    "en": "Nature 91"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 214672,
+   "sha256": "774a4fc2b3ce873525e58c98fc1f1c71e59d5714840bc9c5f9042cf94f1f1272",
+   "id": "nature/d5ui-nature-092",
+   "file": "D5Ui-Nature-092.jpg",
+   "path": "nature/D5Ui-Nature-092.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-092.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 92",
+    "en": "Nature 92"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 250605,
+   "sha256": "56247923687877db3a7a8cdf5dc05154b10c930949eac94feed6b8057156b56e",
+   "id": "nature/d5ui-nature-093",
+   "file": "D5Ui-Nature-093.jpg",
+   "path": "nature/D5Ui-Nature-093.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-093.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 93",
+    "en": "Nature 93"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 443663,
+   "sha256": "31d4b31791c0e1d1f2a63503971697cdc313abbed709a7d0ca31b2dfd46233df",
+   "id": "nature/d5ui-nature-094",
+   "file": "D5Ui-Nature-094.jpg",
+   "path": "nature/D5Ui-Nature-094.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-094.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 94",
+    "en": "Nature 94"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 237191,
+   "sha256": "91d20e6fb31887db36dd639dd956b0545392fea9f651ee08e1507361a6d30e9c",
+   "id": "nature/d5ui-nature-095",
+   "file": "D5Ui-Nature-095.jpg",
+   "path": "nature/D5Ui-Nature-095.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-095.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 95",
+    "en": "Nature 95"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1144,
+   "codec": "mjpeg",
+   "bytes": 391987,
+   "sha256": "3ff004b6300eeb7e2cc549bec73916edc169280e50e6c692195c35263a6369cc",
+   "id": "nature/d5ui-nature-096",
+   "file": "D5Ui-Nature-096.jpg",
+   "path": "nature/D5Ui-Nature-096.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-096.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 96",
+    "en": "Nature 96"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 430000,
+   "sha256": "546e52fc3d138a929c38ee409b9cb91861582cc2ad4cdb66c864a006c9528946",
+   "id": "nature/d5ui-nature-097",
+   "file": "D5Ui-Nature-097.jpg",
+   "path": "nature/D5Ui-Nature-097.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-097.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 97",
+    "en": "Nature 97"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 223949,
+   "sha256": "42308240e7766907045f9e1d679e4f2bc27d765164d04d339d3362d94113b6c8",
+   "id": "nature/d5ui-nature-098",
+   "file": "D5Ui-Nature-098.jpg",
+   "path": "nature/D5Ui-Nature-098.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-098.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 98",
+    "en": "Nature 98"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1958,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 292368,
+   "sha256": "640a511b0c49b4270942a72985728ffd4cd93a3cba97346e4c1ca1a64a79ba97",
+   "id": "nature/d5ui-nature-099",
+   "file": "D5Ui-Nature-099.jpg",
+   "path": "nature/D5Ui-Nature-099.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-099.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 99",
+    "en": "Nature 99"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 46019,
+   "sha256": "3beb45bbf8bab25dff68d56458cf14d6cd81b42ba5ff47eea6cfd5bc443bde37",
+   "id": "nature/d5ui-nature-100",
+   "file": "D5Ui-Nature-100.jpg",
+   "path": "nature/D5Ui-Nature-100.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-100.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 100",
+    "en": "Nature 100"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 193450,
+   "sha256": "5494199db1b10a68654d05fdd79f435ee074809863562d32978cf024b9c50463",
+   "id": "nature/d5ui-nature-101",
+   "file": "D5Ui-Nature-101.jpg",
+   "path": "nature/D5Ui-Nature-101.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-101.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 101",
+    "en": "Nature 101"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 52368,
+   "sha256": "a2537332775215a8f69502e63dacde7865f0b7a997b318d4099341444bf8d496",
+   "id": "nature/d5ui-nature-102",
+   "file": "D5Ui-Nature-102.jpg",
+   "path": "nature/D5Ui-Nature-102.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-102.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 102",
+    "en": "Nature 102"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1922,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 296243,
+   "sha256": "95964ba7ffb9f0407e5e76e530c94e8dd8a3f27d4ddc57ac5d599032b8a8d643",
+   "id": "nature/d5ui-nature-103",
+   "file": "D5Ui-Nature-103.jpg",
+   "path": "nature/D5Ui-Nature-103.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-103.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 103",
+    "en": "Nature 103"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 168237,
+   "sha256": "6d00f9dc3e1fc68e4d00a1a9e9ba9aeef1eeb5442b184c05bfe2a4d195038260",
+   "id": "nature/d5ui-nature-104",
+   "file": "D5Ui-Nature-104.jpg",
+   "path": "nature/D5Ui-Nature-104.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-104.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 104",
+    "en": "Nature 104"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 444349,
+   "sha256": "f9d75d671b2a20e8449ba00e3b118a165fdeb62d26d09cecadf2a32ea9d19b0d",
+   "id": "nature/d5ui-nature-105",
+   "file": "D5Ui-Nature-105.jpg",
+   "path": "nature/D5Ui-Nature-105.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-105.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 105",
+    "en": "Nature 105"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 147963,
+   "sha256": "f1e75c6f3ffd5e9bc931f03e33ab787d032631af6d4919b68eb1dc60fc09cba3",
+   "id": "nature/d5ui-nature-106",
+   "file": "D5Ui-Nature-106.jpg",
+   "path": "nature/D5Ui-Nature-106.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-106.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 106",
+    "en": "Nature 106"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 270897,
+   "sha256": "ba2db582658a0aba25315a8206cdc32d229e192ba7bdeb496214b6e7ffea1d1f",
+   "id": "nature/d5ui-nature-107",
+   "file": "D5Ui-Nature-107.jpg",
+   "path": "nature/D5Ui-Nature-107.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-107.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 107",
+    "en": "Nature 107"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 172695,
+   "sha256": "061e9bafbe9b2470f2a6a358900df748c24a5a1b31396278cd2be20567841188",
+   "id": "nature/d5ui-nature-108",
+   "file": "D5Ui-Nature-108.jpg",
+   "path": "nature/D5Ui-Nature-108.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-108.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 108",
+    "en": "Nature 108"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 52928,
+   "sha256": "5c6f48bb356513384a138d9c6aa7b6c5f4d6482195afdc36d2325259e9f228cd",
+   "id": "nature/d5ui-nature-109",
+   "file": "D5Ui-Nature-109.jpg",
+   "path": "nature/D5Ui-Nature-109.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-109.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 109",
+    "en": "Nature 109"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 287097,
+   "sha256": "7a4776f43337a7c5108b0a9badbd785603bc368d01c8e90c7fb1558d110684c5",
+   "id": "nature/d5ui-nature-110",
+   "file": "D5Ui-Nature-110.jpg",
+   "path": "nature/D5Ui-Nature-110.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-110.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 110",
+    "en": "Nature 110"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 286224,
+   "sha256": "ab72bad6b8eb33518f36ff0e8307cad6ec009176b2a21d53fd439194ed8993e1",
+   "id": "nature/d5ui-nature-111",
+   "file": "D5Ui-Nature-111.jpg",
+   "path": "nature/D5Ui-Nature-111.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-111.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 111",
+    "en": "Nature 111"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 422097,
+   "sha256": "bd8c7d2bc82ac0978abd80df2421ee4f8831d39eee5ea2278581cde3e70f7ab4",
+   "id": "nature/d5ui-nature-112",
+   "file": "D5Ui-Nature-112.jpg",
+   "path": "nature/D5Ui-Nature-112.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-112.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 112",
+    "en": "Nature 112"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 169285,
+   "sha256": "0d81c51b62301f5a290a09cb779c226770cae95952a5523369aba58c9fd9c3b5",
+   "id": "nature/d5ui-nature-113",
+   "file": "D5Ui-Nature-113.jpg",
+   "path": "nature/D5Ui-Nature-113.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-113.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 113",
+    "en": "Nature 113"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 362890,
+   "sha256": "d8b5cd13ace8b386d60ee8363a7ef99fbc17d6e3c2db196c8ada316a5bf1be4b",
+   "id": "nature/d5ui-nature-114",
+   "file": "D5Ui-Nature-114.jpg",
+   "path": "nature/D5Ui-Nature-114.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-114.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 114",
+    "en": "Nature 114"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 2184,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 218421,
+   "sha256": "35fa3a950f1e8db56f44d8d6b3122b58182b550bc5fcf63d26b111fff6ebd2a8",
+   "id": "nature/d5ui-nature-115",
+   "file": "D5Ui-Nature-115.jpg",
+   "path": "nature/D5Ui-Nature-115.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-115.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 115",
+    "en": "Nature 115"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 233554,
+   "sha256": "31062dcda9f1ee35c6ead95cbaa81eb86b791d7bf6ffc4c72f9e581470961ec3",
+   "id": "nature/d5ui-nature-116",
+   "file": "D5Ui-Nature-116.jpg",
+   "path": "nature/D5Ui-Nature-116.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-116.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 116",
+    "en": "Nature 116"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 365062,
+   "sha256": "3893bec894a740a93bb671217c109aaddf516f7153e6bc253a66f95f2172663e",
+   "id": "nature/d5ui-nature-117",
+   "file": "D5Ui-Nature-117.jpg",
+   "path": "nature/D5Ui-Nature-117.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-117.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 117",
+    "en": "Nature 117"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 483950,
+   "sha256": "13dfa07d522e067f793e2efc065be74b5363a54d5ea004465809ea3a27e4fa5b",
+   "id": "nature/d5ui-nature-118",
+   "file": "D5Ui-Nature-118.jpg",
+   "path": "nature/D5Ui-Nature-118.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-118.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 118",
+    "en": "Nature 118"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 146117,
+   "sha256": "f9beb21a4895ca0b40c99d9bb41db567e4fe48f99d5264db28498b00d7e62acc",
+   "id": "nature/d5ui-nature-119",
+   "file": "D5Ui-Nature-119.jpg",
+   "path": "nature/D5Ui-Nature-119.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-119.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 119",
+    "en": "Nature 119"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 161583,
+   "sha256": "877a42f194c1679dbfafe165df6292bdaab7ad0c742c2d3ed5b0cda4980477a1",
+   "id": "nature/d5ui-nature-120",
+   "file": "D5Ui-Nature-120.jpg",
+   "path": "nature/D5Ui-Nature-120.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-120.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 120",
+    "en": "Nature 120"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1286,
+   "codec": "mjpeg",
+   "bytes": 237830,
+   "sha256": "333b7ea1d1d2572263b8da57d076bfcdb9c3e6a8a342aac71f0b8f85fe26a2bc",
+   "id": "nature/d5ui-nature-121",
+   "file": "D5Ui-Nature-121.jpg",
+   "path": "nature/D5Ui-Nature-121.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-121.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 121",
+    "en": "Nature 121"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 48872,
+   "sha256": "3f99c3ab03b806acb8a42c49e16cf33c79d4cd2ef8a2812669cffc7f752c2a47",
+   "id": "nature/d5ui-nature-122",
+   "file": "D5Ui-Nature-122.jpg",
+   "path": "nature/D5Ui-Nature-122.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-122.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 122",
+    "en": "Nature 122"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 260218,
+   "sha256": "77e9578a7be86d0ef3ad5df0e0018c8b1663ec48b16128ec69285c06e0f7e66f",
+   "id": "nature/d5ui-nature-123",
+   "file": "D5Ui-Nature-123.jpg",
+   "path": "nature/D5Ui-Nature-123.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-123.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 123",
+    "en": "Nature 123"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 273912,
+   "sha256": "934e91cdd3b62cd26e095983bc0111c258adb334af15da3979d3cb78339bb7ff",
+   "id": "nature/d5ui-nature-124",
+   "file": "D5Ui-Nature-124.jpg",
+   "path": "nature/D5Ui-Nature-124.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-124.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 124",
+    "en": "Nature 124"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 71445,
+   "sha256": "4b5bcfd31f04d6625b50103c17daecac12fffceff61065f46111f5c6784c715a",
+   "id": "nature/d5ui-nature-125",
+   "file": "D5Ui-Nature-125.jpg",
+   "path": "nature/D5Ui-Nature-125.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-125.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 125",
+    "en": "Nature 125"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 326094,
+   "sha256": "9916df143ee07eea92c5591baeb1c552ba92b5a67982da90efafa5d6247d315f",
+   "id": "nature/d5ui-nature-126",
+   "file": "D5Ui-Nature-126.jpg",
+   "path": "nature/D5Ui-Nature-126.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-126.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 126",
+    "en": "Nature 126"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 535290,
+   "sha256": "74e01ca805f9856aa433da2e471bf8cb623ff56e72c6abb29ddc70668587da58",
+   "id": "nature/d5ui-nature-127",
+   "file": "D5Ui-Nature-127.jpg",
+   "path": "nature/D5Ui-Nature-127.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-127.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 127",
+    "en": "Nature 127"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 545036,
+   "sha256": "2896654ff260df83caaf6f6310df65f918b50e70da46365b61e44614057640c7",
+   "id": "nature/d5ui-nature-128",
+   "file": "D5Ui-Nature-128.jpg",
+   "path": "nature/D5Ui-Nature-128.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-128.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 128",
+    "en": "Nature 128"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 318760,
+   "sha256": "389cfb5cd3c5265ccac8ba4f205fe65a23a521f379337df85f7c28c04153bfa4",
+   "id": "nature/d5ui-nature-129",
+   "file": "D5Ui-Nature-129.jpg",
+   "path": "nature/D5Ui-Nature-129.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-129.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 129",
+    "en": "Nature 129"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 119960,
+   "sha256": "217c47fe71a13352631739962910669c455c6967a63091f16ec3f078141f95b2",
+   "id": "nature/d5ui-nature-130",
+   "file": "D5Ui-Nature-130.jpg",
+   "path": "nature/D5Ui-Nature-130.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-130.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 130",
+    "en": "Nature 130"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 204121,
+   "sha256": "19c049f36a5829665006f09b12fb77194f02a0195e355e06f4c9ac8b47cda483",
+   "id": "nature/d5ui-nature-131",
+   "file": "D5Ui-Nature-131.jpg",
+   "path": "nature/D5Ui-Nature-131.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-131.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 131",
+    "en": "Nature 131"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 2266,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 382465,
+   "sha256": "a30b8ba4d2bfae1a45612a04fab9ce579d3478757e949ddc07a2454d3a153b09",
+   "id": "nature/d5ui-nature-132",
+   "file": "D5Ui-Nature-132.jpg",
+   "path": "nature/D5Ui-Nature-132.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-132.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 132",
+    "en": "Nature 132"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 476497,
+   "sha256": "146fd9cd58236b6e3bd0a79076b7b3ffcb75e20d69c3328c2bc33404c5b9a376",
+   "id": "nature/d5ui-nature-133",
+   "file": "D5Ui-Nature-133.jpg",
+   "path": "nature/D5Ui-Nature-133.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-133.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 133",
+    "en": "Nature 133"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 126263,
+   "sha256": "38be530165263c99d78bc9b2e02fe5b1d74e03f2b774cd741987edf70f555acc",
+   "id": "nature/d5ui-nature-134",
+   "file": "D5Ui-Nature-134.jpg",
+   "path": "nature/D5Ui-Nature-134.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-134.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 134",
+    "en": "Nature 134"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1276,
+   "codec": "mjpeg",
+   "bytes": 435763,
+   "sha256": "f286708e5bfbdc11f28dae01749061b368dda34b681c592adbb4ddaea26a408a",
+   "id": "nature/d5ui-nature-135",
+   "file": "D5Ui-Nature-135.jpg",
+   "path": "nature/D5Ui-Nature-135.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-135.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 135",
+    "en": "Nature 135"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 469633,
+   "sha256": "0a37be7cca1012afc7a605056c614a4e0f548f6dbb75d46369f073c7a7f7595b",
+   "id": "nature/d5ui-nature-136",
+   "file": "D5Ui-Nature-136.jpg",
+   "path": "nature/D5Ui-Nature-136.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-136.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 136",
+    "en": "Nature 136"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 495563,
+   "sha256": "9ee897d85664b7a32bfeefb269ee91eeae44d1bd8dd350f6a83d7c23fd3ce209",
+   "id": "nature/d5ui-nature-137",
+   "file": "D5Ui-Nature-137.jpg",
+   "path": "nature/D5Ui-Nature-137.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-137.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 137",
+    "en": "Nature 137"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1096,
+   "codec": "mjpeg",
+   "bytes": 259691,
+   "sha256": "6d679481492fe2be5884de2ce91c1269467011451beb16a5e7d6fbf07aa5ccbe",
+   "id": "nature/d5ui-nature-138",
+   "file": "D5Ui-Nature-138.jpg",
+   "path": "nature/D5Ui-Nature-138.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-138.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 138",
+    "en": "Nature 138"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1270,
+   "codec": "mjpeg",
+   "bytes": 491507,
+   "sha256": "da04b96b510d3844b6c85f1bc5f221002e5956c175d9bfc0bcd380aae92be985",
+   "id": "nature/d5ui-nature-139",
+   "file": "D5Ui-Nature-139.jpg",
+   "path": "nature/D5Ui-Nature-139.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-139.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 139",
+    "en": "Nature 139"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 133683,
+   "sha256": "b68fdb27d7326a27b7096d1d3990c773a8c5eb9888ba828c400ddf9b559686f4",
+   "id": "nature/d5ui-nature-140",
+   "file": "D5Ui-Nature-140.jpg",
+   "path": "nature/D5Ui-Nature-140.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/nature/D5Ui-Nature-140.jpg",
+   "category": "nature",
+   "title": {
+    "ar": "طبيعة 140",
+    "en": "Nature 140"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "type": "video",
@@ -2918,6 +6058,880 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 266324,
+   "sha256": "d4ec1a4a49cc4a8b4fee11ce8ffa727c06c6a2a28e7320f02c0d88b96b24c8ac",
+   "id": "scenery/d5ui-scenery-001",
+   "file": "D5Ui-Scenery-001.jpg",
+   "path": "scenery/D5Ui-Scenery-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-001.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 1",
+    "en": "Scenery 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 131522,
+   "sha256": "85624dd950b1faa9b7910b042a070f3f94ee72d4a74935cd21e5211257aec57d",
+   "id": "scenery/d5ui-scenery-002",
+   "file": "D5Ui-Scenery-002.jpg",
+   "path": "scenery/D5Ui-Scenery-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-002.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 2",
+    "en": "Scenery 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 308199,
+   "sha256": "a14459e65faf363711e1dd8d08e30112e4030c6c2f8e5780ca71941369655843",
+   "id": "scenery/d5ui-scenery-003",
+   "file": "D5Ui-Scenery-003.jpg",
+   "path": "scenery/D5Ui-Scenery-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-003.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 3",
+    "en": "Scenery 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 301378,
+   "sha256": "44414785af1736447cbcbae3dcc3d5e9af0f8f58ff94b3ec509a26c59d0fccc9",
+   "id": "scenery/d5ui-scenery-004",
+   "file": "D5Ui-Scenery-004.jpg",
+   "path": "scenery/D5Ui-Scenery-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-004.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 4",
+    "en": "Scenery 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1314,
+   "codec": "mjpeg",
+   "bytes": 92331,
+   "sha256": "75b2ac5ba2918686a0319f918e8d760a648d72582982cc6a1919e8a60ffafaa9",
+   "id": "scenery/d5ui-scenery-005",
+   "file": "D5Ui-Scenery-005.jpg",
+   "path": "scenery/D5Ui-Scenery-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-005.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 5",
+    "en": "Scenery 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 110837,
+   "sha256": "c280c3c4ec6515f05e0dd80726621eab53da13d319e19268c01ffb05417f203d",
+   "id": "scenery/d5ui-scenery-006",
+   "file": "D5Ui-Scenery-006.jpg",
+   "path": "scenery/D5Ui-Scenery-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-006.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 6",
+    "en": "Scenery 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1272,
+   "codec": "mjpeg",
+   "bytes": 158025,
+   "sha256": "5b372864115d22dab2095d17de0892c7f299d1965adca8c37cf6ac0697b385b6",
+   "id": "scenery/d5ui-scenery-007",
+   "file": "D5Ui-Scenery-007.jpg",
+   "path": "scenery/D5Ui-Scenery-007.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-007.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 7",
+    "en": "Scenery 7"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 253044,
+   "sha256": "1f0c63c86bd472e9e9e1f74c9b961beb09732c0dbfd1e9e7055b692f1713077b",
+   "id": "scenery/d5ui-scenery-008",
+   "file": "D5Ui-Scenery-008.jpg",
+   "path": "scenery/D5Ui-Scenery-008.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-008.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 8",
+    "en": "Scenery 8"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 198783,
+   "sha256": "6b9a4ddfd9dd695bf8d09ec6e196c935cc36583ac3492b3173338a27734ae2e8",
+   "id": "scenery/d5ui-scenery-009",
+   "file": "D5Ui-Scenery-009.jpg",
+   "path": "scenery/D5Ui-Scenery-009.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-009.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 9",
+    "en": "Scenery 9"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 361408,
+   "sha256": "5dad40980a6c3254bfbc36565c692dd59f37afc2f68c88827571cfbd855ed508",
+   "id": "scenery/d5ui-scenery-010",
+   "file": "D5Ui-Scenery-010.jpg",
+   "path": "scenery/D5Ui-Scenery-010.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-010.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 10",
+    "en": "Scenery 10"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 178174,
+   "sha256": "d557e8341375bb7c4eee0f2b470386e99b2bc07fb1c30ef86265cc40eebd1ad4",
+   "id": "scenery/d5ui-scenery-011",
+   "file": "D5Ui-Scenery-011.jpg",
+   "path": "scenery/D5Ui-Scenery-011.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-011.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 11",
+    "en": "Scenery 11"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 350671,
+   "sha256": "31182cf7d634056f922a8386d38040734416d01e107a9da1f041a0e23dcc0e41",
+   "id": "scenery/d5ui-scenery-012",
+   "file": "D5Ui-Scenery-012.jpg",
+   "path": "scenery/D5Ui-Scenery-012.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-012.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 12",
+    "en": "Scenery 12"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 114471,
+   "sha256": "4a4af17659f71488acf452845cbf46969972ddbe64993b9076e132815367a5ec",
+   "id": "scenery/d5ui-scenery-013",
+   "file": "D5Ui-Scenery-013.jpg",
+   "path": "scenery/D5Ui-Scenery-013.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-013.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 13",
+    "en": "Scenery 13"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 71189,
+   "sha256": "2eba4eb1960c3ae271228f19194a2e666c00dc843616ebc7afee2a4be26312e3",
+   "id": "scenery/d5ui-scenery-014",
+   "file": "D5Ui-Scenery-014.jpg",
+   "path": "scenery/D5Ui-Scenery-014.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-014.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 14",
+    "en": "Scenery 14"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 70121,
+   "sha256": "6e1c9b7f6eb5a1c4408e682b2f3aa57ebd495fa3325d6af1684f4f6b2210bfaa",
+   "id": "scenery/d5ui-scenery-015",
+   "file": "D5Ui-Scenery-015.jpg",
+   "path": "scenery/D5Ui-Scenery-015.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-015.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 15",
+    "en": "Scenery 15"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 562962,
+   "sha256": "e7d446a7bf5100078c973d99ea4fbe8e3accadb0f0b27b666f50e47cc1afad09",
+   "id": "scenery/d5ui-scenery-016",
+   "file": "D5Ui-Scenery-016.jpg",
+   "path": "scenery/D5Ui-Scenery-016.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-016.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 16",
+    "en": "Scenery 16"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 398055,
+   "sha256": "280c395714950ce8b61d6bbcf4453a9f11066b8e0f657d21847f9cbdfdadc2d4",
+   "id": "scenery/d5ui-scenery-017",
+   "file": "D5Ui-Scenery-017.jpg",
+   "path": "scenery/D5Ui-Scenery-017.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-017.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 17",
+    "en": "Scenery 17"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1162,
+   "codec": "mjpeg",
+   "bytes": 139624,
+   "sha256": "00099a98613ab4826027e14f5d6bb04094402410212f9eb04fae8d2f2254b0ae",
+   "id": "scenery/d5ui-scenery-018",
+   "file": "D5Ui-Scenery-018.jpg",
+   "path": "scenery/D5Ui-Scenery-018.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-018.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 18",
+    "en": "Scenery 18"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 383443,
+   "sha256": "d0659e41322d566ccfb37e0e4d62080c546ea26a17cb29751c9a327b8f616da6",
+   "id": "scenery/d5ui-scenery-019",
+   "file": "D5Ui-Scenery-019.jpg",
+   "path": "scenery/D5Ui-Scenery-019.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-019.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 19",
+    "en": "Scenery 19"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 270862,
+   "sha256": "b97554b9bd2ee979aebec256e606802d94f19dfe12c371f729c08b5ed894a68f",
+   "id": "scenery/d5ui-scenery-020",
+   "file": "D5Ui-Scenery-020.jpg",
+   "path": "scenery/D5Ui-Scenery-020.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-020.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 20",
+    "en": "Scenery 20"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 226807,
+   "sha256": "7fe4c8a413e5e052944b61f333d4cf06b36b2e2813b6f4fcf684c4da16192251",
+   "id": "scenery/d5ui-scenery-021",
+   "file": "D5Ui-Scenery-021.jpg",
+   "path": "scenery/D5Ui-Scenery-021.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-021.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 21",
+    "en": "Scenery 21"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 229433,
+   "sha256": "e4932141cf1ba0df84cd6a29e75ee3422a726aa2664a911c094b71faa4d0dd14",
+   "id": "scenery/d5ui-scenery-022",
+   "file": "D5Ui-Scenery-022.jpg",
+   "path": "scenery/D5Ui-Scenery-022.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-022.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 22",
+    "en": "Scenery 22"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 126426,
+   "sha256": "3ece43f0f65475f03624b40a0ea58e4034c9e2220f2a269cdb729db1e046a7b0",
+   "id": "scenery/d5ui-scenery-023",
+   "file": "D5Ui-Scenery-023.jpg",
+   "path": "scenery/D5Ui-Scenery-023.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-023.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 23",
+    "en": "Scenery 23"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 289469,
+   "sha256": "37288efde91d9040c8f0e08afa65affed9d06e7dd44adf52788e30dbc781c97b",
+   "id": "scenery/d5ui-scenery-024",
+   "file": "D5Ui-Scenery-024.jpg",
+   "path": "scenery/D5Ui-Scenery-024.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-024.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 24",
+    "en": "Scenery 24"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 106832,
+   "sha256": "16702a9b00232e710261113483e25cbef8d28d36dcef7db7f343a2cf80a4c9ac",
+   "id": "scenery/d5ui-scenery-025",
+   "file": "D5Ui-Scenery-025.jpg",
+   "path": "scenery/D5Ui-Scenery-025.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-025.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 25",
+    "en": "Scenery 25"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 280260,
+   "sha256": "a4712447cfed798c415d8567ae93b3d97d2b0bcea74a0d01aedc14ac8a043282",
+   "id": "scenery/d5ui-scenery-026",
+   "file": "D5Ui-Scenery-026.jpg",
+   "path": "scenery/D5Ui-Scenery-026.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-026.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 26",
+    "en": "Scenery 26"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 321122,
+   "sha256": "43ebdac814d929d33b8596b5176898eb9f0fa081002a584f100ee5d0a21145e2",
+   "id": "scenery/d5ui-scenery-027",
+   "file": "D5Ui-Scenery-027.jpg",
+   "path": "scenery/D5Ui-Scenery-027.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-027.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 27",
+    "en": "Scenery 27"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 282056,
+   "sha256": "2235afed5b88c6408ea9e5417190351b3ce8c2d25d06275ab179c47033a6806d",
+   "id": "scenery/d5ui-scenery-028",
+   "file": "D5Ui-Scenery-028.jpg",
+   "path": "scenery/D5Ui-Scenery-028.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-028.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 28",
+    "en": "Scenery 28"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1246,
+   "codec": "mjpeg",
+   "bytes": 705936,
+   "sha256": "ebabeb7023aa62c9a8dfd467fb411dc059ba183be1c3d53f95ffb4e5767820ec",
+   "id": "scenery/d5ui-scenery-029",
+   "file": "D5Ui-Scenery-029.jpg",
+   "path": "scenery/D5Ui-Scenery-029.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-029.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 29",
+    "en": "Scenery 29"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 151582,
+   "sha256": "8ef1361d15556ec0c8bdc8b0319bb66a5c0c316eefb89df17fbd4bc0eca46003",
+   "id": "scenery/d5ui-scenery-030",
+   "file": "D5Ui-Scenery-030.jpg",
+   "path": "scenery/D5Ui-Scenery-030.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-030.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 30",
+    "en": "Scenery 30"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1228,
+   "codec": "mjpeg",
+   "bytes": 327326,
+   "sha256": "49db533399310e054234b260e13786183b58828e55603eb8284f2b264fa54125",
+   "id": "scenery/d5ui-scenery-031",
+   "file": "D5Ui-Scenery-031.jpg",
+   "path": "scenery/D5Ui-Scenery-031.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-031.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 31",
+    "en": "Scenery 31"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 250906,
+   "sha256": "f6b75fcc5435d9216696847445edc8b64420edab76137c3a88dfb7f682d90a86",
+   "id": "scenery/d5ui-scenery-032",
+   "file": "D5Ui-Scenery-032.jpg",
+   "path": "scenery/D5Ui-Scenery-032.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-032.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 32",
+    "en": "Scenery 32"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 170546,
+   "sha256": "d89e237358166c896532be0be9f405e9216d4af8d62da3ef2da226bc133bf622",
+   "id": "scenery/d5ui-scenery-033",
+   "file": "D5Ui-Scenery-033.jpg",
+   "path": "scenery/D5Ui-Scenery-033.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-033.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 33",
+    "en": "Scenery 33"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 2124,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 341272,
+   "sha256": "64601e4a3184d9ec5232c452653ae8aefecbbbe0c7da043d4919836d333d20c1",
+   "id": "scenery/d5ui-scenery-034",
+   "file": "D5Ui-Scenery-034.jpg",
+   "path": "scenery/D5Ui-Scenery-034.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-034.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 34",
+    "en": "Scenery 34"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1126,
+   "codec": "mjpeg",
+   "bytes": 392351,
+   "sha256": "d0dde874a0216ac691f73a928664b92c43bd8e828581173576616fefccbeca0f",
+   "id": "scenery/d5ui-scenery-035",
+   "file": "D5Ui-Scenery-035.jpg",
+   "path": "scenery/D5Ui-Scenery-035.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-035.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 35",
+    "en": "Scenery 35"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1114,
+   "codec": "mjpeg",
+   "bytes": 343620,
+   "sha256": "0eab2090532b6763256146c6b6ee9f07b156e51e404b4f0a5eb6a395b510e1c7",
+   "id": "scenery/d5ui-scenery-036",
+   "file": "D5Ui-Scenery-036.jpg",
+   "path": "scenery/D5Ui-Scenery-036.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-036.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 36",
+    "en": "Scenery 36"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 341567,
+   "sha256": "5e431b02c8a961f97ff05b71a0308b6c8d6bd113a84ee63e0dd040161b41eab7",
+   "id": "scenery/d5ui-scenery-037",
+   "file": "D5Ui-Scenery-037.jpg",
+   "path": "scenery/D5Ui-Scenery-037.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-037.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 37",
+    "en": "Scenery 37"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1278,
+   "codec": "mjpeg",
+   "bytes": 326234,
+   "sha256": "283d4af688dab4531fc10f699326d62446d6c258ddf6d395569262c3b205f12d",
+   "id": "scenery/d5ui-scenery-038",
+   "file": "D5Ui-Scenery-038.jpg",
+   "path": "scenery/D5Ui-Scenery-038.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-038.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 38",
+    "en": "Scenery 38"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1248,
+   "codec": "mjpeg",
+   "bytes": 292942,
+   "sha256": "56d4313c6e360a0df85533aac2139021ddd7f6d499ecb69050efe900b38b1e28",
+   "id": "scenery/d5ui-scenery-039",
+   "file": "D5Ui-Scenery-039.jpg",
+   "path": "scenery/D5Ui-Scenery-039.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-039.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 39",
+    "en": "Scenery 39"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 223012,
+   "sha256": "ef995ba899d59a8568a9aada532f7a6caaeeb2cf4900efa334bd45eb8941ce8c",
+   "id": "scenery/d5ui-scenery-040",
+   "file": "D5Ui-Scenery-040.jpg",
+   "path": "scenery/D5Ui-Scenery-040.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-040.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 40",
+    "en": "Scenery 40"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1316,
+   "codec": "mjpeg",
+   "bytes": 104219,
+   "sha256": "b8654531701b203ab870260ea97d33c3dedbdd6d7b15a95f8129881fb5b19db4",
+   "id": "scenery/d5ui-scenery-041",
+   "file": "D5Ui-Scenery-041.jpg",
+   "path": "scenery/D5Ui-Scenery-041.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-041.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 41",
+    "en": "Scenery 41"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 306202,
+   "sha256": "a28f05849ee6f22be2be71c17a03cbaaef934fd207a940427a31ac17b76ea08b",
+   "id": "scenery/d5ui-scenery-042",
+   "file": "D5Ui-Scenery-042.jpg",
+   "path": "scenery/D5Ui-Scenery-042.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-042.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 42",
+    "en": "Scenery 42"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 226404,
+   "sha256": "cae8d31efeb6dfe2204d41b57821b6552bff3d9e7eda313ec77d025677124ea2",
+   "id": "scenery/d5ui-scenery-043",
+   "file": "D5Ui-Scenery-043.jpg",
+   "path": "scenery/D5Ui-Scenery-043.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-043.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 43",
+    "en": "Scenery 43"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 531124,
+   "sha256": "4ebcd2b699eafd4e55e778e29cc428c5215e2fd1dea4674b0d3cfddaf1164c84",
+   "id": "scenery/d5ui-scenery-044",
+   "file": "D5Ui-Scenery-044.jpg",
+   "path": "scenery/D5Ui-Scenery-044.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-044.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 44",
+    "en": "Scenery 44"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 377235,
+   "sha256": "08283747f3283a67d7262b2080627514dcd305d33665cad6c81d787ab6912391",
+   "id": "scenery/d5ui-scenery-045",
+   "file": "D5Ui-Scenery-045.jpg",
+   "path": "scenery/D5Ui-Scenery-045.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-045.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 45",
+    "en": "Scenery 45"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 2218,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 217838,
+   "sha256": "8c8b6fe9ba41154ed171fd2eb9d9800f8e647ea0cb3e22141b2876f1725bae56",
+   "id": "scenery/d5ui-scenery-046",
+   "file": "D5Ui-Scenery-046.jpg",
+   "path": "scenery/D5Ui-Scenery-046.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/scenery/D5Ui-Scenery-046.jpg",
+   "category": "scenery",
+   "title": {
+    "ar": "مناظر 46",
+    "en": "Scenery 46"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "type": "video",
    "width": 1920,
    "height": 1080,
@@ -2937,6 +6951,1241 @@
    },
    "added": "2026-12-30",
    "updated": "2026-12-30"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 416896,
+   "sha256": "b2dddddea6cb0e819fafcdc184616639176a0eac86880df20f26a75a03a4e492",
+   "id": "abstract/d5ui-abstract-001",
+   "file": "D5Ui-Abstract-001.jpg",
+   "path": "abstract/D5Ui-Abstract-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-001.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 1",
+    "en": "Abstract 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 156700,
+   "sha256": "280f962d99275dcc612a111c6d385ba4c492bf199eccaf0a355b346aa786574f",
+   "id": "abstract/d5ui-abstract-002",
+   "file": "D5Ui-Abstract-002.jpg",
+   "path": "abstract/D5Ui-Abstract-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-002.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 2",
+    "en": "Abstract 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 112645,
+   "sha256": "f84c36398b05995c54eda28cd17edaa1c1069e08ed56b6c3626f19586b79a83d",
+   "id": "abstract/d5ui-abstract-003",
+   "file": "D5Ui-Abstract-003.jpg",
+   "path": "abstract/D5Ui-Abstract-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-003.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 3",
+    "en": "Abstract 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1152,
+   "codec": "mjpeg",
+   "bytes": 27352,
+   "sha256": "6a69d7ed5ee8d942abfaeae87315bd8a4da87e33a8208ecedd3ee5d3f04a0e29",
+   "id": "abstract/d5ui-abstract-004",
+   "file": "D5Ui-Abstract-004.jpg",
+   "path": "abstract/D5Ui-Abstract-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-004.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 4",
+    "en": "Abstract 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 60535,
+   "sha256": "2461b2d8aaba1f4a71d3815918547b7a6eaf01b7aab2d857d5c5f2a6a8543a49",
+   "id": "abstract/d5ui-abstract-005",
+   "file": "D5Ui-Abstract-005.jpg",
+   "path": "abstract/D5Ui-Abstract-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-005.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 5",
+    "en": "Abstract 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 115030,
+   "sha256": "376f622a4884d3ae01bf98f0e20aafb9ad4cfba503c13e80a50641af42e2fdd6",
+   "id": "abstract/d5ui-abstract-006",
+   "file": "D5Ui-Abstract-006.jpg",
+   "path": "abstract/D5Ui-Abstract-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-006.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 6",
+    "en": "Abstract 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 312163,
+   "sha256": "a5ebdbdbfd1984dc7d4b43265848f4225fea1008e91864fb8124f27bdbe64132",
+   "id": "abstract/d5ui-abstract-007",
+   "file": "D5Ui-Abstract-007.jpg",
+   "path": "abstract/D5Ui-Abstract-007.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-007.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 7",
+    "en": "Abstract 7"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 168166,
+   "sha256": "efb889db50bb0764457742fe1b0556d86e1ef757a6b30ecde287412e578f0d53",
+   "id": "abstract/d5ui-abstract-008",
+   "file": "D5Ui-Abstract-008.jpg",
+   "path": "abstract/D5Ui-Abstract-008.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-008.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 8",
+    "en": "Abstract 8"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 181354,
+   "sha256": "f1fbe5f03cf3ff01e6dc202a158225f16505d1fa52ef4260bc4db6f4e187d409",
+   "id": "abstract/d5ui-abstract-009",
+   "file": "D5Ui-Abstract-009.jpg",
+   "path": "abstract/D5Ui-Abstract-009.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-009.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 9",
+    "en": "Abstract 9"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 99646,
+   "sha256": "20b9c1c46292ed06c9b1fe8262d1ad189f1392022650ac1f02d4fec8cb5db8dc",
+   "id": "abstract/d5ui-abstract-010",
+   "file": "D5Ui-Abstract-010.jpg",
+   "path": "abstract/D5Ui-Abstract-010.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-010.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 10",
+    "en": "Abstract 10"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 48442,
+   "sha256": "74b51bb8cc07b6f405e34ae2e27b58b0042bd809eae15fc85d176e15cbec9e67",
+   "id": "abstract/d5ui-abstract-011",
+   "file": "D5Ui-Abstract-011.jpg",
+   "path": "abstract/D5Ui-Abstract-011.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-011.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 11",
+    "en": "Abstract 11"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 376568,
+   "sha256": "6c8997945fded225c99c44b6e26cdc135348721415d2891e5ce131d64e1f54a4",
+   "id": "abstract/d5ui-abstract-012",
+   "file": "D5Ui-Abstract-012.jpg",
+   "path": "abstract/D5Ui-Abstract-012.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-012.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 12",
+    "en": "Abstract 12"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 412367,
+   "sha256": "583cd8f397463ab98546a185b2c8e907a2998a4991ac29dcd05a22cbe42c2c9b",
+   "id": "abstract/d5ui-abstract-013",
+   "file": "D5Ui-Abstract-013.jpg",
+   "path": "abstract/D5Ui-Abstract-013.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-013.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 13",
+    "en": "Abstract 13"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 46290,
+   "sha256": "d64f977f275ef9abe8cad657f861e34099dab31d46e6844d379b913f3ea81aa9",
+   "id": "abstract/d5ui-abstract-014",
+   "file": "D5Ui-Abstract-014.jpg",
+   "path": "abstract/D5Ui-Abstract-014.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-014.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 14",
+    "en": "Abstract 14"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 253017,
+   "sha256": "036ffa1e7873390a590824dd2446c444adae0567cc70c04622c5f44e248a64d1",
+   "id": "abstract/d5ui-abstract-015",
+   "file": "D5Ui-Abstract-015.jpg",
+   "path": "abstract/D5Ui-Abstract-015.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-015.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 15",
+    "en": "Abstract 15"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 329923,
+   "sha256": "b418a2d98f520aac03831d42ac0859040cac94d1aee4a9b634f1320a2adf0601",
+   "id": "abstract/d5ui-abstract-016",
+   "file": "D5Ui-Abstract-016.jpg",
+   "path": "abstract/D5Ui-Abstract-016.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-016.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 16",
+    "en": "Abstract 16"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 34513,
+   "sha256": "033b12f796edcc411f37ee7e97ea6d74a1eae8a641ab95fe0793b0c75c4f5bb1",
+   "id": "abstract/d5ui-abstract-017",
+   "file": "D5Ui-Abstract-017.jpg",
+   "path": "abstract/D5Ui-Abstract-017.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-017.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 17",
+    "en": "Abstract 17"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 61408,
+   "sha256": "b4e52f528e11681c75cfaa1b8d6793cb9515267f2bd5751f4cd2bb01d4a29fb6",
+   "id": "abstract/d5ui-abstract-018",
+   "file": "D5Ui-Abstract-018.jpg",
+   "path": "abstract/D5Ui-Abstract-018.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-018.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 18",
+    "en": "Abstract 18"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 98760,
+   "sha256": "9bfe2e1f6f3eb63764a234d1cc42d8059ecd13ac668670044e0d7c684ddf4203",
+   "id": "abstract/d5ui-abstract-019",
+   "file": "D5Ui-Abstract-019.jpg",
+   "path": "abstract/D5Ui-Abstract-019.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-019.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 19",
+    "en": "Abstract 19"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 104057,
+   "sha256": "d0021b1051d87adb3a7dc5a9a9a2c1b91d2e7442cca090c388bdf5fa9b6bac08",
+   "id": "abstract/d5ui-abstract-020",
+   "file": "D5Ui-Abstract-020.jpg",
+   "path": "abstract/D5Ui-Abstract-020.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-020.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 20",
+    "en": "Abstract 20"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 33504,
+   "sha256": "4125492a36ce6590cc1c823e4c26c4329d522235e50b7e1d76419a4b1b8d343d",
+   "id": "abstract/d5ui-abstract-021",
+   "file": "D5Ui-Abstract-021.jpg",
+   "path": "abstract/D5Ui-Abstract-021.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-021.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 21",
+    "en": "Abstract 21"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 321209,
+   "sha256": "96b9e20668209a1818555e5a80c71ae7e92b73495f5e997266f68103748cebed",
+   "id": "abstract/d5ui-abstract-022",
+   "file": "D5Ui-Abstract-022.jpg",
+   "path": "abstract/D5Ui-Abstract-022.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-022.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 22",
+    "en": "Abstract 22"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 244427,
+   "sha256": "8dca0d573931955b720f6af833732775a3efb92341665667fdc31f01202916f9",
+   "id": "abstract/d5ui-abstract-023",
+   "file": "D5Ui-Abstract-023.jpg",
+   "path": "abstract/D5Ui-Abstract-023.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-023.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 23",
+    "en": "Abstract 23"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 177011,
+   "sha256": "9e484af0418e000c2cd87b742037e33b32ad0ec64753395a6fddbb887c80b2a7",
+   "id": "abstract/d5ui-abstract-024",
+   "file": "D5Ui-Abstract-024.jpg",
+   "path": "abstract/D5Ui-Abstract-024.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-024.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 24",
+    "en": "Abstract 24"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 70903,
+   "sha256": "31e4fa9e673c9cc82483a5dd9a5a59e36dd7dda625a23819771f4778c5709963",
+   "id": "abstract/d5ui-abstract-025",
+   "file": "D5Ui-Abstract-025.jpg",
+   "path": "abstract/D5Ui-Abstract-025.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-025.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 25",
+    "en": "Abstract 25"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 124045,
+   "sha256": "4b50cefb76c481af222f6ba341b6953a84689bc60e84e0250a870131aff8e41f",
+   "id": "abstract/d5ui-abstract-026",
+   "file": "D5Ui-Abstract-026.jpg",
+   "path": "abstract/D5Ui-Abstract-026.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-026.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 26",
+    "en": "Abstract 26"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 127156,
+   "sha256": "3d40acef6fec627419e5bbc5281b2cfd26f86b5e3c53a2811924abdda532b344",
+   "id": "abstract/d5ui-abstract-027",
+   "file": "D5Ui-Abstract-027.jpg",
+   "path": "abstract/D5Ui-Abstract-027.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-027.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 27",
+    "en": "Abstract 27"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 48540,
+   "sha256": "463b65631c9af6968e7e73c98ad492caa1b03ec7ad790347b17b49d991e3ebe8",
+   "id": "abstract/d5ui-abstract-028",
+   "file": "D5Ui-Abstract-028.jpg",
+   "path": "abstract/D5Ui-Abstract-028.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-028.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 28",
+    "en": "Abstract 28"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 52266,
+   "sha256": "5107eb7f0c861827bb1b6c1061b4a9b93eae723e10786e27bbfd0726f661ec82",
+   "id": "abstract/d5ui-abstract-029",
+   "file": "D5Ui-Abstract-029.jpg",
+   "path": "abstract/D5Ui-Abstract-029.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-029.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 29",
+    "en": "Abstract 29"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 200396,
+   "sha256": "3eabb802f44babee862e7a342057f5016d0cabd16ca2ed0fc3909d5e2c98ed77",
+   "id": "abstract/d5ui-abstract-030",
+   "file": "D5Ui-Abstract-030.jpg",
+   "path": "abstract/D5Ui-Abstract-030.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-030.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 30",
+    "en": "Abstract 30"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 53565,
+   "sha256": "9d63d6873488f63261d443a82ff8e80ef08a3ae17a3c028596bf16c2622f8ffc",
+   "id": "abstract/d5ui-abstract-031",
+   "file": "D5Ui-Abstract-031.jpg",
+   "path": "abstract/D5Ui-Abstract-031.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-031.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 31",
+    "en": "Abstract 31"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 171784,
+   "sha256": "1c37b619da454fa0830976471e61723e93fcf72decb94bf127712f05851c6676",
+   "id": "abstract/d5ui-abstract-032",
+   "file": "D5Ui-Abstract-032.jpg",
+   "path": "abstract/D5Ui-Abstract-032.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-032.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 32",
+    "en": "Abstract 32"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 64292,
+   "sha256": "253670b7983c22fcd78a9453cd467ba658ddfd6483bb3d6b670b399272ed4848",
+   "id": "abstract/d5ui-abstract-033",
+   "file": "D5Ui-Abstract-033.jpg",
+   "path": "abstract/D5Ui-Abstract-033.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-033.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 33",
+    "en": "Abstract 33"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 171283,
+   "sha256": "57b4e743a01b9be2cc836b7acab4cb1f10d92e264099bd46b19559b7e98f89ab",
+   "id": "abstract/d5ui-abstract-034",
+   "file": "D5Ui-Abstract-034.jpg",
+   "path": "abstract/D5Ui-Abstract-034.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-034.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 34",
+    "en": "Abstract 34"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 598192,
+   "sha256": "d264decdc3b4241cdbaa09fc89d915425abe9c584719d44ca4f48e3075f37114",
+   "id": "abstract/d5ui-abstract-035",
+   "file": "D5Ui-Abstract-035.jpg",
+   "path": "abstract/D5Ui-Abstract-035.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-035.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 35",
+    "en": "Abstract 35"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 47152,
+   "sha256": "332969c427841e913cd69cb72262695a4ba71c07156e5dc56b70297bc9c1dbe8",
+   "id": "abstract/d5ui-abstract-036",
+   "file": "D5Ui-Abstract-036.jpg",
+   "path": "abstract/D5Ui-Abstract-036.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-036.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 36",
+    "en": "Abstract 36"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 60093,
+   "sha256": "2bf09f037d04097f5ae84400e7553ed9571be0f99b1840b6812d8148cbf42ebb",
+   "id": "abstract/d5ui-abstract-037",
+   "file": "D5Ui-Abstract-037.jpg",
+   "path": "abstract/D5Ui-Abstract-037.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-037.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 37",
+    "en": "Abstract 37"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 79606,
+   "sha256": "743dd24d797cf06ab92cd402a241709348b7e3c5b40f17f1ede6ef07b9c07e77",
+   "id": "abstract/d5ui-abstract-038",
+   "file": "D5Ui-Abstract-038.jpg",
+   "path": "abstract/D5Ui-Abstract-038.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-038.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 38",
+    "en": "Abstract 38"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 185516,
+   "sha256": "e21f1591232834a0d687519c2a7aa6e6e9d751dd543c8db1b50d73c7c607f966",
+   "id": "abstract/d5ui-abstract-039",
+   "file": "D5Ui-Abstract-039.jpg",
+   "path": "abstract/D5Ui-Abstract-039.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-039.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 39",
+    "en": "Abstract 39"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1282,
+   "codec": "mjpeg",
+   "bytes": 627076,
+   "sha256": "50dc26c827e3f07a56e339336f365c9ee2e7ab7737764c7d245110f8912b537e",
+   "id": "abstract/d5ui-abstract-040",
+   "file": "D5Ui-Abstract-040.jpg",
+   "path": "abstract/D5Ui-Abstract-040.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-040.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 40",
+    "en": "Abstract 40"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 118781,
+   "sha256": "123bd2588a1947cd338bc85fdf5e4a35df896385a24a39303f19f4a203175c2e",
+   "id": "abstract/d5ui-abstract-041",
+   "file": "D5Ui-Abstract-041.jpg",
+   "path": "abstract/D5Ui-Abstract-041.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-041.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 41",
+    "en": "Abstract 41"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 35104,
+   "sha256": "03fb42cc974f605c2623dc476a5e7fc708e71ff255b109aa0b3f868cf982c900",
+   "id": "abstract/d5ui-abstract-042",
+   "file": "D5Ui-Abstract-042.jpg",
+   "path": "abstract/D5Ui-Abstract-042.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-042.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 42",
+    "en": "Abstract 42"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 36937,
+   "sha256": "08dd0e0fc4363d3659a53eb95c62d96b541b2fce6a2aa7209fcae2f0b4a6e708",
+   "id": "abstract/d5ui-abstract-043",
+   "file": "D5Ui-Abstract-043.jpg",
+   "path": "abstract/D5Ui-Abstract-043.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-043.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 43",
+    "en": "Abstract 43"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 60507,
+   "sha256": "dcdf1d7cd161460f3f9f78e6e177a3af54010845f5bc16e226ceb74400147fc2",
+   "id": "abstract/d5ui-abstract-044",
+   "file": "D5Ui-Abstract-044.jpg",
+   "path": "abstract/D5Ui-Abstract-044.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-044.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 44",
+    "en": "Abstract 44"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1928,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 37458,
+   "sha256": "0a196bbcf01f761911597ede7a2641ae1842fd4aa55f08bdf0243ef68bbc8b28",
+   "id": "abstract/d5ui-abstract-045",
+   "file": "D5Ui-Abstract-045.jpg",
+   "path": "abstract/D5Ui-Abstract-045.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-045.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 45",
+    "en": "Abstract 45"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 72048,
+   "sha256": "0b0268263cf5e96f3d1e3aa243b8a250f39c75163fee6f7e094122c074e3af6f",
+   "id": "abstract/d5ui-abstract-046",
+   "file": "D5Ui-Abstract-046.jpg",
+   "path": "abstract/D5Ui-Abstract-046.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-046.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 46",
+    "en": "Abstract 46"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 107787,
+   "sha256": "f8636bcc0115a58e2355815f9365cd1a27e7c41536e439867308d01f43fc35a8",
+   "id": "abstract/d5ui-abstract-047",
+   "file": "D5Ui-Abstract-047.jpg",
+   "path": "abstract/D5Ui-Abstract-047.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-047.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 47",
+    "en": "Abstract 47"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 91690,
+   "sha256": "08ca073fe8f983cad058c52db9bbbbcef88c91cfe290d45138e7a47bc4b0b1fc",
+   "id": "abstract/d5ui-abstract-048",
+   "file": "D5Ui-Abstract-048.jpg",
+   "path": "abstract/D5Ui-Abstract-048.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-048.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 48",
+    "en": "Abstract 48"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 41995,
+   "sha256": "39558629b7f2fe2553d15c954c19fa9510e7749a0001d001b41f06ed8a3cbd07",
+   "id": "abstract/d5ui-abstract-049",
+   "file": "D5Ui-Abstract-049.jpg",
+   "path": "abstract/D5Ui-Abstract-049.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-049.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 49",
+    "en": "Abstract 49"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1152,
+   "codec": "mjpeg",
+   "bytes": 87892,
+   "sha256": "1960398c6a1d59aa95f8d67e15702ccbdfb0ca3ad974610c605cc48318ed8a35",
+   "id": "abstract/d5ui-abstract-050",
+   "file": "D5Ui-Abstract-050.jpg",
+   "path": "abstract/D5Ui-Abstract-050.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-050.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 50",
+    "en": "Abstract 50"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 538235,
+   "sha256": "de3b7fc5f7cbd44261beb258aed0563e6a3c18dabf7437a643cc4b30ac12fc8f",
+   "id": "abstract/d5ui-abstract-051",
+   "file": "D5Ui-Abstract-051.jpg",
+   "path": "abstract/D5Ui-Abstract-051.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-051.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 51",
+    "en": "Abstract 51"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 48708,
+   "sha256": "13700472d9dc771787432299fef234e17c1922131364b2311416948914ccd7c1",
+   "id": "abstract/d5ui-abstract-052",
+   "file": "D5Ui-Abstract-052.jpg",
+   "path": "abstract/D5Ui-Abstract-052.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-052.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 52",
+    "en": "Abstract 52"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 49203,
+   "sha256": "664c8e15245a9e0d077fd863ebb5da115f0b60295605a01ad1592e945167e97c",
+   "id": "abstract/d5ui-abstract-053",
+   "file": "D5Ui-Abstract-053.jpg",
+   "path": "abstract/D5Ui-Abstract-053.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-053.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 53",
+    "en": "Abstract 53"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1248,
+   "codec": "mjpeg",
+   "bytes": 69953,
+   "sha256": "43326c39d99063a49a32e04a35c3260bd336c482bfa468fd4006d573e2133907",
+   "id": "abstract/d5ui-abstract-054",
+   "file": "D5Ui-Abstract-054.jpg",
+   "path": "abstract/D5Ui-Abstract-054.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-054.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 54",
+    "en": "Abstract 54"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 45513,
+   "sha256": "5e511dbbeb271473438158c75e270959937510818e1a93deb29798c190bb7f45",
+   "id": "abstract/d5ui-abstract-055",
+   "file": "D5Ui-Abstract-055.jpg",
+   "path": "abstract/D5Ui-Abstract-055.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-055.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 55",
+    "en": "Abstract 55"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 45708,
+   "sha256": "5c5074caa062482cb84595544972deab5c39636f04b84cd78446fb1bc975b840",
+   "id": "abstract/d5ui-abstract-056",
+   "file": "D5Ui-Abstract-056.jpg",
+   "path": "abstract/D5Ui-Abstract-056.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-056.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 56",
+    "en": "Abstract 56"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 46858,
+   "sha256": "d5963188f86cedda628b0ffe1f6b2f2bec75f8554c270b869590cf1a0246b886",
+   "id": "abstract/d5ui-abstract-057",
+   "file": "D5Ui-Abstract-057.jpg",
+   "path": "abstract/D5Ui-Abstract-057.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-057.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 57",
+    "en": "Abstract 57"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 266335,
+   "sha256": "ecfb853f81517b930f66ad83130d94e54fed8b711dc0c3e3e7ed852b9d9ff77e",
+   "id": "abstract/d5ui-abstract-058",
+   "file": "D5Ui-Abstract-058.jpg",
+   "path": "abstract/D5Ui-Abstract-058.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-058.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 58",
+    "en": "Abstract 58"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 66025,
+   "sha256": "d092706dcd38c9e7158731abdfe22a87c1d5d40f26f3667ca1ccf861cf32ee27",
+   "id": "abstract/d5ui-abstract-059",
+   "file": "D5Ui-Abstract-059.jpg",
+   "path": "abstract/D5Ui-Abstract-059.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-059.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 59",
+    "en": "Abstract 59"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 122296,
+   "sha256": "e3c640f411cfc3dafef254485ce289105b0dd3095be449842436995cbeaf8c94",
+   "id": "abstract/d5ui-abstract-060",
+   "file": "D5Ui-Abstract-060.jpg",
+   "path": "abstract/D5Ui-Abstract-060.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-060.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 60",
+    "en": "Abstract 60"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 51347,
+   "sha256": "bcf195fd69330d43eb1728121742db8c78be405b6a1e13f3acda4b2799255658",
+   "id": "abstract/d5ui-abstract-061",
+   "file": "D5Ui-Abstract-061.jpg",
+   "path": "abstract/D5Ui-Abstract-061.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-061.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 61",
+    "en": "Abstract 61"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 29633,
+   "sha256": "62975ca2b5ccd498cb85bab19e6b0d6915d812d39aec621f381d23d81b3d1c99",
+   "id": "abstract/d5ui-abstract-062",
+   "file": "D5Ui-Abstract-062.jpg",
+   "path": "abstract/D5Ui-Abstract-062.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-062.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 62",
+    "en": "Abstract 62"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 100003,
+   "sha256": "048bde0fc3e5d0447a9d627396e4c21ef20fd7e7cda56da5ce3692df0bbb302e",
+   "id": "abstract/d5ui-abstract-063",
+   "file": "D5Ui-Abstract-063.jpg",
+   "path": "abstract/D5Ui-Abstract-063.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-063.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 63",
+    "en": "Abstract 63"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1146,
+   "codec": "mjpeg",
+   "bytes": 128420,
+   "sha256": "5666dc15561836e2c8fdc21da66b453c44ec5bde71a764515f59bf25fe5fc09e",
+   "id": "abstract/d5ui-abstract-064",
+   "file": "D5Ui-Abstract-064.jpg",
+   "path": "abstract/D5Ui-Abstract-064.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-064.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 64",
+    "en": "Abstract 64"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 233025,
+   "sha256": "f3d2312108b244bc0d516d09b10735975609788b74022bab66745c9d3b8b40fa",
+   "id": "abstract/d5ui-abstract-065",
+   "file": "D5Ui-Abstract-065.jpg",
+   "path": "abstract/D5Ui-Abstract-065.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/abstract/D5Ui-Abstract-065.jpg",
+   "category": "abstract",
+   "title": {
+    "ar": "تجريدي 65",
+    "en": "Abstract 65"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "type": "video",
@@ -3065,6 +8314,234 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 132038,
+   "sha256": "159a3de6b3dd9e453ebab758aab5f6dfa94ad94136e1daf3b66c121a21b86470",
+   "id": "cinematic/d5ui-cinematic-001",
+   "file": "D5Ui-Cinematic-001.jpg",
+   "path": "cinematic/D5Ui-Cinematic-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-001.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 1",
+    "en": "Cinematic 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1194,
+   "codec": "mjpeg",
+   "bytes": 135719,
+   "sha256": "722c5ede4dbd86f269b7d170e93ff212f4785f7d0a332e48d1d8f0f7191b8dda",
+   "id": "cinematic/d5ui-cinematic-002",
+   "file": "D5Ui-Cinematic-002.jpg",
+   "path": "cinematic/D5Ui-Cinematic-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-002.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 2",
+    "en": "Cinematic 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 116748,
+   "sha256": "cbc7bf6b88bfc2d59101da9c348fcfeed115d6636ae8f047d304af63095110b3",
+   "id": "cinematic/d5ui-cinematic-003",
+   "file": "D5Ui-Cinematic-003.jpg",
+   "path": "cinematic/D5Ui-Cinematic-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-003.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 3",
+    "en": "Cinematic 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 285668,
+   "sha256": "307cbe1300591c6f5e8365c75d0f038564ef72baf106d1bc69cbd5cffa836cca",
+   "id": "cinematic/d5ui-cinematic-004",
+   "file": "D5Ui-Cinematic-004.jpg",
+   "path": "cinematic/D5Ui-Cinematic-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-004.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 4",
+    "en": "Cinematic 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 27869,
+   "sha256": "8be63cb02b87a9e0c68f697bf107b6b893a3d89b57831fcaa703762ddd712ee4",
+   "id": "cinematic/d5ui-cinematic-005",
+   "file": "D5Ui-Cinematic-005.jpg",
+   "path": "cinematic/D5Ui-Cinematic-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-005.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 5",
+    "en": "Cinematic 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 89233,
+   "sha256": "0b39bde89523dd17d781a9f56e6dd0c0ab2a87b7501d8d8069f55876cb6581e1",
+   "id": "cinematic/d5ui-cinematic-006",
+   "file": "D5Ui-Cinematic-006.jpg",
+   "path": "cinematic/D5Ui-Cinematic-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-006.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 6",
+    "en": "Cinematic 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 38717,
+   "sha256": "2c83b347e932a4018d9cba766cdf5fa8bd947c79c41c1aa0788bc52e4cab08a6",
+   "id": "cinematic/d5ui-cinematic-007",
+   "file": "D5Ui-Cinematic-007.jpg",
+   "path": "cinematic/D5Ui-Cinematic-007.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-007.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 7",
+    "en": "Cinematic 7"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 83362,
+   "sha256": "298fc5aa4340b631b48741194b40d7a81f9d3bb267bfd06d84cf5f27a73a8059",
+   "id": "cinematic/d5ui-cinematic-008",
+   "file": "D5Ui-Cinematic-008.jpg",
+   "path": "cinematic/D5Ui-Cinematic-008.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-008.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 8",
+    "en": "Cinematic 8"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 106698,
+   "sha256": "2b19bee73feaf588614247c88c56f66031ac4857a5da33dd0815950c8944bffe",
+   "id": "cinematic/d5ui-cinematic-009",
+   "file": "D5Ui-Cinematic-009.jpg",
+   "path": "cinematic/D5Ui-Cinematic-009.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-009.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 9",
+    "en": "Cinematic 9"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 674123,
+   "sha256": "6e37a3f4de960659b983c07e7e3d8bd25f7a448c94cbc225a6b103001f93b8c7",
+   "id": "cinematic/d5ui-cinematic-010",
+   "file": "D5Ui-Cinematic-010.jpg",
+   "path": "cinematic/D5Ui-Cinematic-010.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-010.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 10",
+    "en": "Cinematic 10"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 345114,
+   "sha256": "ace3e2193448ce2cbd8c739ae95c0c353579eb7f359ea7bc45c8c8de3da2fa16",
+   "id": "cinematic/d5ui-cinematic-011",
+   "file": "D5Ui-Cinematic-011.jpg",
+   "path": "cinematic/D5Ui-Cinematic-011.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-011.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 11",
+    "en": "Cinematic 11"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 292551,
+   "sha256": "4a86e493a5568fe612d4e9c47631920b4de61543009698693e5594973efb1528",
+   "id": "cinematic/d5ui-cinematic-012",
+   "file": "D5Ui-Cinematic-012.jpg",
+   "path": "cinematic/D5Ui-Cinematic-012.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/cinematic/D5Ui-Cinematic-012.jpg",
+   "category": "cinematic",
+   "title": {
+    "ar": "سينمائي 12",
+    "en": "Cinematic 12"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "type": "video",
    "width": 1920,
    "height": 1080,
@@ -3191,6 +8668,386 @@
    "updated": "2026-12-30"
   },
   {
+   "type": "image",
+   "width": 1920,
+   "height": 1296,
+   "codec": "mjpeg",
+   "bytes": 84347,
+   "sha256": "a14a63100e77703f3a8a947edf6c4e52ae14cf0559b5dd5332738b1ad529cb79",
+   "id": "minimal/d5ui-minimal-001",
+   "file": "D5Ui-Minimal-001.jpg",
+   "path": "minimal/D5Ui-Minimal-001.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-001.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 1",
+    "en": "Minimal 1"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1220,
+   "codec": "mjpeg",
+   "bytes": 375035,
+   "sha256": "028436c5fc2c91f8ab588e41608e4d36330807acb674a98f0f1326c86324b079",
+   "id": "minimal/d5ui-minimal-002",
+   "file": "D5Ui-Minimal-002.jpg",
+   "path": "minimal/D5Ui-Minimal-002.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-002.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 2",
+    "en": "Minimal 2"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 104732,
+   "sha256": "9884ed0807ba91c2ce322b70693b60b1c87160ea52b10406a8a7d54b16a82681",
+   "id": "minimal/d5ui-minimal-003",
+   "file": "D5Ui-Minimal-003.jpg",
+   "path": "minimal/D5Ui-Minimal-003.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-003.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 3",
+    "en": "Minimal 3"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1200,
+   "codec": "mjpeg",
+   "bytes": 31927,
+   "sha256": "20c8756bb48a1f28c284b0452a9cd848616581ae81a3d268b99c55bb42e8a6f8",
+   "id": "minimal/d5ui-minimal-004",
+   "file": "D5Ui-Minimal-004.jpg",
+   "path": "minimal/D5Ui-Minimal-004.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-004.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 4",
+    "en": "Minimal 4"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 73679,
+   "sha256": "cd28745423c81e17fec9f3562e1b01dab1856f9f06eec77a0f2c402e83133154",
+   "id": "minimal/d5ui-minimal-005",
+   "file": "D5Ui-Minimal-005.jpg",
+   "path": "minimal/D5Ui-Minimal-005.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-005.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 5",
+    "en": "Minimal 5"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 169522,
+   "sha256": "26ee025704e0d2cd4d8e0864de9c75896bd172393e761b3b56c751ae5708ca3b",
+   "id": "minimal/d5ui-minimal-006",
+   "file": "D5Ui-Minimal-006.jpg",
+   "path": "minimal/D5Ui-Minimal-006.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-006.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 6",
+    "en": "Minimal 6"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 113320,
+   "sha256": "ef1f6f4f3a7ea7c0da502191f757cd0b67d1c8c294667dc2ad466bc0e5334474",
+   "id": "minimal/d5ui-minimal-007",
+   "file": "D5Ui-Minimal-007.jpg",
+   "path": "minimal/D5Ui-Minimal-007.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-007.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 7",
+    "en": "Minimal 7"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 33966,
+   "sha256": "70def202581781fac752be6168c04a4ff68ab30d16962a60779111af97695b92",
+   "id": "minimal/d5ui-minimal-008",
+   "file": "D5Ui-Minimal-008.jpg",
+   "path": "minimal/D5Ui-Minimal-008.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-008.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 8",
+    "en": "Minimal 8"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 65998,
+   "sha256": "93596f56c947a72ade07ecb1d65ef5cfd1b65279e028b2266978e426098c32f0",
+   "id": "minimal/d5ui-minimal-009",
+   "file": "D5Ui-Minimal-009.jpg",
+   "path": "minimal/D5Ui-Minimal-009.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-009.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 9",
+    "en": "Minimal 9"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 88767,
+   "sha256": "192c1a3cf5cb0028b51335c2ed36e6be56190a9fcb8b2595a7098190473d89d9",
+   "id": "minimal/d5ui-minimal-010",
+   "file": "D5Ui-Minimal-010.jpg",
+   "path": "minimal/D5Ui-Minimal-010.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-010.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 10",
+    "en": "Minimal 10"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 133953,
+   "sha256": "d39e735421549cf89d73fb381b110217fd3138faf8dbbf7afacc3ba4c925dbeb",
+   "id": "minimal/d5ui-minimal-011",
+   "file": "D5Ui-Minimal-011.jpg",
+   "path": "minimal/D5Ui-Minimal-011.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-011.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 11",
+    "en": "Minimal 11"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 72979,
+   "sha256": "8f883ba9a9cc688940454ac3fa4beeabf48061466caa7eab2916f6ea6ddc621d",
+   "id": "minimal/d5ui-minimal-012",
+   "file": "D5Ui-Minimal-012.jpg",
+   "path": "minimal/D5Ui-Minimal-012.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-012.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 12",
+    "en": "Minimal 12"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 51532,
+   "sha256": "cbb834260fc8ad5a1e0a13fc5c00a5126df01889640d59c406a5f953e2f79fc7",
+   "id": "minimal/d5ui-minimal-013",
+   "file": "D5Ui-Minimal-013.jpg",
+   "path": "minimal/D5Ui-Minimal-013.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-013.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 13",
+    "en": "Minimal 13"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 321919,
+   "sha256": "55dd0f273b5768d1f5fa3825db71bad276854752dd3335a3f548ca2256396ea9",
+   "id": "minimal/d5ui-minimal-014",
+   "file": "D5Ui-Minimal-014.jpg",
+   "path": "minimal/D5Ui-Minimal-014.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-014.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 14",
+    "en": "Minimal 14"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 165627,
+   "sha256": "0f4da825de99d7802254fd66b0f227c3df3e565e046af838cb6e75ff9f7e7996",
+   "id": "minimal/d5ui-minimal-015",
+   "file": "D5Ui-Minimal-015.jpg",
+   "path": "minimal/D5Ui-Minimal-015.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-015.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 15",
+    "en": "Minimal 15"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1922,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 57719,
+   "sha256": "baeb3a24e5c8a684e1e6cdb2cf30735c0a83454b75b97627e19433362b5b064b",
+   "id": "minimal/d5ui-minimal-016",
+   "file": "D5Ui-Minimal-016.jpg",
+   "path": "minimal/D5Ui-Minimal-016.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-016.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 16",
+    "en": "Minimal 16"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 2076,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 70828,
+   "sha256": "0a6963996e79417e06dd1c3c39b22e9903e873801048b6f7b0ef4a8b3b01fccb",
+   "id": "minimal/d5ui-minimal-017",
+   "file": "D5Ui-Minimal-017.jpg",
+   "path": "minimal/D5Ui-Minimal-017.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-017.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 17",
+    "en": "Minimal 17"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1280,
+   "codec": "mjpeg",
+   "bytes": 194764,
+   "sha256": "87ed5c790bfed12ab0796fd928a3dc57e6760019637b111c97256a1ab41335cd",
+   "id": "minimal/d5ui-minimal-018",
+   "file": "D5Ui-Minimal-018.jpg",
+   "path": "minimal/D5Ui-Minimal-018.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-018.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 18",
+    "en": "Minimal 18"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1080,
+   "codec": "mjpeg",
+   "bytes": 165490,
+   "sha256": "9cee766f4c4e46adb98ce8689dbc77fc0e9f5cde22f0f9be544dc48611dd0874",
+   "id": "minimal/d5ui-minimal-019",
+   "file": "D5Ui-Minimal-019.jpg",
+   "path": "minimal/D5Ui-Minimal-019.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-019.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 19",
+    "en": "Minimal 19"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "type": "image",
+   "width": 1920,
+   "height": 1316,
+   "codec": "mjpeg",
+   "bytes": 310453,
+   "sha256": "aff5914ed77a9bf5ef805e395ce5ed42c5a673ada2f2abcd9d68e070fbbb9182",
+   "id": "minimal/d5ui-minimal-020",
+   "file": "D5Ui-Minimal-020.jpg",
+   "path": "minimal/D5Ui-Minimal-020.jpg",
+   "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/minimal/D5Ui-Minimal-020.jpg",
+   "category": "minimal",
+   "title": {
+    "ar": "بسيطة 20",
+    "en": "Minimal 20"
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "type": "video",
    "width": 1920,
    "height": 1054,
@@ -3298,6 +9155,84 @@
  ],
  "pairs": [
   {
+   "id": "light-dark/d5ui-dune",
+   "title": {
+    "ar": "كثبان",
+    "en": "Dune"
+   },
+   "light": {
+    "type": "image",
+    "width": 1920,
+    "height": 1080,
+    "codec": "mjpeg",
+    "bytes": 237882,
+    "sha256": "bd1a3ceb0ec77a275e4c1fd378bd7593e70713ddca2ea1b09de8d77d5fa5103c",
+    "file": "D5Ui-Dune-light.jpg",
+    "path": "Light&Dark/D5Ui-Dune-light.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Dune-light.jpg",
+    "title": {
+     "ar": "كثبان",
+     "en": "Dune"
+    }
+   },
+   "dark": {
+    "type": "image",
+    "width": 1920,
+    "height": 1080,
+    "codec": "mjpeg",
+    "bytes": 152270,
+    "sha256": "d9bfdbd60309b6159acf445421724d4812aef57ed2dca511f5db3c38812d9a5d",
+    "file": "D5Ui-Dune-dark.jpg",
+    "path": "Light&Dark/D5Ui-Dune-dark.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Dune-dark.jpg",
+    "title": {
+     "ar": "كثبان",
+     "en": "Dune"
+    }
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "light-dark/d5ui-echo",
+   "title": {
+    "ar": "صدى",
+    "en": "Echo"
+   },
+   "light": {
+    "type": "image",
+    "width": 1920,
+    "height": 1080,
+    "codec": "mjpeg",
+    "bytes": 109415,
+    "sha256": "ec7bcaf2ed6695275bc0be7dae01ae9277fd156b4534a98f8f327895917ff721",
+    "file": "D5Ui-Echo-light.jpg",
+    "path": "Light&Dark/D5Ui-Echo-light.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Echo-light.jpg",
+    "title": {
+     "ar": "صدى",
+     "en": "Echo"
+    }
+   },
+   "dark": {
+    "type": "image",
+    "width": 1920,
+    "height": 1080,
+    "codec": "mjpeg",
+    "bytes": 92476,
+    "sha256": "89fe940d0347bfb43800c8f0458cc8e420a174b285a2cb20a09cd335c72d1197",
+    "file": "D5Ui-Echo-dark.jpg",
+    "path": "Light&Dark/D5Ui-Echo-dark.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Echo-dark.jpg",
+    "title": {
+     "ar": "صدى",
+     "en": "Echo"
+    }
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
+  },
+  {
    "id": "light-dark/d5ui-paper-boat",
    "title": {
     "ar": "Paper Boat",
@@ -3374,6 +9309,45 @@
    },
    "added": "2026-12-31",
    "updated": "2026-12-31"
+  },
+  {
+   "id": "light-dark/d5ui-sun-sea",
+   "title": {
+    "ar": "شمس وبحر",
+    "en": "Sun and sea"
+   },
+   "light": {
+    "type": "image",
+    "width": 1920,
+    "height": 1280,
+    "codec": "mjpeg",
+    "bytes": 121498,
+    "sha256": "163b2e2cf3203b1b5d77abaea114492dd506c47d7bcb8c443c18401f337f09f2",
+    "file": "D5Ui-Sun-Sea-light.jpg",
+    "path": "Light&Dark/D5Ui-Sun-Sea-light.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Sun-Sea-light.jpg",
+    "title": {
+     "ar": "شمس وبحر",
+     "en": "Sun and sea"
+    }
+   },
+   "dark": {
+    "type": "image",
+    "width": 1920,
+    "height": 1280,
+    "codec": "mjpeg",
+    "bytes": 132081,
+    "sha256": "8b2490cfeb313cf461d02abd78f7f10dc3bf37afce80306734bfd078932c1610",
+    "file": "D5Ui-Sun-Sea-dark.jpg",
+    "path": "Light&Dark/D5Ui-Sun-Sea-dark.jpg",
+    "url": "https://raw.githubusercontent.com/sadq199767/wallpapers-d5ui/main/Light&Dark/D5Ui-Sun-Sea-dark.jpg",
+    "title": {
+     "ar": "شمس وبحر",
+     "en": "Sun and sea"
+    }
+   },
+   "added": "2027-01-01",
+   "updated": "2027-01-01"
   }
  ]
 }
